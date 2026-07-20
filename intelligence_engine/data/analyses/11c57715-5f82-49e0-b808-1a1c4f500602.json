@@ -1,0 +1,1088 @@
+{
+  "analysis_id": "11c57715-5f82-49e0-b808-1a1c4f500602",
+  "status": "failed",
+  "brands_analyzed": [
+    "samsung"
+  ],
+  "total_ads": 13,
+  "ads_embedded": 13,
+  "ads_skipped": 0,
+  "skipped_reasons": {},
+  "clusters": [],
+  "brand_insights": {},
+  "multi_brand_insights": null,
+  "brand_playbook": null,
+  "executive_summary": "",
+  "similarity_graph": {
+    "10037136853032294": [
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.9487,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.9481,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.9374,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9051,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.8784,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.8775,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.8731,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.868,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.8592,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "samsung",
+        "similarity_score": 0.8463,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1083087300289055": [
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.9833,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9536,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.9499,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.9334,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9321,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "samsung",
+        "similarity_score": 0.9284,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.902,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.8858,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.8845,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.8797,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1093019936311495": [
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.9271,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.9226,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9197,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.9109,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9065,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.895,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.8941,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "samsung",
+        "similarity_score": 0.8775,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "samsung",
+        "similarity_score": 0.8765,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1176487517475714": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9554,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.9334,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.932,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9317,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.9295,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "samsung",
+        "similarity_score": 0.8951,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.8941,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.887,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1259377542831835": [
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.9628,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.9571,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9434,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "samsung",
+        "similarity_score": 0.9374,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.9271,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9173,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9138,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.8913,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.887,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.8858,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1380088743611820": [
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.9833,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9417,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.9345,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9312,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "samsung",
+        "similarity_score": 0.9306,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.9295,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.8953,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.8949,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.894,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.8913,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1386615955388344": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.968,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.9434,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.9402,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.9321,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.9312,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.9294,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.9273,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9265,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "samsung",
+        "similarity_score": 0.9051,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1572710767104487": [
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.9306,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.9284,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.923,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9161,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.8996,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.8951,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.8765,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.8759,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.8685,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.8674,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "2372156193300275": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9455,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.9356,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.9317,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9265,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.9197,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.9173,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "samsung",
+        "similarity_score": 0.9161,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.9125,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.902,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.8989,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "2488012481627548": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9714,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.9499,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.9345,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.932,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9294,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "samsung",
+        "similarity_score": 0.923,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9125,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.9109,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.8823,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.8698,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "2886834131678977": [
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.9628,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.9572,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "samsung",
+        "similarity_score": 0.9487,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9402,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9356,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.9226,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.8949,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.8823,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "801522032212185": [
+      {
+        "ad_id": "2488012481627548",
+        "brand": "samsung",
+        "similarity_score": 0.9714,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.968,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.9554,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.9536,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.9455,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.9417,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.9138,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.9065,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "samsung",
+        "similarity_score": 0.9028,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "867539832390652": [
+      {
+        "ad_id": "2886834131678977",
+        "brand": "samsung",
+        "similarity_score": 0.9572,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "samsung",
+        "similarity_score": 0.9571,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "samsung",
+        "similarity_score": 0.9481,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "samsung",
+        "similarity_score": 0.9273,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "samsung",
+        "similarity_score": 0.9028,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "samsung",
+        "similarity_score": 0.8989,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "samsung",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "samsung",
+        "similarity_score": 0.8953,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "samsung",
+        "similarity_score": 0.8845,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "samsung",
+        "similarity_score": 0.8737,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ]
+  },
+  "dashboard": null,
+  "created_at": "2026-07-20T20:11:55.221643+00:00",
+  "completed_at": "2026-07-20T20:12:21.337422+00:00",
+  "error": "1 validation error for ClusterObject\ncopy_strategy\n  Input should be a valid string [type=string_type, input_value=['All ads focus on reveal...rt, innovative choice.'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.9/v/string_type"
+}

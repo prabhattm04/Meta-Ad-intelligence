@@ -15268,3 +15268,239 @@ creative_agent.media_loader.MediaLoadError: metadata.json not found: D:\BCT-Meta
   Failed  : 1
   Skipped : 2
 ------------------------------------------------
+2026-07-21 01:51:19,849 | INFO | [GeminiClient] Initialized | backend=AzureOpenAI | deployment=gpt-4o | endpoint=https://aml-genai.openai.azure.com/
+2026-07-21 01:51:19,849 | INFO | [Pipeline] Starting | ads=10 | force=False
+2026-07-21 01:51:19,849 | INFO | [Pipeline] [1/10] SKIP (valid recipe exists) | 1019925230672789
+2026-07-21 01:51:19,849 | INFO | [Pipeline] [2/10] SKIP (valid recipe exists) | 1525657499047301
+2026-07-21 01:51:19,849 | INFO | [Pipeline] [3/10] RETRYING (previous run recorded error 'quota_exceeded') | 1633257557982480
+2026-07-21 01:51:19,849 | INFO | [Pipeline] [3/10] Analyzing | 1633257557982480
+2026-07-21 01:51:19,898 | INFO | [MediaNormalizer] 1633257557982480 | type=carousel | frames=6
+2026-07-21 01:51:19,898 | INFO | [GeminiClient] REQUEST | images=6 | prompt_chars=8061
+2026-07-21 01:51:19,915 | INFO | [GeminiClient] Initialized | backend=AzureOpenAI | deployment=gpt-4o | endpoint=https://aml-genai.openai.azure.com/
+2026-07-21 01:51:19,915 | INFO | [Pipeline] Starting | ads=10 | force=False
+2026-07-21 01:51:19,918 | INFO | [Pipeline] [1/10] SKIP (valid recipe exists) | 1019925230672789
+2026-07-21 01:51:19,918 | INFO | [Pipeline] [2/10] SKIP (valid recipe exists) | 1525657499047301
+2026-07-21 01:51:19,918 | INFO | [Pipeline] [3/10] RETRYING (previous run recorded error 'quota_exceeded') | 1633257557982480
+2026-07-21 01:51:19,918 | INFO | [Pipeline] [3/10] Analyzing | 1633257557982480
+2026-07-21 01:51:19,967 | INFO | [MediaNormalizer] 1633257557982480 | type=carousel | frames=6
+2026-07-21 01:51:19,967 | INFO | [GeminiClient] REQUEST | images=6 | prompt_chars=8061
+2026-07-21 01:51:25,062 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:25,062 | INFO | Retrying request to /chat/completions in 0.463657 seconds
+2026-07-21 01:51:26,630 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:26,634 | INFO | Retrying request to /chat/completions in 0.465370 seconds
+2026-07-21 01:51:28,860 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:28,860 | INFO | Retrying request to /chat/completions in 0.829631 seconds
+2026-07-21 01:51:31,554 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:31,556 | INFO | Retrying request to /chat/completions in 0.875215 seconds
+2026-07-21 01:51:34,052 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:34,054 | WARNING | [GeminiClient] ERROR | attempt=1 | error=RateLimitError | retrying in 5s
+2026-07-21 01:51:36,351 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:36,352 | WARNING | [GeminiClient] ERROR | attempt=1 | error=RateLimitError | retrying in 5s
+2026-07-21 01:51:43,014 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:43,014 | INFO | Retrying request to /chat/completions in 0.428704 seconds
+2026-07-21 01:51:45,263 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:45,264 | INFO | Retrying request to /chat/completions in 0.422502 seconds
+2026-07-21 01:51:46,087 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:46,087 | INFO | Retrying request to /chat/completions in 0.906396 seconds
+2026-07-21 01:51:47,389 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:47,389 | INFO | Retrying request to /chat/completions in 0.814714 seconds
+2026-07-21 01:51:48,726 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:48,727 | WARNING | [GeminiClient] ERROR | attempt=2 | error=RateLimitError | retrying in 10s
+2026-07-21 01:51:50,067 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:51:50,068 | WARNING | [GeminiClient] ERROR | attempt=2 | error=RateLimitError | retrying in 10s
+2026-07-21 01:52:02,788 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:02,788 | INFO | Retrying request to /chat/completions in 0.455687 seconds
+2026-07-21 01:52:05,739 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:05,740 | INFO | Retrying request to /chat/completions in 0.404367 seconds
+2026-07-21 01:52:05,818 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:05,819 | INFO | Retrying request to /chat/completions in 0.762658 seconds
+2026-07-21 01:52:10,156 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:10,158 | INFO | Retrying request to /chat/completions in 0.961606 seconds
+2026-07-21 01:52:10,921 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:10,922 | WARNING | [GeminiClient] ERROR | attempt=3 | error=RateLimitError | retrying in 20s
+2026-07-21 01:52:13,857 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:13,857 | WARNING | [GeminiClient] ERROR | attempt=3 | error=RateLimitError | retrying in 20s
+2026-07-21 01:52:34,677 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:34,677 | INFO | Retrying request to /chat/completions in 0.487534 seconds
+2026-07-21 01:52:37,402 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:37,403 | INFO | Retrying request to /chat/completions in 0.861884 seconds
+2026-07-21 01:52:40,553 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:40,553 | INFO | Retrying request to /chat/completions in 0.479189 seconds
+2026-07-21 01:52:40,857 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:40,866 | WARNING | [GeminiClient] ERROR | attempt=4 | error=RateLimitError | retrying in 30s
+2026-07-21 01:52:44,261 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:44,261 | INFO | Retrying request to /chat/completions in 0.840184 seconds
+2026-07-21 01:52:47,921 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:52:47,922 | WARNING | [GeminiClient] ERROR | attempt=4 | error=RateLimitError | retrying in 30s
+2026-07-21 01:53:14,760 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:14,760 | INFO | Retrying request to /chat/completions in 0.401054 seconds
+2026-07-21 01:53:16,813 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:16,813 | INFO | Retrying request to /chat/completions in 0.972192 seconds
+2026-07-21 01:53:19,196 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:19,197 | ERROR | [GeminiClient] FAILED | attempts=5 exhausted | RateLimitError: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}}
+2026-07-21 01:53:19,197 | WARNING | [Analyzer] API call failed for 1633257557982480 (quota_exceeded): All 5 attempts failed. Last error: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}} — Saving error recipe.
+2026-07-21 01:53:19,199 | WARNING | [Pipeline] [3/10] ERROR | 1633257557982480 | quota_exceeded
+2026-07-21 01:53:19,200 | INFO | [Pipeline] [4/10] SKIP (valid recipe exists) | 1681861453001298
+2026-07-21 01:53:19,200 | INFO | [Pipeline] [5/10] RETRYING (previous run recorded error 'api_failed') | 2338479253229907
+2026-07-21 01:53:19,200 | INFO | [Pipeline] [5/10] Analyzing | 2338479253229907
+2026-07-21 01:53:19,664 | INFO | [FrameExtractor] 4 frames extracted via OpenCV | video_0.mp4
+2026-07-21 01:53:19,744 | INFO | [MediaNormalizer] 2338479253229907 | type=video | frames=4
+2026-07-21 01:53:19,745 | INFO | [GeminiClient] REQUEST | images=4 | prompt_chars=8626
+2026-07-21 01:53:22,645 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:22,646 | INFO | Retrying request to /chat/completions in 0.396697 seconds
+2026-07-21 01:53:25,716 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:25,717 | INFO | Retrying request to /chat/completions in 0.963266 seconds
+2026-07-21 01:53:28,892 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:28,893 | ERROR | [GeminiClient] FAILED | attempts=5 exhausted | RateLimitError: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}}
+2026-07-21 01:53:28,893 | WARNING | [Analyzer] API call failed for 1633257557982480 (quota_exceeded): All 5 attempts failed. Last error: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}} — Saving error recipe.
+2026-07-21 01:53:28,894 | WARNING | [Pipeline] [3/10] ERROR | 1633257557982480 | quota_exceeded
+2026-07-21 01:53:28,895 | INFO | [Pipeline] [4/10] SKIP (valid recipe exists) | 1681861453001298
+2026-07-21 01:53:28,895 | INFO | [Pipeline] [5/10] RETRYING (previous run recorded error 'api_failed') | 2338479253229907
+2026-07-21 01:53:28,896 | INFO | [Pipeline] [5/10] Analyzing | 2338479253229907
+2026-07-21 01:53:29,323 | INFO | [FrameExtractor] 4 frames extracted via OpenCV | video_0.mp4
+2026-07-21 01:53:29,405 | INFO | [MediaNormalizer] 2338479253229907 | type=video | frames=4
+2026-07-21 01:53:29,405 | INFO | [GeminiClient] REQUEST | images=4 | prompt_chars=8626
+2026-07-21 01:53:38,637 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 200 OK"
+2026-07-21 01:53:38,645 | INFO | [GeminiClient] RESPONSE | status=ok | input_tokens=4670 | output_tokens=1204 | attempt=1
+2026-07-21 01:53:40,147 | INFO | [Analyzer] SUCCESS | 2338479253229907 | fingerprint_tags=8
+2026-07-21 01:53:40,149 | INFO | [Pipeline] [5/10] OK | 2338479253229907
+2026-07-21 01:53:40,149 | INFO | [Pipeline] [6/10] SKIP (valid recipe exists) | 3191242794596833
+2026-07-21 01:53:40,149 | INFO | [Pipeline] [7/10] RETRYING (previous run recorded error 'api_failed') | 4379510288974801
+2026-07-21 01:53:40,149 | INFO | [Pipeline] [7/10] Analyzing | 4379510288974801
+2026-07-21 01:53:40,678 | INFO | [FrameExtractor] 4 frames extracted via OpenCV | video_0.mp4
+2026-07-21 01:53:40,757 | INFO | [MediaNormalizer] 4379510288974801 | type=video | frames=4
+2026-07-21 01:53:40,757 | INFO | [GeminiClient] REQUEST | images=4 | prompt_chars=8626
+2026-07-21 01:53:43,331 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:43,331 | INFO | Retrying request to /chat/completions in 12.890000 seconds
+2026-07-21 01:53:47,179 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 200 OK"
+2026-07-21 01:53:47,179 | INFO | [GeminiClient] RESPONSE | status=ok | input_tokens=4670 | output_tokens=1163 | attempt=1
+2026-07-21 01:53:48,687 | INFO | [Analyzer] SUCCESS | 2338479253229907 | fingerprint_tags=1
+2026-07-21 01:53:48,687 | INFO | [Pipeline] [5/10] OK | 2338479253229907
+2026-07-21 01:53:48,687 | INFO | [Pipeline] [6/10] SKIP (valid recipe exists) | 3191242794596833
+2026-07-21 01:53:48,687 | INFO | [Pipeline] [7/10] RETRYING (previous run recorded error 'api_failed') | 4379510288974801
+2026-07-21 01:53:48,687 | INFO | [Pipeline] [7/10] Analyzing | 4379510288974801
+2026-07-21 01:53:49,182 | INFO | [FrameExtractor] 4 frames extracted via OpenCV | video_0.mp4
+2026-07-21 01:53:49,261 | INFO | [MediaNormalizer] 4379510288974801 | type=video | frames=4
+2026-07-21 01:53:49,261 | INFO | [GeminiClient] REQUEST | images=4 | prompt_chars=8626
+2026-07-21 01:53:52,436 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:53:52,446 | INFO | Retrying request to /chat/completions in 3.786000 seconds
+2026-07-21 01:54:00,407 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:54:00,408 | INFO | Retrying request to /chat/completions in 42.022000 seconds
+2026-07-21 01:54:18,376 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 200 OK"
+2026-07-21 01:54:18,379 | INFO | [GeminiClient] RESPONSE | status=ok | input_tokens=4670 | output_tokens=1178 | attempt=1
+2026-07-21 01:54:19,881 | INFO | [Analyzer] SUCCESS | 4379510288974801 | fingerprint_tags=1
+2026-07-21 01:54:19,885 | INFO | [Pipeline] [7/10] OK | 4379510288974801
+2026-07-21 01:54:19,885 | INFO | [Pipeline] [8/10] RETRYING (previous run recorded error 'api_failed') | 850420541433973
+2026-07-21 01:54:19,885 | INFO | [Pipeline] [8/10] Analyzing | 850420541433973
+2026-07-21 01:54:19,907 | INFO | [MediaNormalizer] 850420541433973 | type=carousel | frames=6
+2026-07-21 01:54:19,907 | INFO | [GeminiClient] REQUEST | images=6 | prompt_chars=8351
+2026-07-21 01:54:22,038 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:54:22,039 | INFO | Retrying request to /chat/completions in 20.475000 seconds
+2026-07-21 01:54:46,109 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:54:46,110 | WARNING | [GeminiClient] ERROR | attempt=1 | error=RateLimitError | retrying in 5s
+2026-07-21 01:54:55,061 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:54:55,062 | INFO | Retrying request to /chat/completions in 39.460000 seconds
+2026-07-21 01:55:00,848 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 200 OK"
+2026-07-21 01:55:00,848 | INFO | [GeminiClient] RESPONSE | status=ok | input_tokens=4063 | output_tokens=1188 | attempt=1
+2026-07-21 01:55:02,353 | INFO | [Analyzer] SUCCESS | 850420541433973 | fingerprint_tags=1
+2026-07-21 01:55:02,355 | INFO | [Pipeline] [8/10] OK | 850420541433973
+2026-07-21 01:55:02,356 | INFO | [Pipeline] [9/10] RETRYING (previous run recorded error 'api_failed') | 941088818724797
+2026-07-21 01:55:02,356 | INFO | [Pipeline] [9/10] Analyzing | 941088818724797
+2026-07-21 01:55:02,399 | INFO | [MediaNormalizer] 941088818724797 | type=carousel | frames=6
+2026-07-21 01:55:02,399 | INFO | [GeminiClient] REQUEST | images=6 | prompt_chars=8061
+2026-07-21 01:55:05,135 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:05,135 | INFO | Retrying request to /chat/completions in 0.376100 seconds
+2026-07-21 01:55:08,945 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:08,945 | INFO | Retrying request to /chat/completions in 0.794058 seconds
+2026-07-21 01:55:14,570 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:14,571 | WARNING | [GeminiClient] ERROR | attempt=1 | error=RateLimitError | retrying in 5s
+2026-07-21 01:55:23,388 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:23,389 | INFO | Retrying request to /chat/completions in 0.449467 seconds
+2026-07-21 01:55:26,976 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:26,977 | INFO | Retrying request to /chat/completions in 0.991440 seconds
+2026-07-21 01:55:31,049 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:31,049 | WARNING | [GeminiClient] ERROR | attempt=2 | error=RateLimitError | retrying in 10s
+2026-07-21 01:55:44,985 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:44,986 | INFO | Retrying request to /chat/completions in 0.452364 seconds
+2026-07-21 01:55:46,808 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:46,809 | INFO | Retrying request to /chat/completions in 0.828116 seconds
+2026-07-21 01:55:49,062 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:49,063 | WARNING | [GeminiClient] ERROR | attempt=3 | error=RateLimitError | retrying in 20s
+2026-07-21 01:55:55,663 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 200 OK"
+2026-07-21 01:55:55,664 | INFO | [GeminiClient] RESPONSE | status=ok | input_tokens=4670 | output_tokens=1213 | attempt=2
+2026-07-21 01:55:57,165 | INFO | [Analyzer] SUCCESS | 4379510288974801 | fingerprint_tags=8
+2026-07-21 01:55:57,167 | INFO | [Pipeline] [7/10] OK | 4379510288974801
+2026-07-21 01:55:57,168 | INFO | [Pipeline] [8/10] SKIP (valid recipe exists) | 850420541433973
+2026-07-21 01:55:57,169 | INFO | [Pipeline] [9/10] RETRYING (previous run recorded error 'api_failed') | 941088818724797
+2026-07-21 01:55:57,169 | INFO | [Pipeline] [9/10] Analyzing | 941088818724797
+2026-07-21 01:55:57,204 | INFO | [MediaNormalizer] 941088818724797 | type=carousel | frames=6
+2026-07-21 01:55:57,205 | INFO | [GeminiClient] REQUEST | images=6 | prompt_chars=8061
+2026-07-21 01:55:58,994 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:55:58,994 | INFO | Retrying request to /chat/completions in 0.492279 seconds
+2026-07-21 01:56:02,445 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:02,445 | INFO | Retrying request to /chat/completions in 0.844031 seconds
+2026-07-21 01:56:05,669 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:05,671 | WARNING | [GeminiClient] ERROR | attempt=1 | error=RateLimitError | retrying in 5s
+2026-07-21 01:56:13,470 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:13,470 | INFO | Retrying request to /chat/completions in 0.450576 seconds
+2026-07-21 01:56:15,127 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:15,127 | INFO | Retrying request to /chat/completions in 0.443506 seconds
+2026-07-21 01:56:16,726 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:16,730 | INFO | Retrying request to /chat/completions in 0.821846 seconds
+2026-07-21 01:56:18,167 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:18,168 | INFO | Retrying request to /chat/completions in 0.802372 seconds
+2026-07-21 01:56:19,983 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:19,984 | WARNING | [GeminiClient] ERROR | attempt=4 | error=RateLimitError | retrying in 30s
+2026-07-21 01:56:21,301 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:21,301 | WARNING | [GeminiClient] ERROR | attempt=2 | error=RateLimitError | retrying in 10s
+2026-07-21 01:56:35,789 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:35,789 | INFO | Retrying request to /chat/completions in 0.495468 seconds
+2026-07-21 01:56:39,168 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:39,169 | INFO | Retrying request to /chat/completions in 0.842176 seconds
+2026-07-21 01:56:42,867 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:42,869 | WARNING | [GeminiClient] ERROR | attempt=3 | error=RateLimitError | retrying in 20s
+2026-07-21 01:56:54,921 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:54,921 | INFO | Retrying request to /chat/completions in 0.477984 seconds
+2026-07-21 01:56:58,344 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:56:58,344 | INFO | Retrying request to /chat/completions in 0.969599 seconds
+2026-07-21 01:57:01,992 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:57:01,993 | ERROR | [GeminiClient] FAILED | attempts=5 exhausted | RateLimitError: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}}
+2026-07-21 01:57:01,993 | WARNING | [Analyzer] API call failed for 941088818724797 (quota_exceeded): All 5 attempts failed. Last error: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}} — Saving error recipe.
+2026-07-21 01:57:01,994 | WARNING | [Pipeline] [9/10] ERROR | 941088818724797 | quota_exceeded
+2026-07-21 01:57:01,995 | INFO | [Pipeline] [10/10] RETRYING (previous run recorded error 'api_failed') | 989596543646548
+2026-07-21 01:57:01,995 | INFO | [Pipeline] [10/10] Analyzing | 989596543646548
+2026-07-21 01:57:02,019 | INFO | [MediaNormalizer] 989596543646548 | type=carousel | frames=6
+2026-07-21 01:57:02,019 | INFO | [GeminiClient] REQUEST | images=6 | prompt_chars=8061
+2026-07-21 01:57:08,437 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:57:08,437 | INFO | Retrying request to /chat/completions in 0.376888 seconds
+2026-07-21 01:57:10,866 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:57:10,866 | INFO | Retrying request to /chat/completions in 0.979013 seconds
+2026-07-21 01:57:16,651 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:57:16,651 | WARNING | [GeminiClient] ERROR | attempt=4 | error=RateLimitError | retrying in 30s
+2026-07-21 01:57:18,950 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 200 OK"
+2026-07-21 01:57:18,952 | INFO | [GeminiClient] RESPONSE | status=ok | input_tokens=3996 | output_tokens=1168 | attempt=1
+2026-07-21 01:57:20,453 | INFO | [Analyzer] SUCCESS | 989596543646548 | fingerprint_tags=1
+2026-07-21 01:57:20,453 | INFO | [Pipeline] [10/10] OK | 989596543646548
+2026-07-21 01:57:20,453 | INFO | 
+[Pipeline] -- DONE -----------------------------
+  Total   : 10
+  Success : 4
+  Failed  : 2
+  Skipped : 4
+------------------------------------------------
+2026-07-21 01:57:56,396 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:57:56,396 | INFO | Retrying request to /chat/completions in 0.477866 seconds
+2026-07-21 01:58:01,511 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:58:01,513 | INFO | Retrying request to /chat/completions in 0.762761 seconds
+2026-07-21 01:58:10,042 | INFO | HTTP Request: POST https://aml-genai.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-08-01-preview "HTTP/1.1 429 Too Many Requests"
+2026-07-21 01:58:10,042 | ERROR | [GeminiClient] FAILED | attempts=5 exhausted | RateLimitError: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}}
+2026-07-21 01:58:10,042 | WARNING | [Analyzer] API call failed for 941088818724797 (quota_exceeded): All 5 attempts failed. Last error: Error code: 429 - {'error': {'message': 'Your requests to gpt-4o for gpt-4o in eastus have exceeded rate limit.', 'type': 'too_many_requests', 'param': None, 'code': 'rate_limit_exceeded'}} — Saving error recipe.
+2026-07-21 01:58:10,042 | WARNING | [Pipeline] [9/10] ERROR | 941088818724797 | quota_exceeded
+2026-07-21 01:58:10,042 | INFO | [Pipeline] [10/10] SKIP (valid recipe exists) | 989596543646548
+2026-07-21 01:58:10,042 | INFO | 
+[Pipeline] -- DONE -----------------------------
+  Total   : 10
+  Success : 2
+  Failed  : 2
+  Skipped : 6
+------------------------------------------------

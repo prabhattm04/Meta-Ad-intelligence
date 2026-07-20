@@ -1,0 +1,4229 @@
+{
+  "analysis_id": "ad12dae3-462a-4ecd-8658-ec8d702127e2",
+  "status": "completed",
+  "brands_analyzed": [
+    "purplle"
+  ],
+  "total_ads": 10,
+  "ads_embedded": 8,
+  "ads_skipped": 2,
+  "clusters": [
+    {
+      "cluster_id": "cluster_0",
+      "strategy_name": "Product Showcase Strategy",
+      "strategy_description": "This strategy utilizes a Product Showcase framework with a Offer hook.",
+      "copy_strategy": "Open with a Offer. Transition to a Product Showcase. Close with a clear Shop Now.",
+      "when_to_use": "Ideal for campaigns targeting Conversion.",
+      "when_not_to_use": "Avoid if looking for simple branding without transactional intent.",
+      "ideal_business_types": [
+        "Consumer Brands",
+        "E-commerce",
+        "DTC",
+        "Mobile Apps"
+      ],
+      "marketing_goal": "Conversion",
+      "number_of_ads": 4,
+      "frequency_percentage": 50.0,
+      "cluster_confidence": 0.6638,
+      "brands": [
+        "I Love Lakme",
+        "Purplle Makeup",
+        "Purplle.com",
+        "purplle"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "3191242794596833",
+          "brand": "Purplle.com",
+          "similarity_to_centroid": 0.9919,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "FOMO",
+              "Scarcity",
+              "Convenience",
+              "Trust"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1525657499047301",
+          "brand": "Purplle Makeup",
+          "similarity_to_centroid": 0.9918,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "FOMO",
+              "Scarcity",
+              "Urgency",
+              "Trust"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1681861453001298",
+          "brand": "I Love Lakme",
+          "similarity_to_centroid": 0.9828,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Authority"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "3191242794596833",
+          "brand": "Purplle.com",
+          "similarity_to_centroid": 0.9919,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "FOMO",
+              "Scarcity",
+              "Convenience",
+              "Trust"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1525657499047301",
+          "brand": "Purplle Makeup",
+          "similarity_to_centroid": 0.9918,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "FOMO",
+              "Scarcity",
+              "Urgency",
+              "Trust"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1681861453001298",
+          "brand": "I Love Lakme",
+          "similarity_to_centroid": 0.9828,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Authority"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1019925230672789",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.9672,
+          "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Before → After",
+            "dominant_hook": "Curiosity",
+            "dominant_psychology": [
+              "Transformation",
+              "FOMO",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Product Showcase",
+      "dominant_hook": "Offer",
+      "dominant_visual_style": [
+        "Product Close-up",
+        "Studio",
+        "Lifestyle"
+      ],
+      "dominant_psychology": [
+        "FOMO",
+        "Trust",
+        "Scarcity"
+      ],
+      "dominant_emotion": "Confidence",
+      "dominant_cta": "Shop Now",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW": 1,
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW": 1,
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW": 1
+      },
+      "dominant_features": [
+        "Before After",
+        "Curiosity",
+        "Transformation",
+        "Shop Now"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Product Showcase",
+        "dominant_hook": "Offer",
+        "dominant_psychology": [
+          "FOMO",
+          "Trust",
+          "Scarcity"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Shop Now",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.05604395270347595,
+        -0.0009603847283869982,
+        -0.015638425946235657,
+        -0.029364660382270813,
+        0.05153372138738632,
+        0.07488088309764862,
+        0.02292856201529503,
+        0.05921830236911774,
+        -0.038600124418735504,
+        -0.01848367415368557,
+        -0.00806646328419447,
+        -0.03575439006090164,
+        -0.02687356248497963,
+        -0.011822989210486412,
+        0.09949353337287903,
+        0.008951017633080482,
+        0.07161644101142883,
+        -0.00020571221830323339,
+        0.02847868576645851,
+        -0.03051646798849106,
+        -0.009930574335157871,
+        -0.019809693098068237,
+        0.019580084830522537,
+        0.12826135754585266,
+        -0.08177672326564789,
+        -0.026871196925640106,
+        -0.020825276151299477,
+        -0.011856122873723507,
+        -0.008113552816212177,
+        -0.0684264525771141,
+        -0.02956269681453705,
+        0.12184849381446838,
+        0.06007517874240875,
+        -0.05022761970758438,
+        0.05888364836573601,
+        0.05995539575815201,
+        0.049980416893959045,
+        -0.03501896560192108,
+        -0.047441836446523666,
+        -0.059068407863378525,
+        -0.06436213850975037,
+        -0.09891795367002487,
+        -0.07798679918050766,
+        -0.03375714272260666,
+        0.12116864323616028,
+        -0.0872349739074707,
+        0.016522254794836044,
+        -0.01474855002015829,
+        -0.004150215536355972,
+        0.05681554973125458,
+        -0.04203907400369644,
+        -0.06729322671890259,
+        -0.08313093334436417,
+        -0.029187757521867752,
+        -0.012138611637055874,
+        -0.020011549815535545,
+        0.029243867844343185,
+        -0.04627756401896477,
+        0.01736847497522831,
+        0.01967073604464531,
+        -0.01648659072816372,
+        -0.05945233255624771,
+        -0.06705638766288757,
+        0.07083107531070709,
+        0.05261075496673584,
+        -0.03160899505019188,
+        -0.07053367793560028,
+        0.09172285348176956,
+        -0.021519426256418228,
+        -0.04759679362177849,
+        -0.020233381539583206,
+        -0.03384514898061752,
+        0.022478029131889343,
+        -0.014849606901407242,
+        0.04485737532377243,
+        0.023646945133805275,
+        0.010424473322927952,
+        -0.033878393471241,
+        0.050460994243621826,
+        0.0013759841676801443,
+        0.050184398889541626,
+        0.008322489447891712,
+        -0.0356256403028965,
+        0.02841319516301155,
+        -0.02819119207561016,
+        0.004973883740603924,
+        -0.027549684047698975,
+        -0.07979784905910492,
+        -0.013899184763431549,
+        -0.004948597401380539,
+        -0.07572153210639954,
+        0.0015280017396435142,
+        0.05554889515042305,
+        0.02804502099752426,
+        -0.04727117344737053,
+        -0.04596341401338577,
+        -0.05592340975999832,
+        -0.0907539576292038,
+        0.06482148170471191,
+        0.057193905115127563,
+        -0.08084040135145187,
+        -0.012551014311611652,
+        0.05613517388701439,
+        -0.0428302064538002,
+        -0.013970605097711086,
+        -0.01880609057843685,
+        -0.005211389623582363,
+        0.03426646441221237,
+        0.04629006236791611,
+        0.03902198746800423,
+        -0.0733436718583107,
+        -0.01902388036251068,
+        0.04656942933797836,
+        -0.06572378426790237,
+        0.08192172646522522,
+        0.024861551821231842,
+        -0.06772122532129288,
+        0.011092109605669975,
+        0.07477659732103348,
+        -0.008263614028692245,
+        0.025294635444879532,
+        0.03441895171999931,
+        0.10253138095140457,
+        -0.014693399891257286,
+        -0.0137001508846879,
+        0.01675684005022049,
+        -0.03523484990000725,
+        5.344111028892995e-33,
+        0.007107168901711702,
+        0.04667345806956291,
+        0.007824732922017574,
+        0.12442879378795624,
+        0.03263600543141365,
+        0.008302650414407253,
+        0.01639522798359394,
+        -0.020231056958436966,
+        -0.07472407817840576,
+        0.05256075784564018,
+        0.029334895312786102,
+        0.1174793392419815,
+        -0.05214402824640274,
+        0.1524147242307663,
+        0.06591172516345978,
+        -0.06573127955198288,
+        -0.0327015221118927,
+        0.0011183419264853,
+        0.045631732791662216,
+        -0.03085584193468094,
+        -0.02247687056660652,
+        -0.01797233708202839,
+        0.0035786416847258806,
+        0.0319981649518013,
+        0.07377210259437561,
+        0.05607428774237633,
+        0.03897683322429657,
+        0.03199957311153412,
+        -0.03459125757217407,
+        0.021656567230820656,
+        -0.02715924382209778,
+        -0.015349362045526505,
+        0.0650087222456932,
+        -0.04904775694012642,
+        -0.03512350469827652,
+        -0.07074227929115295,
+        -0.015186548233032227,
+        -0.17037901282310486,
+        0.020823337137699127,
+        0.04886326938867569,
+        -0.07135573774576187,
+        0.03462943062186241,
+        -0.00795345101505518,
+        0.049832526594400406,
+        0.008461813442409039,
+        0.013571947813034058,
+        0.011642271652817726,
+        -0.025653602555394173,
+        0.042692262679338455,
+        0.09938694536685944,
+        -0.050114672631025314,
+        0.019947150722146034,
+        0.021434562280774117,
+        -0.03896117955446243,
+        -0.031539417803287506,
+        -0.10729914903640747,
+        -0.03053501807153225,
+        -0.08699271827936172,
+        0.009714491665363312,
+        -0.04793308302760124,
+        0.004358437843620777,
+        0.04005904495716095,
+        -0.026980571448802948,
+        -0.050338972359895706,
+        -0.12495435029268265,
+        0.015913384035229683,
+        0.02869289368391037,
+        -0.07896693050861359,
+        0.04814919829368591,
+        0.01801041141152382,
+        -0.06550601124763489,
+        0.008597305975854397,
+        -0.009021425619721413,
+        -0.03823354095220566,
+        0.07627154141664505,
+        -0.09698085486888885,
+        -0.049958035349845886,
+        -0.008648021146655083,
+        0.04230572283267975,
+        0.0054390206933021545,
+        0.0008557158289477229,
+        -0.03244232386350632,
+        0.03850603103637695,
+        0.023702578619122505,
+        -0.018359964713454247,
+        0.00294575490988791,
+        0.06363146752119064,
+        -0.11123976856470108,
+        -0.029588788747787476,
+        -0.017173288390040398,
+        -0.02698741853237152,
+        0.0233239084482193,
+        0.06999096274375916,
+        0.07604756951332092,
+        0.05181074142456055,
+        -4.986342711064508e-33,
+        0.021311236545443535,
+        -0.014863740652799606,
+        -0.028492387384176254,
+        0.02489800564944744,
+        0.11010098457336426,
+        -0.01493840292096138,
+        -0.026515059173107147,
+        -0.10762768983840942,
+        0.08939848095178604,
+        0.058667056262493134,
+        -0.03038104809820652,
+        -0.005844319239258766,
+        -0.020819678902626038,
+        0.018729204311966896,
+        -0.002583742141723633,
+        -0.040363460779190063,
+        0.07215564697980881,
+        -0.07963258028030396,
+        0.0001037955516949296,
+        -0.01761052943766117,
+        0.029335327446460724,
+        0.05870776250958443,
+        -0.05654916912317276,
+        -0.028420444577932358,
+        -0.03932317718863487,
+        -0.032533980906009674,
+        -0.05105948448181152,
+        -0.02151383087038994,
+        0.041633911430835724,
+        -0.013033738359808922,
+        0.008124521002173424,
+        -0.057739585638046265,
+        0.012035396881401539,
+        0.07590998709201813,
+        -0.029582500457763672,
+        0.009172067977488041,
+        0.06884025037288666,
+        -0.04974312335252762,
+        -0.015980519354343414,
+        -0.005408570170402527,
+        0.0727359801530838,
+        -0.08742661774158478,
+        -0.00956232100725174,
+        0.025379538536071777,
+        -0.09489252418279648,
+        0.019077671691775322,
+        0.003659783396869898,
+        -0.047493431717157364,
+        0.030392615124583244,
+        0.01991095393896103,
+        -0.014310909435153008,
+        0.022575601935386658,
+        -0.02773015946149826,
+        -0.0943034365773201,
+        -0.07898083329200745,
+        -0.016881970688700676,
+        0.03668519854545593,
+        -0.09568114578723907,
+        -0.04902602732181549,
+        0.09118615835905075,
+        0.08365285396575928,
+        0.055857427418231964,
+        0.015052435919642448,
+        -0.018471620976924896,
+        0.039634302258491516,
+        -0.04128709435462952,
+        -0.004667005036026239,
+        0.02798326127231121,
+        -0.05794348567724228,
+        0.014573615044355392,
+        -0.0068789878860116005,
+        0.018001560121774673,
+        -0.0584932304918766,
+        0.015317695215344429,
+        -0.05354968458414078,
+        -0.001699979417026043,
+        -0.07298833876848221,
+        -0.0027734923642128706,
+        0.022265911102294922,
+        -0.0504029244184494,
+        -0.043566737323999405,
+        -0.05365061014890671,
+        0.06762272864580154,
+        -0.004706190899014473,
+        0.03979742154479027,
+        0.09974724054336548,
+        0.004144210834056139,
+        0.033612675964832306,
+        0.0021955270785838366,
+        0.06654460728168488,
+        -0.024835549294948578,
+        0.00730504933744669,
+        -0.004128829576075077,
+        0.09548277407884598,
+        0.040076155215501785,
+        -3.5910851181597536e-08,
+        -0.004621521104127169,
+        -0.002493786858394742,
+        -0.0220961794257164,
+        0.024083664640784264,
+        0.0164947547018528,
+        0.014698619022965431,
+        -0.04175344482064247,
+        0.017705656588077545,
+        0.030381251126527786,
+        0.013695737347006798,
+        0.0019785952754318714,
+        0.11669997870922089,
+        -0.10013172775506973,
+        0.07690177857875824,
+        0.019536083564162254,
+        0.01899823360145092,
+        -0.013743649236857891,
+        0.05635049194097519,
+        -0.03933369368314743,
+        -0.031853754073381424,
+        0.05769394710659981,
+        0.12763264775276184,
+        -0.025031859055161476,
+        -0.09372887015342712,
+        -0.06279855966567993,
+        -0.018752027302980423,
+        0.012980673462152481,
+        0.11511611193418503,
+        0.04646584391593933,
+        0.0295548252761364,
+        0.01395739521831274,
+        -0.006869799457490444,
+        -0.0233280211687088,
+        0.019739143550395966,
+        0.058089762926101685,
+        -0.013518819585442543,
+        0.03313930705189705,
+        0.0490964874625206,
+        -0.04521370679140091,
+        0.05968671664595604,
+        0.016072768718004227,
+        0.01893634907901287,
+        -0.036269497126340866,
+        -0.0005131727084517479,
+        -0.04093378409743309,
+        0.07848866283893585,
+        -0.06320831179618835,
+        -0.030393272638320923,
+        -0.019295161589980125,
+        0.012255465611815453,
+        -0.04728056117892265,
+        -0.01775354892015457,
+        -0.05141892284154892,
+        0.01694503426551819,
+        0.05801311135292053,
+        0.003690614365041256,
+        0.02532770112156868,
+        -0.010248126462101936,
+        0.06203237920999527,
+        -0.016960499808192253,
+        0.06191319227218628,
+        -0.03477342799305916,
+        0.040577586740255356,
+        -0.002942935796454549
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 0.9561,
+        "min_cosine_similarity": 0.9282,
+        "max_cosine_similarity": 0.9944,
+        "recipe_hash_consistency": 0.25,
+        "taxonomy_consistency": 0.6875,
+        "embedding_cohesion": 0.9561,
+        "hdbscan_mean_probability": 0.6881
+      }
+    },
+    {
+      "cluster_id": "cluster_1",
+      "strategy_name": "Problem → Solution Strategy",
+      "strategy_description": "This strategy utilizes a Problem → Solution framework with a Question hook.",
+      "copy_strategy": "Open with a Question. Transition to a Problem → Solution. Close with a clear Shop Now.",
+      "when_to_use": "Ideal for campaigns targeting Conversion.",
+      "when_not_to_use": "Avoid if looking for simple branding without transactional intent.",
+      "ideal_business_types": [
+        "Consumer Brands",
+        "E-commerce",
+        "DTC",
+        "Mobile Apps"
+      ],
+      "marketing_goal": "Conversion",
+      "number_of_ads": 4,
+      "frequency_percentage": 50.0,
+      "cluster_confidence": 0.6889,
+      "brands": [
+        "purplle"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "989596543646548",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.929,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Relief"
+            ],
+            "dominant_emotion": "Trust",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2338479253229907",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.9259,
+          "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Question",
+            "dominant_psychology": [
+              "Convenience",
+              "Urgency",
+              "Transformation"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "850420541433973",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.9189,
+          "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Bold Statement",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "FOMO",
+              "Urgency"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "989596543646548",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.929,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Relief"
+            ],
+            "dominant_emotion": "Trust",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2338479253229907",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.9259,
+          "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Question",
+            "dominant_psychology": [
+              "Convenience",
+              "Urgency",
+              "Transformation"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "850420541433973",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.9189,
+          "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Bold Statement",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "FOMO",
+              "Urgency"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "4379510288974801",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.9033,
+          "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Question",
+            "dominant_psychology": [
+              "Convenience",
+              "Transformation",
+              "Urgency"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Problem → Solution",
+      "dominant_hook": "Question",
+      "dominant_visual_style": [
+        "Product Close-up",
+        "Lifestyle",
+        "Studio"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Urgency",
+        "Transformation"
+      ],
+      "dominant_emotion": "Confidence",
+      "dominant_cta": "Shop Now",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 2,
+        "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1
+      },
+      "dominant_features": [
+        "Problem Solution",
+        "Convenience",
+        "Feature Walkthrough",
+        "Shop Now CTA"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Question",
+        "dominant_psychology": [
+          "Convenience",
+          "Urgency",
+          "Transformation"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Shop Now",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.027729693800210953,
+        0.06918887048959732,
+        0.03820747882127762,
+        0.03386145830154419,
+        0.12951737642288208,
+        0.020661599934101105,
+        0.10915756970643997,
+        0.027119524776935577,
+        -0.030726773664355278,
+        -0.0709555596113205,
+        0.0552133172750473,
+        0.018722983077168465,
+        -0.014165101572871208,
+        -0.017406262457370758,
+        0.06845363974571228,
+        0.0018122855108231306,
+        0.03239724412560463,
+        0.0001339297741651535,
+        -0.0024035985115915537,
+        0.026203088462352753,
+        -0.012342465110123158,
+        0.02745477296411991,
+        0.02044012024998665,
+        0.049166806042194366,
+        -0.09983079135417938,
+        -0.01766706258058548,
+        -0.02246193215250969,
+        -0.00504390150308609,
+        -0.014534806832671165,
+        -0.01706591434776783,
+        0.04386470839381218,
+        0.04825891926884651,
+        0.06783503293991089,
+        -0.07625328749418259,
+        0.032266177237033844,
+        0.01893801800906658,
+        -0.010678140446543694,
+        -0.026735318824648857,
+        -0.03794116526842117,
+        0.0535607635974884,
+        -0.02207913063466549,
+        -0.1032298281788826,
+        -0.12350587546825409,
+        0.007515847682952881,
+        0.02865290641784668,
+        -0.06311027705669403,
+        0.017613951116800308,
+        0.04482235759496689,
+        0.042923860251903534,
+        0.008579865097999573,
+        -0.07648371160030365,
+        -0.10577040165662766,
+        -0.028665978461503983,
+        -0.14152732491493225,
+        -0.023620545864105225,
+        0.017920956015586853,
+        -0.03200807794928551,
+        -0.021298347041010857,
+        0.025904787704348564,
+        0.0025358840357512236,
+        0.0542176216840744,
+        -0.044288504868745804,
+        -0.035460859537124634,
+        0.08675366640090942,
+        0.04000804200768471,
+        -0.020118586719036102,
+        -0.046845532953739166,
+        0.008963679894804955,
+        -0.06542527675628662,
+        -0.031598351895809174,
+        0.013297843746840954,
+        -0.007063767872750759,
+        0.015077497810125351,
+        0.03129521384835243,
+        0.014243640936911106,
+        0.006726942956447601,
+        -0.02302272990345955,
+        -0.057993944734334946,
+        0.04537877440452576,
+        -0.002946635242551565,
+        0.0763142928481102,
+        -0.09178700298070908,
+        -0.07066383957862854,
+        0.01350952498614788,
+        -0.030420102179050446,
+        -0.028579795733094215,
+        0.030165113508701324,
+        -0.07222947478294373,
+        0.02249549888074398,
+        -0.01080002635717392,
+        -0.051576755940914154,
+        0.010404141619801521,
+        -0.05937457084655762,
+        0.007978858426213264,
+        -0.08489616960287094,
+        -0.06666571646928787,
+        -0.057197872549295425,
+        -0.029389983043074608,
+        -0.02254866249859333,
+        0.08949147909879684,
+        -0.03930145129561424,
+        0.03509030118584633,
+        0.06250310689210892,
+        -0.03988676145672798,
+        -0.010794974863529205,
+        -0.1086006760597229,
+        -0.0460372231900692,
+        0.07977987825870514,
+        0.035891249775886536,
+        0.0800047516822815,
+        -0.02934492751955986,
+        -0.055850476026535034,
+        0.01368450466543436,
+        -0.01172644179314375,
+        0.06852395832538605,
+        0.02496463805437088,
+        -0.048885468393564224,
+        -0.014604547992348671,
+        0.0874381735920906,
+        -0.024791352450847626,
+        0.08286447077989578,
+        0.04771097004413605,
+        0.020195746794342995,
+        -0.012578845955431461,
+        0.00439593056216836,
+        6.414868403226137e-05,
+        0.05192558467388153,
+        -2.49514177793782e-33,
+        -0.024507122114300728,
+        0.045166872441768646,
+        0.036058660596609116,
+        0.08383014053106308,
+        0.05741370841860771,
+        -0.01412638183683157,
+        -0.03715688735246658,
+        -0.03517685458064079,
+        -0.061050157994031906,
+        0.06956794857978821,
+        0.04839174449443817,
+        0.048961054533720016,
+        -0.062339022755622864,
+        0.15493063628673553,
+        -0.004893054254353046,
+        -0.0021956029813736677,
+        -0.058339037001132965,
+        -0.0037700587417930365,
+        0.017607949674129486,
+        0.01585160568356514,
+        -0.022397782653570175,
+        0.012822609394788742,
+        -0.06489412486553192,
+        0.006074712611734867,
+        -0.06451825052499771,
+        -0.0012336098589003086,
+        0.032566916197538376,
+        0.019221223890781403,
+        0.02762215957045555,
+        0.01465698890388012,
+        -0.035028308629989624,
+        0.028882121667265892,
+        -0.0014244143385440111,
+        -0.06885430961847305,
+        -0.027512449771165848,
+        0.012147090397775173,
+        -0.0023005306720733643,
+        -0.1131630688905716,
+        0.04969644546508789,
+        -0.01078931987285614,
+        -0.07924410700798035,
+        -0.0010849707759916782,
+        -0.0022712834179401398,
+        0.052681706845760345,
+        0.0245278961956501,
+        0.12238063663244247,
+        0.011018641293048859,
+        0.021991681307554245,
+        -0.046919677406549454,
+        0.08076849579811096,
+        -0.03534940630197525,
+        0.022673750296235085,
+        -0.008303411304950714,
+        0.03081922046840191,
+        -0.08581054210662842,
+        -0.06702429056167603,
+        -0.05127284675836563,
+        -0.06955355405807495,
+        0.015296202152967453,
+        -0.06731568276882172,
+        0.08001831918954849,
+        -0.00893157534301281,
+        -0.03420822694897652,
+        -0.03617500141263008,
+        -0.06864295899868011,
+        0.010546053759753704,
+        0.08557100594043732,
+        -0.06102364510297775,
+        -0.0006812337087467313,
+        0.025615423917770386,
+        -0.05033455044031143,
+        0.03181158006191254,
+        -0.0024762474931776524,
+        -0.03734992444515228,
+        -0.016489436849951744,
+        -0.003476776648312807,
+        -0.012480433098971844,
+        -0.00043257116340100765,
+        0.07343791425228119,
+        -0.024041928350925446,
+        0.06182128190994263,
+        -0.00954241119325161,
+        0.020901020616292953,
+        0.013081056997179985,
+        0.07139606028795242,
+        -0.020734835416078568,
+        -0.04722490534186363,
+        -0.05669058486819267,
+        -0.050864674150943756,
+        0.03623538091778755,
+        -0.02451598085463047,
+        0.047016698867082596,
+        -0.019501224160194397,
+        0.0978417843580246,
+        -0.007264389656484127,
+        -9.87301034292375e-35,
+        0.013588370755314827,
+        0.003063010051846504,
+        -0.013507621362805367,
+        0.08039609342813492,
+        0.03661986067891121,
+        -0.02404518984258175,
+        -0.04115859419107437,
+        0.029252968728542328,
+        0.06351783871650696,
+        0.06076359748840332,
+        -0.02840913087129593,
+        -0.006330990232527256,
+        0.015884429216384888,
+        0.007246524095535278,
+        0.01563815400004387,
+        0.015962596982717514,
+        0.08884245157241821,
+        0.011770760640501976,
+        -0.055348772555589676,
+        -0.021075133234262466,
+        0.046313900500535965,
+        0.05422631651163101,
+        -0.039790183305740356,
+        -0.018745964393019676,
+        -0.08375988900661469,
+        0.008656528778374195,
+        0.027318835258483887,
+        0.01755666919052601,
+        0.010503662750124931,
+        -0.024699266999959946,
+        0.012860406190156937,
+        -0.0836510956287384,
+        0.01670539565384388,
+        0.016803905367851257,
+        0.025748681277036667,
+        0.05790669098496437,
+        0.027987264096736908,
+        -0.08361464738845825,
+        -0.004695952869951725,
+        0.05429772287607193,
+        0.00990702211856842,
+        -0.09490905702114105,
+        -0.059940822422504425,
+        0.0015719168586656451,
+        -0.0008835587650537491,
+        0.015575582161545753,
+        0.049031902104616165,
+        -0.07125305384397507,
+        0.0007109574507921934,
+        0.020101875066757202,
+        -6.980355829000473e-05,
+        0.044751908630132675,
+        0.03512056916952133,
+        -0.04211636260151863,
+        -0.08580954372882843,
+        -0.024016011506319046,
+        -0.04660186171531677,
+        -0.008288032375276089,
+        -0.009950120933353901,
+        0.03422623872756958,
+        0.04658951982855797,
+        0.06988704204559326,
+        -0.0435369610786438,
+        -0.07135357707738876,
+        -0.013179844245314598,
+        -0.015123351477086544,
+        0.04368649423122406,
+        0.005070216953754425,
+        -0.05875993147492409,
+        0.0038350974209606647,
+        0.03937434405088425,
+        -0.008785499259829521,
+        -0.07681571692228317,
+        -0.05750693008303642,
+        -0.09693574160337448,
+        -0.051514334976673126,
+        -0.0007989583536982536,
+        -0.02196153625845909,
+        -0.04171968623995781,
+        -0.0013641996774822474,
+        -0.012432081624865532,
+        -0.052001744508743286,
+        0.06333097815513611,
+        0.03772434964776039,
+        0.02294638380408287,
+        0.04643610864877701,
+        -0.07404837757349014,
+        0.03632045164704323,
+        -0.07455877959728241,
+        0.08272328227758408,
+        -0.009253362193703651,
+        0.06392493098974228,
+        -0.09205958247184753,
+        0.07398180663585663,
+        -0.048287492245435715,
+        -4.708799750119397e-08,
+        0.018233979120850563,
+        -0.0059705437161028385,
+        0.03025839664041996,
+        -0.013980415649712086,
+        0.07226376980543137,
+        0.0030055269598960876,
+        0.00823531299829483,
+        -0.028266211971640587,
+        -0.0013576308265328407,
+        0.013265126384794712,
+        0.008729064837098122,
+        0.041961297392845154,
+        -0.03798014670610428,
+        0.0683780238032341,
+        0.00709187239408493,
+        0.01164953038096428,
+        -0.03968021273612976,
+        0.010225535370409489,
+        -0.03429277613759041,
+        -0.012374932877719402,
+        0.03746681660413742,
+        0.04298880696296692,
+        0.07673309743404388,
+        -0.04427267611026764,
+        -0.06105310097336769,
+        0.0023062594700604677,
+        0.00740673765540123,
+        0.050114840269088745,
+        0.015193191356956959,
+        -0.013593301177024841,
+        0.007617780473083258,
+        0.0392925962805748,
+        -0.007215291261672974,
+        0.035147424787282944,
+        -0.01805849000811577,
+        -0.029613787308335304,
+        0.00597686693072319,
+        -0.009884268045425415,
+        0.0042870426550507545,
+        -0.02198505401611328,
+        -0.06293333321809769,
+        -0.0233599953353405,
+        0.019512629136443138,
+        0.036558739840984344,
+        -0.03775990009307861,
+        0.02334914356470108,
+        0.001661492045968771,
+        -0.06277703493833542,
+        -0.04188498854637146,
+        0.08612757921218872,
+        -0.0801401138305664,
+        -0.04783107340335846,
+        0.02354830503463745,
+        0.04248008131980896,
+        0.025856243446469307,
+        -0.03034568950533867,
+        -0.04484168440103531,
+        0.023623744025826454,
+        0.012795869261026382,
+        0.08358290791511536,
+        0.05437469109892845,
+        -0.0038618948310613632,
+        0.01605493575334549,
+        0.02644868940114975
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 0.7934,
+        "min_cosine_similarity": 0.7491,
+        "max_cosine_similarity": 0.838,
+        "recipe_hash_consistency": 0.5,
+        "taxonomy_consistency": 0.625,
+        "embedding_cohesion": 0.7934,
+        "hdbscan_mean_probability": 0.9652
+      }
+    },
+    {
+      "cluster_id": "incomplete",
+      "strategy_name": "Analysis Incomplete",
+      "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+      "copy_strategy": "No strategy available.",
+      "when_to_use": "",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Awareness",
+      "number_of_ads": 2,
+      "frequency_percentage": 20.0,
+      "cluster_confidence": 0.0,
+      "brands": [
+        "purplle"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "1633257557982480",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1633257557982480\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "941088818724797",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\941088818724797\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "1633257557982480",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1633257557982480\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "941088818724797",
+          "brand": "purplle",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\941088818724797\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "dominant_framework": "",
+      "dominant_hook": "",
+      "dominant_visual_style": [],
+      "dominant_psychology": [],
+      "dominant_emotion": "",
+      "dominant_cta": "",
+      "common_recipe_flow": [],
+      "recipe_hashes": {},
+      "dominant_features": [],
+      "creative_recipe": {},
+      "centroid": null,
+      "similarity_statistics": null
+    }
+  ],
+  "brand_insights": {
+    "purplle": {
+      "brand": "purplle",
+      "total_ads": 5,
+      "creative_strategies": [
+        {
+          "name": "Problem → Solution Strategy",
+          "ads": 3,
+          "percentage": 60.0
+        },
+        {
+          "name": "Analysis Incomplete",
+          "ads": 2,
+          "percentage": 40.0
+        }
+      ],
+      "top_frameworks": [
+        "Problem → Solution",
+        "Before → After",
+        "Product Showcase",
+        "Feature Demonstration"
+      ],
+      "top_hooks": [
+        "Question",
+        "Curiosity",
+        "Bold Statement",
+        "Feature Reveal"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Transformation",
+        "Urgency",
+        "FOMO",
+        "Trust"
+      ],
+      "top_emotions": [
+        "Confidence",
+        "Excitement",
+        "Trust"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Lifestyle",
+        "Studio",
+        "POV"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "Problem → Solution Strategy",
+      "brand_similarity_score": 0.6843,
+      "dominant_hooks": [
+        "Question",
+        "Curiosity",
+        "Bold Statement",
+        "Feature Reveal"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution",
+        "Before → After",
+        "Product Showcase",
+        "Feature Demonstration"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Transformation",
+        "Urgency",
+        "FOMO",
+        "Trust"
+      ],
+      "dominant_emotions": [
+        "Confidence",
+        "Excitement",
+        "Trust"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    },
+    "Purplle Makeup": {
+      "brand": "Purplle Makeup",
+      "total_ads": 1,
+      "creative_strategies": [
+        {
+          "name": "Product Showcase Strategy",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "top_frameworks": [
+        "Product Showcase"
+      ],
+      "top_hooks": [
+        "Offer"
+      ],
+      "top_psychology": [
+        "FOMO",
+        "Scarcity",
+        "Urgency",
+        "Trust"
+      ],
+      "top_emotions": [
+        "Excitement"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Studio"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "Product Showcase Strategy",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Product Showcase"
+      ],
+      "dominant_psychology": [
+        "FOMO",
+        "Scarcity",
+        "Urgency",
+        "Trust"
+      ],
+      "dominant_emotions": [
+        "Excitement"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    },
+    "I Love Lakme": {
+      "brand": "I Love Lakme",
+      "total_ads": 1,
+      "creative_strategies": [
+        {
+          "name": "Product Showcase Strategy",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "top_frameworks": [
+        "Product Showcase"
+      ],
+      "top_hooks": [
+        "Feature Reveal"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Trust",
+        "Authority"
+      ],
+      "top_emotions": [
+        "Confidence"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Studio"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "Product Showcase Strategy",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Feature Reveal"
+      ],
+      "dominant_frameworks": [
+        "Product Showcase"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Trust",
+        "Authority"
+      ],
+      "dominant_emotions": [
+        "Confidence"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    },
+    "Purplle.com": {
+      "brand": "Purplle.com",
+      "total_ads": 1,
+      "creative_strategies": [
+        {
+          "name": "Product Showcase Strategy",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "top_frameworks": [
+        "Product Showcase"
+      ],
+      "top_hooks": [
+        "Offer"
+      ],
+      "top_psychology": [
+        "FOMO",
+        "Scarcity",
+        "Convenience",
+        "Trust"
+      ],
+      "top_emotions": [
+        "Excitement"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Studio"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "Product Showcase Strategy",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Product Showcase"
+      ],
+      "dominant_psychology": [
+        "FOMO",
+        "Scarcity",
+        "Convenience",
+        "Trust"
+      ],
+      "dominant_emotions": [
+        "Excitement"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    }
+  },
+  "multi_brand_insights": {
+    "total_ads": 8,
+    "brands": [
+      "I Love Lakme",
+      "Purplle Makeup",
+      "Purplle.com",
+      "purplle"
+    ],
+    "creative_strategy_distribution": [
+      {
+        "name": "Product Showcase Strategy",
+        "ads": 4,
+        "percentage": 50.0
+      },
+      {
+        "name": "Problem → Solution Strategy",
+        "ads": 4,
+        "percentage": 50.0
+      },
+      {
+        "name": "Analysis Incomplete",
+        "ads": 2,
+        "percentage": 25.0
+      }
+    ],
+    "shared_strategies": [
+      {
+        "strategy_name": "Product Showcase Strategy",
+        "brands": [
+          "I Love Lakme",
+          "Purplle Makeup",
+          "Purplle.com",
+          "purplle"
+        ],
+        "total_ads": 4
+      }
+    ],
+    "unique_brand_strategies": {
+      "I Love Lakme": [],
+      "Purplle Makeup": [],
+      "Purplle.com": [],
+      "purplle": [
+        "Problem → Solution Strategy",
+        "Analysis Incomplete"
+      ]
+    },
+    "dominant_psychology": [
+      "Convenience",
+      "Trust",
+      "FOMO",
+      "Urgency",
+      "Transformation"
+    ],
+    "dominant_hooks": [
+      "Offer",
+      "Feature Reveal",
+      "Question",
+      "Curiosity",
+      "Bold Statement"
+    ],
+    "dominant_frameworks": [
+      "Product Showcase",
+      "Problem → Solution",
+      "Before → After",
+      "Feature Demonstration"
+    ],
+    "dominant_cta": [
+      "Shop Now"
+    ],
+    "dominant_recipe": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+    "cross_brand_similarity": 0.6687,
+    "creative_overlap_matrix": {
+      "I Love Lakme": {
+        "I Love Lakme": 1.0,
+        "Purplle Makeup": 0.9661,
+        "Purplle.com": 0.9716,
+        "purplle": 0.5852
+      },
+      "Purplle Makeup": {
+        "I Love Lakme": 0.9661,
+        "Purplle Makeup": 1.0,
+        "Purplle.com": 0.9944,
+        "purplle": 0.6019
+      },
+      "Purplle.com": {
+        "I Love Lakme": 0.9716,
+        "Purplle Makeup": 0.9944,
+        "Purplle.com": 1.0,
+        "purplle": 0.6028
+      },
+      "purplle": {
+        "I Love Lakme": 0.5852,
+        "Purplle Makeup": 0.6019,
+        "Purplle.com": 0.6028,
+        "purplle": 0.6843
+      }
+    }
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+    "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+    "dominant_strategy": "Lifestyle Product Integration",
+    "recommended_recipe": {
+      "hook": "Lifestyle Situation",
+      "framework": "Problem → Solution",
+      "visual_style": "Lifestyle",
+      "psychology": [
+        "Convenience",
+        "Transformation",
+        "Identity"
+      ],
+      "emotion": "Relief",
+      "cta": "Learn More"
+    },
+    "recommended_hooks": [
+      "Lifestyle Situation",
+      "Pain Point",
+      "Question",
+      "Bold Statement",
+      "Feature Reveal"
+    ],
+    "recommended_frameworks": [
+      "Problem → Solution",
+      "Lifestyle → Product",
+      "Feature Demonstration",
+      "Before → After"
+    ],
+    "recommended_psychology": [
+      "Convenience",
+      "Identity",
+      "Transformation",
+      "Social Proof",
+      "Aspiration"
+    ],
+    "recommended_visual_style": [
+      "Lifestyle",
+      "Product Close-up",
+      "UGC",
+      "Studio"
+    ],
+    "recommended_cta": "Learn More",
+    "creative_guidelines": [
+      "Open with a relatable lifestyle situation before introducing the product",
+      "Lead with a clear and specific problem rather than a vague benefit",
+      "Let the product appear naturally within the content flow",
+      "Use real-world usage scenarios over staged studio shots",
+      "End with a low-friction CTA that invites exploration rather than demands purchase"
+    ],
+    "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+    "avoid_patterns": [
+      "Hard-sell discount messaging without lifestyle context",
+      "Feature-only demonstrations without emotional framing",
+      "High-urgency countdown-style CTAs",
+      "Overly polished studio-only visuals without authentic context"
+    ],
+    "marketing_recommendations": [
+      "Prioritize lifestyle integration over pure product showcase",
+      "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+      "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+      "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+      "Maintain visual consistency across carousel formats using lifestyle imagery"
+    ]
+  },
+  "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning.",
+  "similarity_graph": {
+    "1019925230672789": [
+      {
+        "ad_id": "1525657499047301",
+        "brand": "Purplle Makeup",
+        "similarity_score": 0.9409,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 0.9356,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1681861453001298",
+        "brand": "I Love Lakme",
+        "similarity_score": 0.9282,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "similarity_score": 0.5708,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2338479253229907",
+        "brand": "purplle",
+        "similarity_score": 0.5407,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "purplle",
+        "similarity_score": 0.5007,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "850420541433973",
+        "brand": "purplle",
+        "similarity_score": 0.4701,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1525657499047301": [
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 0.9944,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1681861453001298",
+        "brand": "I Love Lakme",
+        "similarity_score": 0.9661,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "purplle",
+        "similarity_score": 0.9409,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "similarity_score": 0.5845,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2338479253229907",
+        "brand": "purplle",
+        "similarity_score": 0.5196,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "purplle",
+        "similarity_score": 0.4837,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "850420541433973",
+        "brand": "purplle",
+        "similarity_score": 0.4808,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1681861453001298": [
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 0.9716,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1525657499047301",
+        "brand": "Purplle Makeup",
+        "similarity_score": 0.9661,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "purplle",
+        "similarity_score": 0.9282,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "similarity_score": 0.5799,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2338479253229907",
+        "brand": "purplle",
+        "similarity_score": 0.4886,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "purplle",
+        "similarity_score": 0.4656,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "850420541433973",
+        "brand": "purplle",
+        "similarity_score": 0.4638,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "2338479253229907": [
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "similarity_score": 0.838,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "purplle",
+        "similarity_score": 0.7945,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "850420541433973",
+        "brand": "purplle",
+        "similarity_score": 0.7722,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "purplle",
+        "similarity_score": 0.5407,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1525657499047301",
+        "brand": "Purplle Makeup",
+        "similarity_score": 0.5196,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 0.5194,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1681861453001298",
+        "brand": "I Love Lakme",
+        "similarity_score": 0.4886,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "3191242794596833": [
+      {
+        "ad_id": "1525657499047301",
+        "brand": "Purplle Makeup",
+        "similarity_score": 0.9944,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1681861453001298",
+        "brand": "I Love Lakme",
+        "similarity_score": 0.9716,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "purplle",
+        "similarity_score": 0.9356,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "similarity_score": 0.5896,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2338479253229907",
+        "brand": "purplle",
+        "similarity_score": 0.5194,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "purplle",
+        "similarity_score": 0.4876,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "850420541433973",
+        "brand": "purplle",
+        "similarity_score": 0.482,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "4379510288974801": [
+      {
+        "ad_id": "2338479253229907",
+        "brand": "purplle",
+        "similarity_score": 0.7945,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "850420541433973",
+        "brand": "purplle",
+        "similarity_score": 0.7778,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "similarity_score": 0.7491,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "purplle",
+        "similarity_score": 0.5007,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 0.4876,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1525657499047301",
+        "brand": "Purplle Makeup",
+        "similarity_score": 0.4837,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1681861453001298",
+        "brand": "I Love Lakme",
+        "similarity_score": 0.4656,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "850420541433973": [
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "similarity_score": 0.8288,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "purplle",
+        "similarity_score": 0.7778,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2338479253229907",
+        "brand": "purplle",
+        "similarity_score": 0.7722,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 0.482,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1525657499047301",
+        "brand": "Purplle Makeup",
+        "similarity_score": 0.4808,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "purplle",
+        "similarity_score": 0.4701,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1681861453001298",
+        "brand": "I Love Lakme",
+        "similarity_score": 0.4638,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "989596543646548": [
+      {
+        "ad_id": "2338479253229907",
+        "brand": "purplle",
+        "similarity_score": 0.838,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "850420541433973",
+        "brand": "purplle",
+        "similarity_score": 0.8288,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "purplle",
+        "similarity_score": 0.7491,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 0.5896,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1525657499047301",
+        "brand": "Purplle Makeup",
+        "similarity_score": 0.5845,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1681861453001298",
+        "brand": "I Love Lakme",
+        "similarity_score": 0.5799,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "purplle",
+        "similarity_score": 0.5708,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ]
+  },
+  "dashboard": {
+    "analysis_id": "ad12dae3-462a-4ecd-8658-ec8d702127e2",
+    "generated_at": "2026-07-20T20:27:58.768455+00:00",
+    "overview": {
+      "total_ads": 10,
+      "brands_analyzed": [
+        "purplle"
+      ],
+      "total_strategies_discovered": 3,
+      "top_strategy": "Product Showcase Strategy",
+      "top_strategy_percentage": 50.0,
+      "cross_brand_similarity": 0.6687,
+      "noise_ads": 0,
+      "ads_with_embeddings": 8
+    },
+    "strategy_distribution": [
+      {
+        "name": "Product Showcase Strategy",
+        "ads": 4,
+        "percentage": 50.0
+      },
+      {
+        "name": "Problem → Solution Strategy",
+        "ads": 4,
+        "percentage": 50.0
+      },
+      {
+        "name": "Analysis Incomplete",
+        "ads": 2,
+        "percentage": 20.0
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "cluster_0",
+        "strategy_name": "Product Showcase Strategy",
+        "strategy_description": "This strategy utilizes a Product Showcase framework with a Offer hook.",
+        "copy_strategy": "Open with a Offer. Transition to a Product Showcase. Close with a clear Shop Now.",
+        "when_to_use": "Ideal for campaigns targeting Conversion.",
+        "when_not_to_use": "Avoid if looking for simple branding without transactional intent.",
+        "ideal_business_types": [
+          "Consumer Brands",
+          "E-commerce",
+          "DTC",
+          "Mobile Apps"
+        ],
+        "marketing_goal": "Conversion",
+        "number_of_ads": 4,
+        "frequency_percentage": 50.0,
+        "cluster_confidence": 0.6638,
+        "brands": [
+          "I Love Lakme",
+          "Purplle Makeup",
+          "Purplle.com",
+          "purplle"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "3191242794596833",
+            "brand": "Purplle.com",
+            "similarity_to_centroid": 0.9919,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "FOMO",
+                "Scarcity",
+                "Convenience",
+                "Trust"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1525657499047301",
+            "brand": "Purplle Makeup",
+            "similarity_to_centroid": 0.9918,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "FOMO",
+                "Scarcity",
+                "Urgency",
+                "Trust"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1681861453001298",
+            "brand": "I Love Lakme",
+            "similarity_to_centroid": 0.9828,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Authority"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "3191242794596833",
+            "brand": "Purplle.com",
+            "similarity_to_centroid": 0.9919,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "FOMO",
+                "Scarcity",
+                "Convenience",
+                "Trust"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1525657499047301",
+            "brand": "Purplle Makeup",
+            "similarity_to_centroid": 0.9918,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1525657499047301\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "FOMO",
+                "Scarcity",
+                "Urgency",
+                "Trust"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1681861453001298",
+            "brand": "I Love Lakme",
+            "similarity_to_centroid": 0.9828,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1681861453001298\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Authority"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1019925230672789",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.9672,
+            "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Before → After",
+              "dominant_hook": "Curiosity",
+              "dominant_psychology": [
+                "Transformation",
+                "FOMO",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Product Showcase",
+        "dominant_hook": "Offer",
+        "dominant_visual_style": [
+          "Product Close-up",
+          "Studio",
+          "Lifestyle"
+        ],
+        "dominant_psychology": [
+          "FOMO",
+          "Trust",
+          "Scarcity"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Shop Now",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW": 1,
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW": 1,
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW": 1
+        },
+        "dominant_features": [
+          "Before After",
+          "Curiosity",
+          "Transformation",
+          "Shop Now"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Product Showcase",
+          "dominant_hook": "Offer",
+          "dominant_psychology": [
+            "FOMO",
+            "Trust",
+            "Scarcity"
+          ],
+          "dominant_emotion": "Confidence",
+          "dominant_cta": "Shop Now",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.05604395270347595,
+          -0.0009603847283869982,
+          -0.015638425946235657,
+          -0.029364660382270813,
+          0.05153372138738632,
+          0.07488088309764862,
+          0.02292856201529503,
+          0.05921830236911774,
+          -0.038600124418735504,
+          -0.01848367415368557,
+          -0.00806646328419447,
+          -0.03575439006090164,
+          -0.02687356248497963,
+          -0.011822989210486412,
+          0.09949353337287903,
+          0.008951017633080482,
+          0.07161644101142883,
+          -0.00020571221830323339,
+          0.02847868576645851,
+          -0.03051646798849106,
+          -0.009930574335157871,
+          -0.019809693098068237,
+          0.019580084830522537,
+          0.12826135754585266,
+          -0.08177672326564789,
+          -0.026871196925640106,
+          -0.020825276151299477,
+          -0.011856122873723507,
+          -0.008113552816212177,
+          -0.0684264525771141,
+          -0.02956269681453705,
+          0.12184849381446838,
+          0.06007517874240875,
+          -0.05022761970758438,
+          0.05888364836573601,
+          0.05995539575815201,
+          0.049980416893959045,
+          -0.03501896560192108,
+          -0.047441836446523666,
+          -0.059068407863378525,
+          -0.06436213850975037,
+          -0.09891795367002487,
+          -0.07798679918050766,
+          -0.03375714272260666,
+          0.12116864323616028,
+          -0.0872349739074707,
+          0.016522254794836044,
+          -0.01474855002015829,
+          -0.004150215536355972,
+          0.05681554973125458,
+          -0.04203907400369644,
+          -0.06729322671890259,
+          -0.08313093334436417,
+          -0.029187757521867752,
+          -0.012138611637055874,
+          -0.020011549815535545,
+          0.029243867844343185,
+          -0.04627756401896477,
+          0.01736847497522831,
+          0.01967073604464531,
+          -0.01648659072816372,
+          -0.05945233255624771,
+          -0.06705638766288757,
+          0.07083107531070709,
+          0.05261075496673584,
+          -0.03160899505019188,
+          -0.07053367793560028,
+          0.09172285348176956,
+          -0.021519426256418228,
+          -0.04759679362177849,
+          -0.020233381539583206,
+          -0.03384514898061752,
+          0.022478029131889343,
+          -0.014849606901407242,
+          0.04485737532377243,
+          0.023646945133805275,
+          0.010424473322927952,
+          -0.033878393471241,
+          0.050460994243621826,
+          0.0013759841676801443,
+          0.050184398889541626,
+          0.008322489447891712,
+          -0.0356256403028965,
+          0.02841319516301155,
+          -0.02819119207561016,
+          0.004973883740603924,
+          -0.027549684047698975,
+          -0.07979784905910492,
+          -0.013899184763431549,
+          -0.004948597401380539,
+          -0.07572153210639954,
+          0.0015280017396435142,
+          0.05554889515042305,
+          0.02804502099752426,
+          -0.04727117344737053,
+          -0.04596341401338577,
+          -0.05592340975999832,
+          -0.0907539576292038,
+          0.06482148170471191,
+          0.057193905115127563,
+          -0.08084040135145187,
+          -0.012551014311611652,
+          0.05613517388701439,
+          -0.0428302064538002,
+          -0.013970605097711086,
+          -0.01880609057843685,
+          -0.005211389623582363,
+          0.03426646441221237,
+          0.04629006236791611,
+          0.03902198746800423,
+          -0.0733436718583107,
+          -0.01902388036251068,
+          0.04656942933797836,
+          -0.06572378426790237,
+          0.08192172646522522,
+          0.024861551821231842,
+          -0.06772122532129288,
+          0.011092109605669975,
+          0.07477659732103348,
+          -0.008263614028692245,
+          0.025294635444879532,
+          0.03441895171999931,
+          0.10253138095140457,
+          -0.014693399891257286,
+          -0.0137001508846879,
+          0.01675684005022049,
+          -0.03523484990000725,
+          5.344111028892995e-33,
+          0.007107168901711702,
+          0.04667345806956291,
+          0.007824732922017574,
+          0.12442879378795624,
+          0.03263600543141365,
+          0.008302650414407253,
+          0.01639522798359394,
+          -0.020231056958436966,
+          -0.07472407817840576,
+          0.05256075784564018,
+          0.029334895312786102,
+          0.1174793392419815,
+          -0.05214402824640274,
+          0.1524147242307663,
+          0.06591172516345978,
+          -0.06573127955198288,
+          -0.0327015221118927,
+          0.0011183419264853,
+          0.045631732791662216,
+          -0.03085584193468094,
+          -0.02247687056660652,
+          -0.01797233708202839,
+          0.0035786416847258806,
+          0.0319981649518013,
+          0.07377210259437561,
+          0.05607428774237633,
+          0.03897683322429657,
+          0.03199957311153412,
+          -0.03459125757217407,
+          0.021656567230820656,
+          -0.02715924382209778,
+          -0.015349362045526505,
+          0.0650087222456932,
+          -0.04904775694012642,
+          -0.03512350469827652,
+          -0.07074227929115295,
+          -0.015186548233032227,
+          -0.17037901282310486,
+          0.020823337137699127,
+          0.04886326938867569,
+          -0.07135573774576187,
+          0.03462943062186241,
+          -0.00795345101505518,
+          0.049832526594400406,
+          0.008461813442409039,
+          0.013571947813034058,
+          0.011642271652817726,
+          -0.025653602555394173,
+          0.042692262679338455,
+          0.09938694536685944,
+          -0.050114672631025314,
+          0.019947150722146034,
+          0.021434562280774117,
+          -0.03896117955446243,
+          -0.031539417803287506,
+          -0.10729914903640747,
+          -0.03053501807153225,
+          -0.08699271827936172,
+          0.009714491665363312,
+          -0.04793308302760124,
+          0.004358437843620777,
+          0.04005904495716095,
+          -0.026980571448802948,
+          -0.050338972359895706,
+          -0.12495435029268265,
+          0.015913384035229683,
+          0.02869289368391037,
+          -0.07896693050861359,
+          0.04814919829368591,
+          0.01801041141152382,
+          -0.06550601124763489,
+          0.008597305975854397,
+          -0.009021425619721413,
+          -0.03823354095220566,
+          0.07627154141664505,
+          -0.09698085486888885,
+          -0.049958035349845886,
+          -0.008648021146655083,
+          0.04230572283267975,
+          0.0054390206933021545,
+          0.0008557158289477229,
+          -0.03244232386350632,
+          0.03850603103637695,
+          0.023702578619122505,
+          -0.018359964713454247,
+          0.00294575490988791,
+          0.06363146752119064,
+          -0.11123976856470108,
+          -0.029588788747787476,
+          -0.017173288390040398,
+          -0.02698741853237152,
+          0.0233239084482193,
+          0.06999096274375916,
+          0.07604756951332092,
+          0.05181074142456055,
+          -4.986342711064508e-33,
+          0.021311236545443535,
+          -0.014863740652799606,
+          -0.028492387384176254,
+          0.02489800564944744,
+          0.11010098457336426,
+          -0.01493840292096138,
+          -0.026515059173107147,
+          -0.10762768983840942,
+          0.08939848095178604,
+          0.058667056262493134,
+          -0.03038104809820652,
+          -0.005844319239258766,
+          -0.020819678902626038,
+          0.018729204311966896,
+          -0.002583742141723633,
+          -0.040363460779190063,
+          0.07215564697980881,
+          -0.07963258028030396,
+          0.0001037955516949296,
+          -0.01761052943766117,
+          0.029335327446460724,
+          0.05870776250958443,
+          -0.05654916912317276,
+          -0.028420444577932358,
+          -0.03932317718863487,
+          -0.032533980906009674,
+          -0.05105948448181152,
+          -0.02151383087038994,
+          0.041633911430835724,
+          -0.013033738359808922,
+          0.008124521002173424,
+          -0.057739585638046265,
+          0.012035396881401539,
+          0.07590998709201813,
+          -0.029582500457763672,
+          0.009172067977488041,
+          0.06884025037288666,
+          -0.04974312335252762,
+          -0.015980519354343414,
+          -0.005408570170402527,
+          0.0727359801530838,
+          -0.08742661774158478,
+          -0.00956232100725174,
+          0.025379538536071777,
+          -0.09489252418279648,
+          0.019077671691775322,
+          0.003659783396869898,
+          -0.047493431717157364,
+          0.030392615124583244,
+          0.01991095393896103,
+          -0.014310909435153008,
+          0.022575601935386658,
+          -0.02773015946149826,
+          -0.0943034365773201,
+          -0.07898083329200745,
+          -0.016881970688700676,
+          0.03668519854545593,
+          -0.09568114578723907,
+          -0.04902602732181549,
+          0.09118615835905075,
+          0.08365285396575928,
+          0.055857427418231964,
+          0.015052435919642448,
+          -0.018471620976924896,
+          0.039634302258491516,
+          -0.04128709435462952,
+          -0.004667005036026239,
+          0.02798326127231121,
+          -0.05794348567724228,
+          0.014573615044355392,
+          -0.0068789878860116005,
+          0.018001560121774673,
+          -0.0584932304918766,
+          0.015317695215344429,
+          -0.05354968458414078,
+          -0.001699979417026043,
+          -0.07298833876848221,
+          -0.0027734923642128706,
+          0.022265911102294922,
+          -0.0504029244184494,
+          -0.043566737323999405,
+          -0.05365061014890671,
+          0.06762272864580154,
+          -0.004706190899014473,
+          0.03979742154479027,
+          0.09974724054336548,
+          0.004144210834056139,
+          0.033612675964832306,
+          0.0021955270785838366,
+          0.06654460728168488,
+          -0.024835549294948578,
+          0.00730504933744669,
+          -0.004128829576075077,
+          0.09548277407884598,
+          0.040076155215501785,
+          -3.5910851181597536e-08,
+          -0.004621521104127169,
+          -0.002493786858394742,
+          -0.0220961794257164,
+          0.024083664640784264,
+          0.0164947547018528,
+          0.014698619022965431,
+          -0.04175344482064247,
+          0.017705656588077545,
+          0.030381251126527786,
+          0.013695737347006798,
+          0.0019785952754318714,
+          0.11669997870922089,
+          -0.10013172775506973,
+          0.07690177857875824,
+          0.019536083564162254,
+          0.01899823360145092,
+          -0.013743649236857891,
+          0.05635049194097519,
+          -0.03933369368314743,
+          -0.031853754073381424,
+          0.05769394710659981,
+          0.12763264775276184,
+          -0.025031859055161476,
+          -0.09372887015342712,
+          -0.06279855966567993,
+          -0.018752027302980423,
+          0.012980673462152481,
+          0.11511611193418503,
+          0.04646584391593933,
+          0.0295548252761364,
+          0.01395739521831274,
+          -0.006869799457490444,
+          -0.0233280211687088,
+          0.019739143550395966,
+          0.058089762926101685,
+          -0.013518819585442543,
+          0.03313930705189705,
+          0.0490964874625206,
+          -0.04521370679140091,
+          0.05968671664595604,
+          0.016072768718004227,
+          0.01893634907901287,
+          -0.036269497126340866,
+          -0.0005131727084517479,
+          -0.04093378409743309,
+          0.07848866283893585,
+          -0.06320831179618835,
+          -0.030393272638320923,
+          -0.019295161589980125,
+          0.012255465611815453,
+          -0.04728056117892265,
+          -0.01775354892015457,
+          -0.05141892284154892,
+          0.01694503426551819,
+          0.05801311135292053,
+          0.003690614365041256,
+          0.02532770112156868,
+          -0.010248126462101936,
+          0.06203237920999527,
+          -0.016960499808192253,
+          0.06191319227218628,
+          -0.03477342799305916,
+          0.040577586740255356,
+          -0.002942935796454549
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 0.9561,
+          "min_cosine_similarity": 0.9282,
+          "max_cosine_similarity": 0.9944,
+          "recipe_hash_consistency": 0.25,
+          "taxonomy_consistency": 0.6875,
+          "embedding_cohesion": 0.9561,
+          "hdbscan_mean_probability": 0.6881
+        }
+      },
+      {
+        "cluster_id": "cluster_1",
+        "strategy_name": "Problem → Solution Strategy",
+        "strategy_description": "This strategy utilizes a Problem → Solution framework with a Question hook.",
+        "copy_strategy": "Open with a Question. Transition to a Problem → Solution. Close with a clear Shop Now.",
+        "when_to_use": "Ideal for campaigns targeting Conversion.",
+        "when_not_to_use": "Avoid if looking for simple branding without transactional intent.",
+        "ideal_business_types": [
+          "Consumer Brands",
+          "E-commerce",
+          "DTC",
+          "Mobile Apps"
+        ],
+        "marketing_goal": "Conversion",
+        "number_of_ads": 4,
+        "frequency_percentage": 50.0,
+        "cluster_confidence": 0.6889,
+        "brands": [
+          "purplle"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "989596543646548",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.929,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Relief"
+              ],
+              "dominant_emotion": "Trust",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2338479253229907",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.9259,
+            "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Question",
+              "dominant_psychology": [
+                "Convenience",
+                "Urgency",
+                "Transformation"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "850420541433973",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.9189,
+            "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Bold Statement",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "FOMO",
+                "Urgency"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "989596543646548",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.929,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Relief"
+              ],
+              "dominant_emotion": "Trust",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2338479253229907",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.9259,
+            "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Question",
+              "dominant_psychology": [
+                "Convenience",
+                "Urgency",
+                "Transformation"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "850420541433973",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.9189,
+            "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\850420541433973\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Bold Statement",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "FOMO",
+                "Urgency"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "4379510288974801",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.9033,
+            "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Question",
+              "dominant_psychology": [
+                "Convenience",
+                "Transformation",
+                "Urgency"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Question",
+        "dominant_visual_style": [
+          "Product Close-up",
+          "Lifestyle",
+          "Studio"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Urgency",
+          "Transformation"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Shop Now",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 2,
+          "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1
+        },
+        "dominant_features": [
+          "Problem Solution",
+          "Convenience",
+          "Feature Walkthrough",
+          "Shop Now CTA"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Problem → Solution",
+          "dominant_hook": "Question",
+          "dominant_psychology": [
+            "Convenience",
+            "Urgency",
+            "Transformation"
+          ],
+          "dominant_emotion": "Confidence",
+          "dominant_cta": "Shop Now",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.027729693800210953,
+          0.06918887048959732,
+          0.03820747882127762,
+          0.03386145830154419,
+          0.12951737642288208,
+          0.020661599934101105,
+          0.10915756970643997,
+          0.027119524776935577,
+          -0.030726773664355278,
+          -0.0709555596113205,
+          0.0552133172750473,
+          0.018722983077168465,
+          -0.014165101572871208,
+          -0.017406262457370758,
+          0.06845363974571228,
+          0.0018122855108231306,
+          0.03239724412560463,
+          0.0001339297741651535,
+          -0.0024035985115915537,
+          0.026203088462352753,
+          -0.012342465110123158,
+          0.02745477296411991,
+          0.02044012024998665,
+          0.049166806042194366,
+          -0.09983079135417938,
+          -0.01766706258058548,
+          -0.02246193215250969,
+          -0.00504390150308609,
+          -0.014534806832671165,
+          -0.01706591434776783,
+          0.04386470839381218,
+          0.04825891926884651,
+          0.06783503293991089,
+          -0.07625328749418259,
+          0.032266177237033844,
+          0.01893801800906658,
+          -0.010678140446543694,
+          -0.026735318824648857,
+          -0.03794116526842117,
+          0.0535607635974884,
+          -0.02207913063466549,
+          -0.1032298281788826,
+          -0.12350587546825409,
+          0.007515847682952881,
+          0.02865290641784668,
+          -0.06311027705669403,
+          0.017613951116800308,
+          0.04482235759496689,
+          0.042923860251903534,
+          0.008579865097999573,
+          -0.07648371160030365,
+          -0.10577040165662766,
+          -0.028665978461503983,
+          -0.14152732491493225,
+          -0.023620545864105225,
+          0.017920956015586853,
+          -0.03200807794928551,
+          -0.021298347041010857,
+          0.025904787704348564,
+          0.0025358840357512236,
+          0.0542176216840744,
+          -0.044288504868745804,
+          -0.035460859537124634,
+          0.08675366640090942,
+          0.04000804200768471,
+          -0.020118586719036102,
+          -0.046845532953739166,
+          0.008963679894804955,
+          -0.06542527675628662,
+          -0.031598351895809174,
+          0.013297843746840954,
+          -0.007063767872750759,
+          0.015077497810125351,
+          0.03129521384835243,
+          0.014243640936911106,
+          0.006726942956447601,
+          -0.02302272990345955,
+          -0.057993944734334946,
+          0.04537877440452576,
+          -0.002946635242551565,
+          0.0763142928481102,
+          -0.09178700298070908,
+          -0.07066383957862854,
+          0.01350952498614788,
+          -0.030420102179050446,
+          -0.028579795733094215,
+          0.030165113508701324,
+          -0.07222947478294373,
+          0.02249549888074398,
+          -0.01080002635717392,
+          -0.051576755940914154,
+          0.010404141619801521,
+          -0.05937457084655762,
+          0.007978858426213264,
+          -0.08489616960287094,
+          -0.06666571646928787,
+          -0.057197872549295425,
+          -0.029389983043074608,
+          -0.02254866249859333,
+          0.08949147909879684,
+          -0.03930145129561424,
+          0.03509030118584633,
+          0.06250310689210892,
+          -0.03988676145672798,
+          -0.010794974863529205,
+          -0.1086006760597229,
+          -0.0460372231900692,
+          0.07977987825870514,
+          0.035891249775886536,
+          0.0800047516822815,
+          -0.02934492751955986,
+          -0.055850476026535034,
+          0.01368450466543436,
+          -0.01172644179314375,
+          0.06852395832538605,
+          0.02496463805437088,
+          -0.048885468393564224,
+          -0.014604547992348671,
+          0.0874381735920906,
+          -0.024791352450847626,
+          0.08286447077989578,
+          0.04771097004413605,
+          0.020195746794342995,
+          -0.012578845955431461,
+          0.00439593056216836,
+          6.414868403226137e-05,
+          0.05192558467388153,
+          -2.49514177793782e-33,
+          -0.024507122114300728,
+          0.045166872441768646,
+          0.036058660596609116,
+          0.08383014053106308,
+          0.05741370841860771,
+          -0.01412638183683157,
+          -0.03715688735246658,
+          -0.03517685458064079,
+          -0.061050157994031906,
+          0.06956794857978821,
+          0.04839174449443817,
+          0.048961054533720016,
+          -0.062339022755622864,
+          0.15493063628673553,
+          -0.004893054254353046,
+          -0.0021956029813736677,
+          -0.058339037001132965,
+          -0.0037700587417930365,
+          0.017607949674129486,
+          0.01585160568356514,
+          -0.022397782653570175,
+          0.012822609394788742,
+          -0.06489412486553192,
+          0.006074712611734867,
+          -0.06451825052499771,
+          -0.0012336098589003086,
+          0.032566916197538376,
+          0.019221223890781403,
+          0.02762215957045555,
+          0.01465698890388012,
+          -0.035028308629989624,
+          0.028882121667265892,
+          -0.0014244143385440111,
+          -0.06885430961847305,
+          -0.027512449771165848,
+          0.012147090397775173,
+          -0.0023005306720733643,
+          -0.1131630688905716,
+          0.04969644546508789,
+          -0.01078931987285614,
+          -0.07924410700798035,
+          -0.0010849707759916782,
+          -0.0022712834179401398,
+          0.052681706845760345,
+          0.0245278961956501,
+          0.12238063663244247,
+          0.011018641293048859,
+          0.021991681307554245,
+          -0.046919677406549454,
+          0.08076849579811096,
+          -0.03534940630197525,
+          0.022673750296235085,
+          -0.008303411304950714,
+          0.03081922046840191,
+          -0.08581054210662842,
+          -0.06702429056167603,
+          -0.05127284675836563,
+          -0.06955355405807495,
+          0.015296202152967453,
+          -0.06731568276882172,
+          0.08001831918954849,
+          -0.00893157534301281,
+          -0.03420822694897652,
+          -0.03617500141263008,
+          -0.06864295899868011,
+          0.010546053759753704,
+          0.08557100594043732,
+          -0.06102364510297775,
+          -0.0006812337087467313,
+          0.025615423917770386,
+          -0.05033455044031143,
+          0.03181158006191254,
+          -0.0024762474931776524,
+          -0.03734992444515228,
+          -0.016489436849951744,
+          -0.003476776648312807,
+          -0.012480433098971844,
+          -0.00043257116340100765,
+          0.07343791425228119,
+          -0.024041928350925446,
+          0.06182128190994263,
+          -0.00954241119325161,
+          0.020901020616292953,
+          0.013081056997179985,
+          0.07139606028795242,
+          -0.020734835416078568,
+          -0.04722490534186363,
+          -0.05669058486819267,
+          -0.050864674150943756,
+          0.03623538091778755,
+          -0.02451598085463047,
+          0.047016698867082596,
+          -0.019501224160194397,
+          0.0978417843580246,
+          -0.007264389656484127,
+          -9.87301034292375e-35,
+          0.013588370755314827,
+          0.003063010051846504,
+          -0.013507621362805367,
+          0.08039609342813492,
+          0.03661986067891121,
+          -0.02404518984258175,
+          -0.04115859419107437,
+          0.029252968728542328,
+          0.06351783871650696,
+          0.06076359748840332,
+          -0.02840913087129593,
+          -0.006330990232527256,
+          0.015884429216384888,
+          0.007246524095535278,
+          0.01563815400004387,
+          0.015962596982717514,
+          0.08884245157241821,
+          0.011770760640501976,
+          -0.055348772555589676,
+          -0.021075133234262466,
+          0.046313900500535965,
+          0.05422631651163101,
+          -0.039790183305740356,
+          -0.018745964393019676,
+          -0.08375988900661469,
+          0.008656528778374195,
+          0.027318835258483887,
+          0.01755666919052601,
+          0.010503662750124931,
+          -0.024699266999959946,
+          0.012860406190156937,
+          -0.0836510956287384,
+          0.01670539565384388,
+          0.016803905367851257,
+          0.025748681277036667,
+          0.05790669098496437,
+          0.027987264096736908,
+          -0.08361464738845825,
+          -0.004695952869951725,
+          0.05429772287607193,
+          0.00990702211856842,
+          -0.09490905702114105,
+          -0.059940822422504425,
+          0.0015719168586656451,
+          -0.0008835587650537491,
+          0.015575582161545753,
+          0.049031902104616165,
+          -0.07125305384397507,
+          0.0007109574507921934,
+          0.020101875066757202,
+          -6.980355829000473e-05,
+          0.044751908630132675,
+          0.03512056916952133,
+          -0.04211636260151863,
+          -0.08580954372882843,
+          -0.024016011506319046,
+          -0.04660186171531677,
+          -0.008288032375276089,
+          -0.009950120933353901,
+          0.03422623872756958,
+          0.04658951982855797,
+          0.06988704204559326,
+          -0.0435369610786438,
+          -0.07135357707738876,
+          -0.013179844245314598,
+          -0.015123351477086544,
+          0.04368649423122406,
+          0.005070216953754425,
+          -0.05875993147492409,
+          0.0038350974209606647,
+          0.03937434405088425,
+          -0.008785499259829521,
+          -0.07681571692228317,
+          -0.05750693008303642,
+          -0.09693574160337448,
+          -0.051514334976673126,
+          -0.0007989583536982536,
+          -0.02196153625845909,
+          -0.04171968623995781,
+          -0.0013641996774822474,
+          -0.012432081624865532,
+          -0.052001744508743286,
+          0.06333097815513611,
+          0.03772434964776039,
+          0.02294638380408287,
+          0.04643610864877701,
+          -0.07404837757349014,
+          0.03632045164704323,
+          -0.07455877959728241,
+          0.08272328227758408,
+          -0.009253362193703651,
+          0.06392493098974228,
+          -0.09205958247184753,
+          0.07398180663585663,
+          -0.048287492245435715,
+          -4.708799750119397e-08,
+          0.018233979120850563,
+          -0.0059705437161028385,
+          0.03025839664041996,
+          -0.013980415649712086,
+          0.07226376980543137,
+          0.0030055269598960876,
+          0.00823531299829483,
+          -0.028266211971640587,
+          -0.0013576308265328407,
+          0.013265126384794712,
+          0.008729064837098122,
+          0.041961297392845154,
+          -0.03798014670610428,
+          0.0683780238032341,
+          0.00709187239408493,
+          0.01164953038096428,
+          -0.03968021273612976,
+          0.010225535370409489,
+          -0.03429277613759041,
+          -0.012374932877719402,
+          0.03746681660413742,
+          0.04298880696296692,
+          0.07673309743404388,
+          -0.04427267611026764,
+          -0.06105310097336769,
+          0.0023062594700604677,
+          0.00740673765540123,
+          0.050114840269088745,
+          0.015193191356956959,
+          -0.013593301177024841,
+          0.007617780473083258,
+          0.0392925962805748,
+          -0.007215291261672974,
+          0.035147424787282944,
+          -0.01805849000811577,
+          -0.029613787308335304,
+          0.00597686693072319,
+          -0.009884268045425415,
+          0.0042870426550507545,
+          -0.02198505401611328,
+          -0.06293333321809769,
+          -0.0233599953353405,
+          0.019512629136443138,
+          0.036558739840984344,
+          -0.03775990009307861,
+          0.02334914356470108,
+          0.001661492045968771,
+          -0.06277703493833542,
+          -0.04188498854637146,
+          0.08612757921218872,
+          -0.0801401138305664,
+          -0.04783107340335846,
+          0.02354830503463745,
+          0.04248008131980896,
+          0.025856243446469307,
+          -0.03034568950533867,
+          -0.04484168440103531,
+          0.023623744025826454,
+          0.012795869261026382,
+          0.08358290791511536,
+          0.05437469109892845,
+          -0.0038618948310613632,
+          0.01605493575334549,
+          0.02644868940114975
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 0.7934,
+          "min_cosine_similarity": 0.7491,
+          "max_cosine_similarity": 0.838,
+          "recipe_hash_consistency": 0.5,
+          "taxonomy_consistency": 0.625,
+          "embedding_cohesion": 0.7934,
+          "hdbscan_mean_probability": 0.9652
+        }
+      },
+      {
+        "cluster_id": "incomplete",
+        "strategy_name": "Analysis Incomplete",
+        "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+        "copy_strategy": "No strategy available.",
+        "when_to_use": "",
+        "when_not_to_use": "",
+        "ideal_business_types": [],
+        "marketing_goal": "Awareness",
+        "number_of_ads": 2,
+        "frequency_percentage": 20.0,
+        "cluster_confidence": 0.0,
+        "brands": [
+          "purplle"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "1633257557982480",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1633257557982480\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "941088818724797",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\941088818724797\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "1633257557982480",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1633257557982480\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "941088818724797",
+            "brand": "purplle",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\941088818724797\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          }
+        ],
+        "dominant_framework": "",
+        "dominant_hook": "",
+        "dominant_visual_style": [],
+        "dominant_psychology": [],
+        "dominant_emotion": "",
+        "dominant_cta": "",
+        "common_recipe_flow": [],
+        "recipe_hashes": {},
+        "dominant_features": [],
+        "creative_recipe": {},
+        "centroid": null,
+        "similarity_statistics": null
+      }
+    ],
+    "top_hooks": [
+      "Offer",
+      "Question"
+    ],
+    "top_frameworks": [
+      "Product Showcase",
+      "Problem → Solution"
+    ],
+    "top_psychology": [
+      "FOMO",
+      "Trust",
+      "Scarcity",
+      "Convenience",
+      "Urgency"
+    ],
+    "top_cta": [
+      "Shop Now"
+    ],
+    "top_emotions": [
+      "Confidence"
+    ],
+    "top_visual_styles": [
+      "Product Close-up",
+      "Studio",
+      "Lifestyle"
+    ],
+    "brand_comparison": {
+      "purplle": {
+        "brand": "purplle",
+        "total_ads": 5,
+        "creative_strategies": [
+          {
+            "name": "Problem → Solution Strategy",
+            "ads": 3,
+            "percentage": 60.0
+          },
+          {
+            "name": "Analysis Incomplete",
+            "ads": 2,
+            "percentage": 40.0
+          }
+        ],
+        "top_frameworks": [
+          "Problem → Solution",
+          "Before → After",
+          "Product Showcase",
+          "Feature Demonstration"
+        ],
+        "top_hooks": [
+          "Question",
+          "Curiosity",
+          "Bold Statement",
+          "Feature Reveal"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Transformation",
+          "Urgency",
+          "FOMO",
+          "Trust"
+        ],
+        "top_emotions": [
+          "Confidence",
+          "Excitement",
+          "Trust"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Lifestyle",
+          "Studio",
+          "POV"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "HOOK_CURIOSITY|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|POV|PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|FOMO|SOCIAL_PROOF|EMOTION_CONFIDENCE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "HOOK_BOLD_STATEMENT|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "Problem → Solution Strategy",
+        "brand_similarity_score": 0.6843,
+        "dominant_hooks": [
+          "Question",
+          "Curiosity",
+          "Bold Statement",
+          "Feature Reveal"
+        ],
+        "dominant_frameworks": [
+          "Problem → Solution",
+          "Before → After",
+          "Product Showcase",
+          "Feature Demonstration"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Transformation",
+          "Urgency",
+          "FOMO",
+          "Trust"
+        ],
+        "dominant_emotions": [
+          "Confidence",
+          "Excitement",
+          "Trust"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      },
+      "Purplle Makeup": {
+        "brand": "Purplle Makeup",
+        "total_ads": 1,
+        "creative_strategies": [
+          {
+            "name": "Product Showcase Strategy",
+            "ads": 1,
+            "percentage": 100.0
+          }
+        ],
+        "top_frameworks": [
+          "Product Showcase"
+        ],
+        "top_hooks": [
+          "Offer"
+        ],
+        "top_psychology": [
+          "FOMO",
+          "Scarcity",
+          "Urgency",
+          "Trust"
+        ],
+        "top_emotions": [
+          "Excitement"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Studio"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "Product Showcase Strategy",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Offer"
+        ],
+        "dominant_frameworks": [
+          "Product Showcase"
+        ],
+        "dominant_psychology": [
+          "FOMO",
+          "Scarcity",
+          "Urgency",
+          "Trust"
+        ],
+        "dominant_emotions": [
+          "Excitement"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      },
+      "I Love Lakme": {
+        "brand": "I Love Lakme",
+        "total_ads": 1,
+        "creative_strategies": [
+          {
+            "name": "Product Showcase Strategy",
+            "ads": 1,
+            "percentage": 100.0
+          }
+        ],
+        "top_frameworks": [
+          "Product Showcase"
+        ],
+        "top_hooks": [
+          "Feature Reveal"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Trust",
+          "Authority"
+        ],
+        "top_emotions": [
+          "Confidence"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Studio"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "Product Showcase Strategy",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Feature Reveal"
+        ],
+        "dominant_frameworks": [
+          "Product Showcase"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Trust",
+          "Authority"
+        ],
+        "dominant_emotions": [
+          "Confidence"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      },
+      "Purplle.com": {
+        "brand": "Purplle.com",
+        "total_ads": 1,
+        "creative_strategies": [
+          {
+            "name": "Product Showcase Strategy",
+            "ads": 1,
+            "percentage": 100.0
+          }
+        ],
+        "top_frameworks": [
+          "Product Showcase"
+        ],
+        "top_hooks": [
+          "Offer"
+        ],
+        "top_psychology": [
+          "FOMO",
+          "Scarcity",
+          "Convenience",
+          "Trust"
+        ],
+        "top_emotions": [
+          "Excitement"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Studio"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "Product Showcase Strategy",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Offer"
+        ],
+        "dominant_frameworks": [
+          "Product Showcase"
+        ],
+        "dominant_psychology": [
+          "FOMO",
+          "Scarcity",
+          "Convenience",
+          "Trust"
+        ],
+        "dominant_emotions": [
+          "Excitement"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      }
+    },
+    "cross_brand_analysis": {
+      "total_ads": 8,
+      "brands": [
+        "I Love Lakme",
+        "Purplle Makeup",
+        "Purplle.com",
+        "purplle"
+      ],
+      "creative_strategy_distribution": [
+        {
+          "name": "Product Showcase Strategy",
+          "ads": 4,
+          "percentage": 50.0
+        },
+        {
+          "name": "Problem → Solution Strategy",
+          "ads": 4,
+          "percentage": 50.0
+        },
+        {
+          "name": "Analysis Incomplete",
+          "ads": 2,
+          "percentage": 25.0
+        }
+      ],
+      "shared_strategies": [
+        {
+          "strategy_name": "Product Showcase Strategy",
+          "brands": [
+            "I Love Lakme",
+            "Purplle Makeup",
+            "Purplle.com",
+            "purplle"
+          ],
+          "total_ads": 4
+        }
+      ],
+      "unique_brand_strategies": {
+        "I Love Lakme": [],
+        "Purplle Makeup": [],
+        "Purplle.com": [],
+        "purplle": [
+          "Problem → Solution Strategy",
+          "Analysis Incomplete"
+        ]
+      },
+      "dominant_psychology": [
+        "Convenience",
+        "Trust",
+        "FOMO",
+        "Urgency",
+        "Transformation"
+      ],
+      "dominant_hooks": [
+        "Offer",
+        "Feature Reveal",
+        "Question",
+        "Curiosity",
+        "Bold Statement"
+      ],
+      "dominant_frameworks": [
+        "Product Showcase",
+        "Problem → Solution",
+        "Before → After",
+        "Feature Demonstration"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ],
+      "dominant_recipe": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+      "cross_brand_similarity": 0.6687,
+      "creative_overlap_matrix": {
+        "I Love Lakme": {
+          "I Love Lakme": 1.0,
+          "Purplle Makeup": 0.9661,
+          "Purplle.com": 0.9716,
+          "purplle": 0.5852
+        },
+        "Purplle Makeup": {
+          "I Love Lakme": 0.9661,
+          "Purplle Makeup": 1.0,
+          "Purplle.com": 0.9944,
+          "purplle": 0.6019
+        },
+        "Purplle.com": {
+          "I Love Lakme": 0.9716,
+          "Purplle Makeup": 0.9944,
+          "Purplle.com": 1.0,
+          "purplle": 0.6028
+        },
+        "purplle": {
+          "I Love Lakme": 0.5852,
+          "Purplle Makeup": 0.6019,
+          "Purplle.com": 0.6028,
+          "purplle": 0.6843
+        }
+      }
+    },
+    "representative_ads": [
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "strategy_name": "Product Showcase Strategy",
+        "similarity_to_centroid": 0.9919,
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\3191242794596833\\thumbnail.jpg",
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_FOMO|EMOTION_EXCITEMENT|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "cluster_id": "cluster_0"
+      },
+      {
+        "ad_id": "989596543646548",
+        "brand": "purplle",
+        "strategy_name": "Problem → Solution Strategy",
+        "similarity_to_centroid": 0.929,
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\989596543646548\\thumbnail.jpg",
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "cluster_id": "cluster_1"
+      },
+      {
+        "ad_id": "1633257557982480",
+        "brand": "purplle",
+        "strategy_name": "Analysis Incomplete",
+        "similarity_to_centroid": 0.0,
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\purplle\\ads\\1633257557982480\\thumbnail.jpg",
+        "recipe_hash": "",
+        "cluster_id": "incomplete"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+      "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+      "dominant_strategy": "Lifestyle Product Integration",
+      "recommended_recipe": {
+        "hook": "Lifestyle Situation",
+        "framework": "Problem → Solution",
+        "visual_style": "Lifestyle",
+        "psychology": [
+          "Convenience",
+          "Transformation",
+          "Identity"
+        ],
+        "emotion": "Relief",
+        "cta": "Learn More"
+      },
+      "recommended_hooks": [
+        "Lifestyle Situation",
+        "Pain Point",
+        "Question",
+        "Bold Statement",
+        "Feature Reveal"
+      ],
+      "recommended_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Feature Demonstration",
+        "Before → After"
+      ],
+      "recommended_psychology": [
+        "Convenience",
+        "Identity",
+        "Transformation",
+        "Social Proof",
+        "Aspiration"
+      ],
+      "recommended_visual_style": [
+        "Lifestyle",
+        "Product Close-up",
+        "UGC",
+        "Studio"
+      ],
+      "recommended_cta": "Learn More",
+      "creative_guidelines": [
+        "Open with a relatable lifestyle situation before introducing the product",
+        "Lead with a clear and specific problem rather than a vague benefit",
+        "Let the product appear naturally within the content flow",
+        "Use real-world usage scenarios over staged studio shots",
+        "End with a low-friction CTA that invites exploration rather than demands purchase"
+      ],
+      "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+      "avoid_patterns": [
+        "Hard-sell discount messaging without lifestyle context",
+        "Feature-only demonstrations without emotional framing",
+        "High-urgency countdown-style CTAs",
+        "Overly polished studio-only visuals without authentic context"
+      ],
+      "marketing_recommendations": [
+        "Prioritize lifestyle integration over pure product showcase",
+        "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+        "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+        "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+        "Maintain visual consistency across carousel formats using lifestyle imagery"
+      ]
+    },
+    "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning."
+  },
+  "created_at": "2026-07-20T20:27:20.652516+00:00",
+  "completed_at": "2026-07-20T20:27:58.768967+00:00",
+  "error": null
+}

@@ -30,8 +30,9 @@ from typing import Any, Dict, List, Optional, Tuple
 import numpy as np
 
 from ..models.analysis import AnalysisResult, AnalysisStatus, BrandPlaybook
-from ..models.cluster import ClusterObject, RepresentativeAd, SimilarityStatistics
+from ..models.cluster import ClusterObject, RepresentativeAd, SimilarityStatistics, ClusterMarketingReport, ClusterQualityMetrics
 from ..models.recipe import CreativeRecipe
+from ..clustering.confidence import compute_confidence, compute_quality_metrics
 from .loader import load_recipes
 
 from ..embedding.service import embed
@@ -303,8 +304,21 @@ class AnalysisService:
 
 
             brands_in_cluster = sorted(set(recipes[idx].brand for idx in member_indices))
+            member_summaries = [recipes[idx].recipe_summary for idx in member_indices if recipes[idx].recipe_summary]
+            ad_copy_snippets = [
+                recipes[idx].taxonomy_raw.get("copy") or recipes[idx].full_raw.get("copy", "")
+                for idx in member_indices
+            ]
 
-            # ── AI strategy (skip for noise cluster) ──────────────────────────
+            # ── Quality metrics evaluation ────────────────────────────────────
+            q_metrics = compute_quality_metrics(
+                vectors=vectors, member_indices=member_indices,
+                recipes=recipes, centroids=centroids, cluster_id=cid,
+                sim_mean=sim_mean, dom_framework=dom_framework,
+                dom_hook=dom_hook, dom_cta=dom_cta,
+            )
+
+            # ── AI strategy & marketing report ────────────────────────────────
             if not is_noise:
                 strat = generate_strategy(
                     dominant_hook=dom_hook, dominant_framework=dom_framework,
@@ -312,27 +326,42 @@ class AnalysisService:
                     dominant_visual_style=dom_visual, dominant_cta=dom_cta,
                     common_recipe_flow=recipe_flow, recipe_fingerprint=modal_fingerprint,
                     n_ads=len(member_indices), n_brands=len(brands_in_cluster),
+                    member_summaries=member_summaries, ad_copy_snippets=ad_copy_snippets,
                 )
             else:
                 strat = {
                     "strategy_name": "Uncategorized",
-                    "strategy_description": "Advertisements that did not fit into a distinct creative strategy cluster.",
-                    "copy_strategy": "",
-                    "when_to_use": "",
-                    "when_not_to_use": "",
-                    "ideal_business_types": [],
-                    "marketing_goal": "",
+                    "executive_summary": "Advertisements that did not fit into a distinct creative strategy cluster.",
+                    "why_grouped_together": "High variance across creative framework, hook, and visual execution.",
+                    "visual_pattern": "Diverse visual styles.",
+                    "storytelling_pattern": "Variable narrative structure.",
+                    "psychology": "Mixed psychological motivators.",
+                    "marketing_goal": "Consideration",
+                    "how_to_replicate": ["Test different creative frameworks to find an optimal pattern."],
                 }
+
+            report_obj = ClusterMarketingReport(
+                strategy_name=strat.get("strategy_name", "Unnamed"),
+                executive_summary=strat.get("executive_summary", ""),
+                why_grouped_together=strat.get("why_grouped_together", ""),
+                visual_pattern=strat.get("visual_pattern", ""),
+                storytelling_pattern=strat.get("storytelling_pattern", ""),
+                psychology=strat.get("psychology", ""),
+                marketing_goal=strat.get("marketing_goal", "Consideration"),
+                how_to_replicate=strat.get("how_to_replicate", []),
+            )
 
             cluster = ClusterObject(
                 cluster_id="noise" if is_noise else f"cluster_{cid}",
-                strategy_name=strat.get("strategy_name", "Unnamed"),
-                strategy_description=strat.get("strategy_description", ""),
-                copy_strategy=strat.get("copy_strategy", ""),
-                when_to_use=strat.get("when_to_use", ""),
-                when_not_to_use=strat.get("when_not_to_use", ""),
-                ideal_business_types=strat.get("ideal_business_types", []),
-                marketing_goal=strat.get("marketing_goal", ""),
+                strategy_name=report_obj.strategy_name,
+                strategy_description=report_obj.executive_summary,
+                copy_strategy=report_obj.why_grouped_together,
+                when_to_use="\n".join(report_obj.how_to_replicate),
+                when_not_to_use="",
+                ideal_business_types=[],
+                marketing_goal=report_obj.marketing_goal,
+                marketing_report=report_obj,
+                quality_metrics=q_metrics,
                 number_of_ads=len(member_indices),
                 frequency_percentage=round((len(member_indices) / total) * 100, 1),
                 cluster_confidence=confidence,

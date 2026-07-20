@@ -1,12 +1,182 @@
 {
-  "error": "api_failed",
-  "message": "All 3 attempts failed. Last error: Connection error.",
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Conversion",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "BOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Question",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Problem → Solution",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Hook → Problem → Solution → CTA",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Lifestyle",
+        "Product Close-up"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Hero Product",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Authentic",
+        "Playful"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Convenience",
+        "Transformation",
+        "Urgency"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Confidence",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "offer_strategy": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Shop Now",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Young Professionals",
+        "General Consumers"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Convenience",
+        "Better Lifestyle",
+        "Reliability"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Performance Brand",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Fast Cuts",
+        "Text Overlay",
+        "Dynamic Zoom"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Close-up",
+        "POV",
+        "Static"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "attention_strategy": {
+      "value": "Question",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "Limited Time",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Question",
+        "reason": "The ad starts with a direct question addressing a common problem, immediately engaging the audience."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The ad highlights the inconvenience of makeup not being waterproof, a relatable issue for the target audience."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Feature Explanation",
+        "reason": "The ad introduces a product designed to solve the problem, emphasizing its waterproof and long-lasting properties."
+      },
+      {
+        "stage": "PROOF",
+        "type": "Feature Walkthrough",
+        "reason": "The ad demonstrates the product's application and its effectiveness, building trust with the audience."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Convenience",
+        "reason": "The ad emphasizes the ease of use and the long-lasting benefits of the product, appealing to the audience's desire for a hassle-free solution."
+      },
+      {
+        "stage": "CTA",
+        "type": "Shop Now",
+        "reason": "The ad concludes with a clear and direct call to action, encouraging immediate purchase."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_QUESTION",
+      "FRAMEWORK_PROBLEM_SOLUTION",
+      "VISUAL_LIFESTYLE",
+      "PRODUCT_HERO",
+      "PSYCHOLOGY_CONVENIENCE",
+      "EMOTION_CONFIDENCE",
+      "PROOF_FEATURE_WALKTHROUGH",
+      "CTA_SHOP_NOW"
+    ],
+    "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+    "dominant_features": [
+      "Problem Solution",
+      "Feature Explanation",
+      "Convenience",
+      "Shop Now CTA"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "This advertisement opens with a question that highlights a common problem faced by the target audience, set in a relatable lifestyle scenario. The product is presented as the hero, with close-up visuals demonstrating its features and benefits, such as being waterproof and long-lasting. The narrative emphasizes convenience and transformation, appealing to young professionals and general consumers seeking reliable and easy-to-use beauty solutions. The ad concludes with a clear 'Shop Now' call to action, creating a sense of urgency with a limited-time offer."
+  },
+  "human_interpretation": {
+    "recipe_summary": "This ad effectively drives user action by addressing a relatable problem, showcasing a clear solution with proof, and concluding with a direct and urgent call to action."
+  },
   "metadata": {
     "ad_id": "4379510288974801",
-    "brand": "Purplle.com",
+    "brand": "purplle",
     "media_type": "video",
     "model_used": "gemini-flash-latest",
-    "analyzed_at": "2026-07-20T16:04:49.841920+00:00",
+    "analyzed_at": "2026-07-20T20:25:57.165072+00:00",
     "signature_version": "4.0"
   }
 }

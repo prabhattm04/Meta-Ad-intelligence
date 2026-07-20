@@ -174,7 +174,7 @@ Return ONLY valid JSON with this EXACT structure (no markdown, no surrounding te
     ]
   }},
   "embedding": {{
-    "embedding_text": "Create a space-separated structured text block containing: Campaign: [campaign_objective], Stage: [marketing_funnel_stage], Framework: [creative_framework], Hook: [hook_type], Visual: [visual_style values], Product Role: [product_role], Psychology: [psychological_triggers values], Emotion: [primary_emotion], Proof: [proof_strategy], CTA: [cta_strategy], Recipe Flow: [stages from recipe_flow]. No punctuation or conversational text."
+    "embedding_text": "Write a 3-5 sentence natural language narrative paragraph summarizing how this ad opens, what visual setting and product role it uses, what narrative transformation it demonstrates, its psychological triggers, call to action, target audience, and marketing goal. Example: 'This advertisement opens with a limited-time offer, demonstrates a product in a studio setting, shows transformation results, uses achievement-oriented messaging, and concludes with a Shop Now CTA. Target audience: General consumers. Marketing objective: Conversion.'"
   }},
   "human_interpretation": {{
     "recipe_summary": "One-sentence brand-agnostic strategic explanation of why this recipe framework drives user action. Do not mention brands or products."
