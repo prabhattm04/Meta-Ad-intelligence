@@ -45,12 +45,8 @@ _FALLBACK = (
 
 
 def _get_client():
-    import google.generativeai as genai
-    api_key = os.getenv("GEMINI_API_KEY")
-    if not api_key:
-        raise EnvironmentError("GEMINI_API_KEY not set")
-    genai.configure(api_key=api_key)
-    return genai.GenerativeModel("gemini-2.0-flash")
+    from creative_agent.gemini_client import GeminiClient
+    return GeminiClient()
 
 
 def generate_executive_summary(
@@ -81,17 +77,11 @@ def generate_executive_summary(
         cross_brand_similarity=f"{cross_sim:.3f}",
     )
 
-    for attempt in range(3):
-        try:
-            client = _get_client()
-            response = client.generate_content(prompt)
-            summary = response.text.strip()
-            logger.info(f"[Summary] Generated ({len(summary)} chars)")
-            return summary
-        except Exception as e:
-            wait = 2 ** attempt
-            logger.warning(f"[Summary] Attempt {attempt + 1} failed: {e} — retrying in {wait}s")
-            time.sleep(wait)
-
-    logger.error("[Summary] All attempts failed — using fallback")
-    return _FALLBACK
+    try:
+        client = _get_client()
+        summary = client.call([], prompt, validate_json=False).strip()
+        logger.info(f"[Summary] Generated ({len(summary)} chars)")
+        return summary
+    except Exception as e:
+        logger.warning(f"[Summary] Generation failed: {e} — using fallback")
+        return _FALLBACK

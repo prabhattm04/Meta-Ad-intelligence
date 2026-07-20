@@ -88,9 +88,8 @@ def _load_single(ad_folder: Path, brand: str) -> Optional[CreativeRecipe]:
         logger.warning(f"[Loader] Parse failed for {ad_folder.name}: {e}")
         return None
 
-    # Backfill brand from folder path if schema didn't carry it
-    if not recipe.brand:
-        recipe.brand = brand
+    # Set brand to the target search brand folder name for strict brand isolation
+    recipe.brand = brand
 
     if not recipe.has_usable_embedding():
         logger.warning(f"[Loader] {ad_folder.name}: embedding_text missing or empty")

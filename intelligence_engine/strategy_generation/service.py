@@ -69,12 +69,8 @@ _strategy_cache: Dict[str, Dict[str, Any]] = {}
 
 
 def _get_client():
-    import google.generativeai as genai
-    api_key = os.getenv("GEMINI_API_KEY")
-    if not api_key:
-        raise EnvironmentError("GEMINI_API_KEY not set")
-    genai.configure(api_key=api_key)
-    return genai.GenerativeModel("gemini-2.0-flash")
+    from creative_agent.gemini_client import GeminiClient
+    return GeminiClient()
 
 
 def generate_strategy(
@@ -108,25 +104,15 @@ def generate_strategy(
         n_brands=n_brands,
     )
 
-    for attempt in range(3):
-        try:
-            client = _get_client()
-            response = client.generate_content(prompt)
-            raw = response.text.strip()
-            if raw.startswith("```"):
-                raw = raw.split("```")[1]
-                if raw.startswith("json"):
-                    raw = raw[4:]
-            result = json.loads(raw.strip())
-            _strategy_cache[cache_key] = result
-            logger.info(f"[StrategyGen] Generated: {result.get('strategy_name')}")
-            return result
-        except Exception as e:
-            wait = 2 ** attempt
-            logger.warning(f"[StrategyGen] Attempt {attempt + 1} failed: {e} — retrying in {wait}s")
-            time.sleep(wait)
-
-    logger.error("[StrategyGen] All attempts failed — using dynamic fallback profile")
+    try:
+        client = _get_client()
+        raw = client.call([], prompt)
+        result = json.loads(raw.strip())
+        _strategy_cache[cache_key] = result
+        logger.info(f"[StrategyGen] Generated: {result.get('strategy_name')}")
+        return result
+    except Exception as e:
+        logger.warning(f"[StrategyGen] Generation failed: {e} — using dynamic fallback profile")
     goal = "Consideration"
     if dominant_cta in ["Shop Now", "Sign Up", "Download"]:
         goal = "Conversion"

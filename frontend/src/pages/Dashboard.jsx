@@ -127,14 +127,38 @@ export default function Dashboard() {
 
   const brands = data?.brands_analyzed || []
   const totalAds = data?.total_ads || 0
-  const realStrategies = strategies.filter(c => !c.is_noise_cluster)
+  const realStrategies = strategies.filter(c => !c.is_noise_cluster && c.cluster_id !== 'incomplete')
   const summary = data?.executive_summary || ''
+  const skippedCount = data?.ads_skipped || 0
 
   return (
     <div className="page">
       <NavBar navigate={navigate} />
 
       <div className="container">
+        {/* ── Incomplete Ads Warning ── */}
+        {skippedCount > 0 && (
+          <div style={{
+            padding: '1rem 1.25rem',
+            borderRadius: '12px',
+            border: '1px solid rgba(245, 158, 11, 0.3)',
+            backgroundColor: 'rgba(245, 158, 11, 0.08)',
+            marginBottom: '1.5rem',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.75rem',
+            color: '#fbbf24'
+          }}>
+            <span style={{ fontSize: '1.25rem' }}>⚠️</span>
+            <div>
+              <strong style={{ fontSize: '0.95rem' }}>{skippedCount} {skippedCount === 1 ? 'Ad' : 'Ads'} Analysis Incomplete</strong>
+              <div style={{ fontSize: '0.85rem', color: 'var(--text-dim)', marginTop: '0.2rem' }}>
+                Some advertisements did not complete creative extraction successfully and were excluded from strategy clustering.
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* ── Summary Bar ── */}
         <div className="summary-bar">
           <div className="summary-bar-inner">

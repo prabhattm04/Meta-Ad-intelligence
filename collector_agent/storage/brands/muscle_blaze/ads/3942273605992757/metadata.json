@@ -1,0 +1,46 @@
+{
+  "ad_id": "3942273605992757",
+  "page_id": "489081634454102",
+  "page_name": "MuscleBlaze",
+  "media_type": "carousel",
+  "media_count": 3,
+  "ad_creative_body": null,
+  "ad_creative_title": null,
+  "ad_creative_caption": "Muscleblaze.com/MBVite",
+  "contains_template_variables": true,
+  "cta_text": "Shop now",
+  "cta_url": "https://mbl.app.link/IteErnxZuNb?%243p=a_facebook&~ad_id={{ad.id}}&~ad_name={{ad.name}}&~ad_set_id={{adset.id}}&~ad_set_name={{adset.name}}&~campaign={{campaign.name}}&~campaign_id={{campaign.id}}",
+  "start_date": "2026-03-29T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "https://mbl.app.link/IteErnxZuNb?%243p=a_facebook&~ad_id={{ad.id}}&~ad_name={{ad.name}}&~ad_set_id={{adset.id}}&~ad_set_name={{adset.name}}&~campaign={{campaign.name}}&~campaign_id={{campaign.id}}",
+  "image_urls": [
+    "https://scontent.fbom27-1.fna.fbcdn.net/v/t39.35426-6/475297971_492419013894717_1817258249706024531_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iCoPwj40BScQ7kNvwEZFUk2&_nc_oc=Adrke0CpwpNt0gdsQnkKWiWFRLbbx9dM6ZwjemimX6zdWBJsEde0a1XP5hlRZ7qpUENjUUmjgkvurAtbfJoEytFz&_nc_zt=14&_nc_ht=scontent.fbom27-1.fna&_nc_gid=BtzBOl_F-3PHEHg8ihJobg&_nc_ss=7b289&oh=00_AQCQuumZeqN9sxlPkzj-4xyl_sktg5rj1PVvO_7_wmnjAA&oe=6A643602",
+    "https://scontent.fbom27-1.fna.fbcdn.net/v/t39.35426-6/475316303_9156853434422773_2223949561943820773_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=QtwJR3edJyIQ7kNvwHPyd_G&_nc_oc=AdqaCkkO-H_VAjdxGCf5TcN3RB0Pbh_PTfWN2K0NVEZBtgCeC2QIQTk2yFHEv0FHvNJNPNRKk3sZIRV4HTyBZ2a4&_nc_zt=14&_nc_ht=scontent.fbom27-1.fna&_nc_gid=BtzBOl_F-3PHEHg8ihJobg&_nc_ss=7b289&oh=00_AQAD1EH05p93PJcEJfK_jPS365tRUHfiZUqbFubWJEjKSA&oe=6A644461",
+    "https://scontent.fbom27-1.fna.fbcdn.net/v/t39.35426-6/475298057_9045933765525361_3678652237794478294_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PQKXAkYt-vAQ7kNvwG4_BGK&_nc_oc=Adqp5twjXqmaDC-jgjfZ1rv6aqqhBEVJ-bCT7igtgVm1w6K7qWrX3DwbqMKIAaKAowDXDTEg7BgfXbRX5cPFPeRG&_nc_zt=14&_nc_ht=scontent.fbom27-1.fna&_nc_gid=BtzBOl_F-3PHEHg8ihJobg&_nc_ss=7b289&oh=00_AQB0EHHpV9BxbiyBhTpOjj1FptemrIuIWDFqm24LicY4BA&oe=6A645A6F"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T19:36:06.803442+00:00",
+  "local_images": [
+    "image_0.jpg",
+    "image_1.jpg",
+    "image_2.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

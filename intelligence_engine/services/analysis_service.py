@@ -176,8 +176,15 @@ class AnalysisService:
         incomplete = [r for r in recipes if r not in valid]
         self.result.ads_skipped = len(incomplete)
         self.result.ads_embedded = len(valid)
+
+        reasons = Counter()
+        for r in incomplete:
+            err = r.full_raw.get("error", "no_embedding") if hasattr(r, "full_raw") and isinstance(r.full_raw, dict) else "no_embedding"
+            reasons[err] += 1
+        self.result.skipped_reasons = dict(reasons)
+
         if len(incomplete) > 0:
-            logger.warning(f"[Pipeline] Found {len(incomplete)} incomplete ads (failed extraction or no embedding)")
+            logger.warning(f"[Pipeline] Found {len(incomplete)} incomplete ads — failure breakdown: {dict(reasons)}")
         
         if len(valid) > 0:
             vectors = embed([r.embedding_text for r in valid])
@@ -430,7 +437,7 @@ class AnalysisService:
             frequency_percentage=round((len(recipes) / total_ads) * 100, 2) if total_ads > 0 else 0.0,
             cluster_confidence=0.0,
             brands=sorted(list(set(r.brand for r in recipes))),
-            is_noise_cluster=False,
+            is_noise_cluster=True,
             representative_ads=ads[:3],
             all_ads=ads,
         )

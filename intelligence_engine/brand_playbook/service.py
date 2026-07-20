@@ -114,12 +114,8 @@ _FALLBACK_PLAYBOOK = {
 
 
 def _get_client():
-    import google.generativeai as genai
-    api_key = os.getenv("GEMINI_API_KEY")
-    if not api_key:
-        raise EnvironmentError("GEMINI_API_KEY not set")
-    genai.configure(api_key=api_key)
-    return genai.GenerativeModel("gemini-2.0-flash")
+    from creative_agent.gemini_client import GeminiClient
+    return GeminiClient()
 
 
 def generate_playbook(
@@ -149,22 +145,12 @@ def generate_playbook(
         strategy_description=strategy_desc or "Multi-strategy mix",
     )
 
-    for attempt in range(3):
-        try:
-            client = _get_client()
-            response = client.generate_content(prompt)
-            raw = response.text.strip()
-            if raw.startswith("```"):
-                raw = raw.split("```")[1]
-                if raw.startswith("json"):
-                    raw = raw[4:]
-            result = json.loads(raw.strip())
-            logger.info(f"[Playbook] Generated: {result.get('title', '?')}")
-            return result
-        except Exception as e:
-            wait = 2 ** attempt
-            logger.warning(f"[Playbook] Attempt {attempt + 1} failed: {e} — retrying in {wait}s")
-            time.sleep(wait)
-
-    logger.error("[Playbook] All attempts failed — using fallback")
-    return _FALLBACK_PLAYBOOK.copy()
+    try:
+        client = _get_client()
+        raw = client.call([], prompt)
+        result = json.loads(raw.strip())
+        logger.info(f"[Playbook] Generated: {result.get('title', '?')}")
+        return result
+    except Exception as e:
+        logger.warning(f"[Playbook] Generation failed: {e} — using fallback")
+        return _FALLBACK_PLAYBOOK.copy()

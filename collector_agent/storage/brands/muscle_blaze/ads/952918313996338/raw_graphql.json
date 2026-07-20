@@ -1,0 +1,94 @@
+{
+  "ad_archive_id": "952918313996338",
+  "collation_count": 3,
+  "collation_id": "1550866397048668",
+  "is_active": true,
+  "page_id": "489081634454102",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": null,
+    "page_id": "489081634454102",
+    "page_is_deleted": false,
+    "page_profile_uri": "https://www.facebook.com/MuscleBlaze/",
+    "root_reshared_post": null,
+    "byline": null,
+    "disclaimer_label": null,
+    "page_name": "MuscleBlaze",
+    "page_profile_picture_url": "https://scontent.fbom27-1.fna.fbcdn.net/v/t39.35426-6/539379229_2006604830076987_4321065583873844127_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=111&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jh3Fb5Cuxo0Q7kNvwEeqT27&_nc_oc=AdpfBFBEJA9hP6zkCPuLa5gno2RTs5OA6ykxRk92LfrOcXtx9yhFBFw6y4ArRwR14up7ij42c1hPtHie8JGbKh_O&_nc_zt=14&_nc_ht=scontent.fbom27-1.fna&_nc_gid=BtzBOl_F-3PHEHg8ihJobg&_nc_ss=7b289&oh=00_AQA2JF1awf5wuFRchTxRnh9LyTZddkPWOukUhVmvwswGBQ&oe=6A646271",
+    "event": null,
+    "caption": "www.muscleblaze.com/Fish-Oil",
+    "cta_text": "Shop now",
+    "cards": [],
+    "body": {
+      "text": "🤔Want To Boost Your Fitness And Recovery? 🛒Order MuscleBlaze Fish Oil Range At Upto 37% Off Today. 😀"
+    },
+    "cta_type": "SHOP_NOW",
+    "display_format": "IMAGE",
+    "link_description": "🛍️Shop Now",
+    "link_url": "https://mbl.app.link/jjy3idoVuNb?%243p=a_facebook&~ad_id={{ad.id}}&~ad_name={{ad.name}}&~ad_set_id={{adset.id}}&~ad_set_name={{adset.name}}&~campaign={{campaign.name}}&~campaign_id={{campaign.id}}",
+    "images": [
+      {
+        "image_crops": [],
+        "original_image_url": "https://scontent.fbom27-1.fna.fbcdn.net/v/t39.35426-6/539812626_630281776468864_8201273614247364643_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AzXKmkcZtbgQ7kNvwHEAkOM&_nc_oc=AdoPFVhbt8ApqxZHCpb2oBGWVqBs8aBUGa7zD3EeZ4DKXqCuceuTexCL13Q6hqLFjUekJ2Q0oAwAt6xkKjqVuvlu&_nc_zt=14&_nc_ht=scontent.fbom27-1.fna&_nc_gid=BtzBOl_F-3PHEHg8ihJobg&_nc_ss=7b289&oh=00_AQBVGxZaFiFcEJOWWKCM5SMA77A55KzwB5Eg5h9V6GAx5g&oe=6A646621",
+        "resized_image_url": "https://scontent.fbom27-1.fna.fbcdn.net/v/t39.35426-6/539765285_1115948996533751_7969005395856348140_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8qgdns9tWxEQ7kNvwHehnGG&_nc_oc=Adr976EwV17nN-No0K2ZKizlDXHzxOutteyfjTmd0A6Pw7jtwaqP__s8AK9Qhc--opsmDsc9ZVk7jMtvNZ46Fw3o&_nc_zt=14&_nc_ht=scontent.fbom27-1.fna&_nc_gid=BtzBOl_F-3PHEHg8ihJobg&_nc_ss=7b289&oh=00_AQDtZQqH5wAcbKXbOyXRXXh7Sj7WMvvUGJ2y33Qiw_zOdA&oe=6A645C37",
+        "watermarked_resized_image_url": ""
+      }
+    ],
+    "page_categories": [
+      "Vitamins/supplements"
+    ],
+    "page_like_count": 573308,
+    "title": "Get It For Power-Packed Performance ⚡",
+    "videos": [],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "MuscleBlaze",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": false,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1784444400,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER"
+  ],
+  "start_date": 1775718000,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": []
+}

@@ -147,6 +147,7 @@ class AnalysisResult(BaseModel):
     total_ads: int = 0
     ads_embedded: int = 0
     ads_skipped: int = 0
+    skipped_reasons: Dict[str, int] = Field(default_factory=dict)
 
     clusters: List[ClusterObject] = []
     brand_insights: Dict[str, BrandInsight] = {}

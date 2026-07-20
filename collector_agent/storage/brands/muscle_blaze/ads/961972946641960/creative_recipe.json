@@ -1,0 +1,176 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Conversion",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "BOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Pain Point",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Problem → Solution",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Hook → Problem → Solution → CTA",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Lifestyle",
+        "UGC",
+        "Product Close-up"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Hero Product",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Authentic",
+        "Educational",
+        "Playful"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Convenience",
+        "Trust",
+        "Relief"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Relief",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "offer_strategy": {
+      "value": "No Offer",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Shop Now",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Fitness Enthusiasts",
+        "Young Professionals"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Convenience",
+        "Reliability",
+        "Save Time"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Trusted",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Fast Cuts",
+        "Text Overlay",
+        "Minimal Editing"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Static",
+        "Close-up"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "attention_strategy": {
+      "value": "Pain Point",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "None",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "No Offer",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Pain Point",
+        "reason": "The ad begins by highlighting a relatable problem (running out of protein powder after a workout), which immediately captures attention by addressing a common frustration."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The ad emphasizes the inconvenience of running out of a necessary product, creating a sense of urgency and relatability."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Product Demonstration",
+        "reason": "The ad introduces the solution by showcasing the product and its availability through a convenient delivery service."
+      },
+      {
+        "stage": "PROOF",
+        "type": "Feature Walkthrough",
+        "reason": "The ad highlights the variety of options and trusted brands available, reinforcing the reliability of the solution."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Convenience",
+        "reason": "The ad emphasizes the ease of getting the product delivered to your doorstep, solving the problem of running out of essential items."
+      },
+      {
+        "stage": "CTA",
+        "type": "Shop Now",
+        "reason": "The ad ends with a clear and direct call-to-action, encouraging immediate purchase."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+    ],
+    "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+    "dominant_features": [
+      "Problem Solution",
+      "Convenience",
+      "Feature Walkthrough",
+      "Relief"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Conversion Stage: BOFU Framework: Problem Solution Hook: Pain Point Visual: Lifestyle UGC Product Close-up Product Role: Hero Product Psychology: Convenience Trust Relief Emotion: Relief Proof: Feature Walkthrough CTA: Shop Now Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This ad effectively drives user action by addressing a relatable problem, presenting a convenient solution, and building trust through a feature walkthrough, culminating in a clear call-to-action."
+  },
+  "metadata": {
+    "ad_id": "961972946641960",
+    "brand": "muscle_blaze",
+    "media_type": "video",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T19:40:51.382591+00:00",
+    "signature_version": "4.0"
+  }
+}

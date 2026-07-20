@@ -339,13 +339,13 @@ def get_playbook(analysis_id: str):
 @router.get("/analysis/{analysis_id}/strategies")
 def get_strategies(analysis_id: str):
     """
-    Return strategy cards — all non-noise ClusterObjects.
+    Return strategy cards — all non-noise, non-incomplete ClusterObjects.
     Excludes centroid vectors for lighter payload.
     """
     result = _load_or_404(analysis_id)
     strategies = []
     for c in result.clusters:
-        if c.is_noise_cluster:
+        if c.is_noise_cluster or c.cluster_id == "incomplete":
             continue
         d = c.model_dump(exclude={"centroid"})
         strategies.append(d)
@@ -353,6 +353,8 @@ def get_strategies(analysis_id: str):
         "analysis_id": analysis_id,
         "total_strategies": len(strategies),
         "strategies": strategies,
+        "ads_embedded": result.ads_embedded,
+        "ads_skipped": result.ads_skipped,
     }
 
 
