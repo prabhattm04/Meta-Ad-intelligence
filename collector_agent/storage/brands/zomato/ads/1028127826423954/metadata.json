@@ -1,0 +1,40 @@
+{
+  "ad_id": "1028127826423954",
+  "page_id": "170229159669841",
+  "page_name": "Zomato",
+  "media_type": "video",
+  "media_count": 1,
+  "ad_creative_body": "Too hot to cook. Too tired to go outside.\nSo… Zomato it is 🍜 @zomato",
+  "ad_creative_title": "VIDEO",
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": false,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "start_date": "2026-06-23T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "image_urls": [],
+  "video_urls": [
+    "https://video.fbom19-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQPztThvF_9x9G40wHAS5hlix5abQEsWRVnZ1TwtIKLTvw9NK0ov-ff9de4Ftx436klyn8If1PD258YktkdGW5KDFZUGLquGSD5jHhobKQ.mp4?_nc_cat=109&_nc_oc=AdoHJXwcdajV7YmSvOe4o_iDAXmvYx9ydID_ow36ZSZ2rqjM7LZkxTy35aDRnn9YhRKwxP2RFMZfkk3WO9NIRQ2V&_nc_sid=ef5aa3&_nc_ht=video.fbom19-4.fna.fbcdn.net&_nc_ohc=gMK11AaD8dwQ7kNvwHPbAqx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMDk1NTQyNzc3Njk4MjQ0LCJhc3NldF9hZ2VfZGF5cyI6NDUsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoyOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=I6daMPPKwQjobqNQ0GOJuQ&_nc_ss=7b289&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQCQJjCHAFd7trhdzV9CK1K5u5HQ-SSiRiqifceiXj4uIA&oe=6A63E645"
+  ],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:36:47.477770+00:00",
+  "local_images": [],
+  "local_videos": [
+    "video_0.mp4"
+  ],
+  "thumbnail": null,
+  "download_status": "completed"
+}

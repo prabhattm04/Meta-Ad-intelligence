@@ -1,0 +1,45 @@
+{
+  "ad_id": "1538574837888431",
+  "page_id": "234141587223410",
+  "page_name": "Swiggy Delivery Partners",
+  "media_type": "carousel",
+  "media_count": 4,
+  "ad_creative_body": null,
+  "ad_creative_title": null,
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": true,
+  "cta_text": "Sign up",
+  "cta_url": "http://play.google.com/store/apps/details?id=in.swiggy.deliveryapp",
+  "start_date": "2026-04-15T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=in.swiggy.deliveryapp",
+  "image_urls": [
+    "https://scontent.fbom19-3.fna.fbcdn.net/v/t39.35426-6/671729063_966086652678772_4919180730533272063_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lQ2e5xnAwN0Q7kNvwFl4ZuI&_nc_oc=AdpBwGiz359RSw3XrEUboxEabYMqWw3RxPp0rBCEy3Xl_EmTHagVWF3PzLp8zfdjAUZ62FSx6WkojUK41cBxXkJ7&_nc_zt=14&_nc_ht=scontent.fbom19-3.fna&_nc_gid=qGu_u2sCiUhgKrFGuIPrgQ&_nc_ss=7b289&oh=00_AQC2gULvnNOirrOOzqTKaotEa4x9_MPx_6CD6fk62sy14A&oe=6A64125A",
+    "https://scontent.fbom19-6.fna.fbcdn.net/v/t39.35426-6/672675424_1311238487588683_1022155732753077686_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JrXHWsRgSBgQ7kNvwH6SSjr&_nc_oc=AdrcxWDQafit2qIop3NfBcD1deMkrPZ2I81VbrSiEw5gQnRSkq5nlvFjuAs5MvxcZTAbtD8aA42Xi7bZbaxp1WlE&_nc_zt=14&_nc_ht=scontent.fbom19-6.fna&_nc_gid=qGu_u2sCiUhgKrFGuIPrgQ&_nc_ss=7b289&oh=00_AQB9WHsmJ7vJrIg601I3TQ6a3GsEddYZFM4mIWlRCiZZ6w&oe=6A640BA6",
+    "https://scontent.fbom19-5.fna.fbcdn.net/v/t39.35426-6/672675353_1370674298436423_5134633575025449612_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oOKfqtybRZMQ7kNvwF-jOVK&_nc_oc=AdptoSwCdNRkrlMMiKdu8d6jMrikoLFNV3Fn3wAilr4I8lsJ7zN3XG2dU3pmB59Cdy4zY7rq47NlohuK5LgXaD61&_nc_zt=14&_nc_ht=scontent.fbom19-5.fna&_nc_gid=qGu_u2sCiUhgKrFGuIPrgQ&_nc_ss=7b289&oh=00_AQD2fPX58DkVGVGPpC7BHXcSBActMW2FaoWIEjgBOyOP1w&oe=6A63E9C4"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "MESSENGER"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T14:21:15.270618+00:00",
+  "local_images": [
+    "image_0.jpg",
+    "image_1.jpg",
+    "image_2.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

@@ -1,0 +1,52 @@
+{
+  "ad_id": "718728913887587",
+  "page_id": "15087023444",
+  "page_name": "Nike",
+  "media_type": "carousel",
+  "media_count": 6,
+  "ad_creative_body": "Compra los mejores estilos con la mejor tecnología e innovación Nike.",
+  "ad_creative_title": null,
+  "ad_creative_caption": "itunes.apple.com",
+  "contains_template_variables": true,
+  "cta_text": "Shop now",
+  "cta_url": "http://itunes.apple.com/app/id1095459556",
+  "start_date": "2025-05-31T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://itunes.apple.com/app/id1095459556",
+  "image_urls": [
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/439437172_975737767201348_8361315042871042366_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Vx6kjS8R2GwQ7kNvwFoORnM&_nc_oc=AdpdZnyxDF7qpL8GEDt2xwDmowUo1AKLIePSQ81gw_oYo_V444aUE8stE-9n27Vol0PgjUeq3cRwRzTYeCE0qRRt&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=e7_STodhJj6qFNycfo3CCA&_nc_ss=7b289&oh=00_AQDqufE2tXtVpXoGe8DDlLMnrerznoItG5NHQ69-t4dVIQ&oe=6A63B0D3",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/447805302_1091912355239889_1469481659706136864_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jAAUJjmfyHkQ7kNvwHk_R7a&_nc_oc=AdowyXpMXDQsOtgdVlgdRlm1Zhk52ZrQj1NobxBbJKv8OwkbCBVtpfdYxb04GZtitTZxPijsb40JxGFBBt7H-ui0&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=e7_STodhJj6qFNycfo3CCA&_nc_ss=7b289&oh=00_AQAraZbfgJiL6mypFwBGM-biE1abr904HgtAhVn3AiXTTA&oe=6A63AA66",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/447724613_998806087845614_5102916813511313839_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=EC0ZqnXKyNQQ7kNvwHzX6dq&_nc_oc=AdopiFsZKCVKtLnWZBQg0-48BZMVvl3L_Acaf8FDok5fKmkvMP0n_gWJ5uuz3B166p4fl59XRwasiu-rIppdDwGM&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=e7_STodhJj6qFNycfo3CCA&_nc_ss=7b289&oh=00_AQBn59mlQ6RfEQKSvmm9IpPqrAGbU0usYG08cWPc8Kp01Q&oe=6A63C95A",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/447888623_903984668408879_8426997353261534630_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=r6zjzyVeT6UQ7kNvwEHMtcj&_nc_oc=AdoCYSEOcBTvqEepFjconkqm83NOreNkyGrviisLvD5LPfhBpj9CFQHoqWHNGB-Agg-nMikYrKspU6Kxf_koLQ9q&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=e7_STodhJj6qFNycfo3CCA&_nc_ss=7b289&oh=00_AQC8mXp-zERIEEQ5tmPfUiW5CZ3lUDsTl-Ec5Z2fTq987Q&oe=6A63C8C8",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/447888623_821156552888287_7420168384345433711_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Aq5gPeKxgfoQ7kNvwFWLbTI&_nc_oc=AdrShKtMvsU9k5LnAaCs2Fgtg3_L023WNh27UD0PFnL31FELt2JU3seMWgHFDRrWvzbf_z3vKXXVzEekp4kovpEJ&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=e7_STodhJj6qFNycfo3CCA&_nc_ss=7b289&oh=00_AQB1vwriZJSjt0uEH7VQaaXEVxaI_MU1HDFIzDQ7hcNRYg&oe=6A63A021",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/447808279_3627076320939533_7287408945566177148_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=S32sUWCa67gQ7kNvwGTrB9k&_nc_oc=AdqHG49u9uttYOjoc56oDt-9j5cb4pWKgf8HReBiUmFl9vuMfPMcIrFdGUEL3jlMCJ_9i1XIJOv5yenfFHfwszeR&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=e7_STodhJj6qFNycfo3CCA&_nc_ss=7b289&oh=00_AQB-KZXJJeu613OtTof9OSTMq-mnDxy8edkXNngJaANUYw&oe=6A63BFF0"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T09:00:32.959537+00:00",
+  "local_images": [
+    "image_0.jpg",
+    "image_1.jpg",
+    "image_2.jpg",
+    "image_3.jpg",
+    "image_4.jpg",
+    "image_5.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

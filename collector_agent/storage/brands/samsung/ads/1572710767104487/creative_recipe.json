@@ -1,0 +1,174 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Brand Building",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "TOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Lifestyle Situation",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Lifestyle → Product",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Lifestyle → Product → Benefit",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Animation",
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Feature Demonstration",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Playful",
+        "Emotional"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Belonging",
+        "Aspiration",
+        "Joy"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Joy",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "offer_strategy": {
+      "value": "No Offer",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Learn More",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Creators",
+        "Young Professionals",
+        "General Consumers"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Better Lifestyle",
+        "Innovation",
+        "Convenience"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Innovative",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Dynamic Zoom",
+        "Transitions",
+        "Text Overlay"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Mixed"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "attention_strategy": {
+      "value": "Lifestyle Situation",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "None",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "No Offer",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Lifestyle Situation",
+        "reason": "The ad begins with a relatable and engaging lifestyle scenario to capture attention and establish context."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The ad subtly highlights a common challenge in capturing shared moments."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Feature Explanation",
+        "reason": "The ad introduces a feature that resolves the challenge and enhances the experience."
+      },
+      {
+        "stage": "PROOF",
+        "type": "Feature Walkthrough",
+        "reason": "The ad demonstrates the feature in action to build trust and credibility."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Better Lifestyle",
+        "reason": "The ad emphasizes how the feature contributes to a more enjoyable and connected lifestyle."
+      },
+      {
+        "stage": "CTA",
+        "type": "Learn More",
+        "reason": "The ad invites viewers to explore further, encouraging deeper engagement."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE"
+    ],
+    "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+    "dominant_features": [
+      "Lifestyle",
+      "Feature Demonstration",
+      "Belonging",
+      "Joy"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Brand Building Stage: TOFU Framework: Lifestyle → Product Hook: Lifestyle Situation Visual: Animation Lifestyle Product Role: Feature Demonstration Psychology: Belonging Aspiration Joy Emotion: Joy Proof: Feature Walkthrough CTA: Learn More Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This recipe leverages a relatable lifestyle scenario to introduce a product feature that enhances shared experiences, creating emotional resonance and encouraging exploration."
+  },
+  "metadata": {
+    "ad_id": "1572710767104487",
+    "brand": "Samsung",
+    "media_type": "video",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T15:52:27.194828+00:00",
+    "signature_version": "4.0"
+  }
+}

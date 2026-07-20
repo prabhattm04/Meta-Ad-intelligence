@@ -1,0 +1,98 @@
+{
+  "ad_archive_id": "861714086789868",
+  "collation_count": 4,
+  "collation_id": "1769344584442905",
+  "is_active": true,
+  "page_id": "170229159669841",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": {
+      "page_id": "170229159669841",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/zomato/",
+      "page_name": "Zomato"
+    },
+    "page_id": "109410384111454",
+    "page_is_deleted": false,
+    "page_profile_uri": "https://www.facebook.com/100068847167787/",
+    "root_reshared_post": null,
+    "byline": null,
+    "disclaimer_label": null,
+    "page_name": "𝗔𝗕𝗛𝗜",
+    "page_profile_picture_url": "",
+    "event": null,
+    "caption": "play.google.com",
+    "cta_text": "Order now",
+    "cards": [],
+    "body": {
+      "text": "Fresh food delivered right to your seat while you just sit back and enjoy the journey >>\nNo stress, no compromise, just your favourite cravings arriving on time like they belong there 🤌❤️\nZomato really said train food, but make it elite\n\nLowkey this just makes train journeys way better @zomato ✨"
+    },
+    "cta_type": "ORDER_NOW",
+    "display_format": "VIDEO",
+    "link_description": null,
+    "link_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+    "images": [],
+    "page_categories": [
+      "Personal blog"
+    ],
+    "page_like_count": 22,
+    "title": null,
+    "videos": [
+      {
+        "video_hd_url": "https://video.fbom19-6.fna.fbcdn.net/o1/v/t2/f2/m367/AQNEpcIm7X4CIdO-NhbBSQLhlcoGb5mncmKpdRsg4e5tGiqF691rO6wZXyStvtCqTL_ZjbSDPhkh3L6sEAMzvxHc-auNeGWiO-glMaRJ1g.mp4?_nc_cat=101&_nc_oc=AdraNgmzwGF0LonqEADtGSSfeHPUZ039hfqcvPr1LAAZldgsqvaH-NKnI9_FoLL7kAAZfxvt83ogWTamxSiamY0j&_nc_sid=ef5aa3&_nc_ht=video.fbom19-6.fna.fbcdn.net&_nc_ohc=Nb2qyo-FWQUQ7kNvwE8c22d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyNzA2NTY5NTA3NjQyNzIxNCwiYXNzZXRfYWdlX2RheXMiOjU4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=nvtrscm96zPrZVwLSLwNOA&_nc_ss=7b289&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQC7g_ry1Ce81rLMU4PmyZe4zXVI_SYmcAiohf_QXviIow&oe=6A63DF31",
+        "video_preview_image_url": "https://scontent.fbom19-6.fna.fbcdn.net/v/t39.35426-6/727969901_1543957360472983_8672723717743725778_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Jb6-CeZOsi8Q7kNvwGUWuPk&_nc_oc=Ado35unish5C4EoiXtVTteR3lgCus6wOGZtW0_QxRlLmvwdgwUlIL5nypKbWKqvFdXALhJMs6xDYVPQ488sAPt_Z&_nc_zt=14&_nc_ht=scontent.fbom19-6.fna&_nc_gid=nvtrscm96zPrZVwLSLwNOA&_nc_ss=7b289&oh=00_AQDMLs4tm-DxtGxMnJh0gSf1gkMLZZONhScy7SJ7EVdVNg&oe=6A64037B",
+        "video_sd_url": "https://video.fbom19-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQMnS0pIBXlRsaqBtC1_dorZNJQyddHjjB83Q5iY3srdeHwExbynh06xSzz55GcIkO3MZihxQ2AhJsB40b74BNNCt9f2NQnEdsS5vFDvqQ.mp4?_nc_cat=110&_nc_oc=AdoSR4sReFcXKrr7UGE_ESAab8hEcR6jqtyckrGkeMdWhBXcNAK3b4_Sp1z_tzR_6un-QMfVuDmQ1nu4n66TclPf&_nc_sid=ef5aa3&_nc_ht=video.fbom19-1.fna.fbcdn.net&_nc_ohc=rstrswIWhE0Q7kNvwGJVMns&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyNzA2NTY5NTA3NjQyNzIxNCwiYXNzZXRfYWdlX2RheXMiOjU4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=nvtrscm96zPrZVwLSLwNOA&_nc_ss=7b289&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQCUL84NIJ4KJ9JKEmI4Z0iF2YZqAFNw6gtB8quZDE5x9A&oe=6A63DA54",
+        "watermarked_video_hd_url": null,
+        "watermarked_video_sd_url": null
+      }
+    ],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "Zomato",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": false,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1784530800,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "start_date": 1782198000,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": []
+}

@@ -1,0 +1,1905 @@
+{
+  "analysis_id": "dc96f44c-227e-45d0-b1f8-7a2ac0339a43",
+  "status": "completed",
+  "brands_analyzed": [
+    "purplle"
+  ],
+  "total_ads": 5,
+  "ads_embedded": 5,
+  "ads_skipped": 0,
+  "clusters": [
+    {
+      "cluster_id": "cluster_0",
+      "strategy_name": "Mixed Creative Approach",
+      "strategy_description": "This cluster contains a diverse mix of creative approaches that leverage lifestyle imagery and product demonstration to build brand consideration.",
+      "copy_strategy": "Open with a relatable lifestyle scenario. Introduce the product naturally as a solution. Demonstrate key features through real-world usage. Close with a soft, low-friction CTA.",
+      "when_to_use": "Use this strategy when building consideration for a new product or when targeting a broad audience with moderate awareness.",
+      "when_not_to_use": "Avoid this when you need an immediate direct-response conversion or have a very narrow niche audience.",
+      "ideal_business_types": [
+        "Consumer Electronics",
+        "Fashion",
+        "Lifestyle Brands",
+        "DTC Products",
+        "Mobile Apps"
+      ],
+      "marketing_goal": "Consideration",
+      "number_of_ads": 5,
+      "frequency_percentage": 100.0,
+      "cluster_confidence": 1.0,
+      "brands": [
+        "I Love Lakme",
+        "POND'S",
+        "Purplle.com"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "1019925230672789",
+          "brand": "POND'S",
+          "similarity_to_centroid": 1.0,
+          "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Problem Introduction",
+            "dominant_psychology": [
+              "Convenience",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1633257557982480",
+          "brand": "I Love Lakme",
+          "similarity_to_centroid": 1.0,
+          "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Problem Introduction",
+            "dominant_psychology": [
+              "Convenience",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "3191242794596833",
+          "brand": "Purplle.com",
+          "similarity_to_centroid": 1.0,
+          "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Problem Introduction",
+            "dominant_psychology": [
+              "Convenience",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Problem → Solution",
+      "dominant_hook": "Problem Introduction",
+      "dominant_visual_style": [
+        "Lifestyle",
+        "UGC"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "dominant_emotion": "Confidence",
+      "dominant_cta": "Learn More",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE": 5
+      },
+      "dominant_features": [
+        "Problem → Solution",
+        "Lifestyle",
+        "Convenience",
+        "Product Demonstration"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Problem Introduction",
+        "dominant_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Learn More",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.06752238422632217,
+        0.04445432126522064,
+        -0.009940065443515778,
+        -0.006587998475879431,
+        0.04498849809169769,
+        0.05496039241552353,
+        0.03039265051484108,
+        0.06679730117321014,
+        -0.049441203474998474,
+        0.003816013690084219,
+        -0.015625594183802605,
+        -0.05485745146870613,
+        -0.039536502212285995,
+        0.007134393788874149,
+        0.1059708222746849,
+        -0.014196659438312054,
+        0.09736940264701843,
+        -0.02366059646010399,
+        0.039600010961294174,
+        -0.016561515629291534,
+        -0.018478835001587868,
+        -0.03593060001730919,
+        0.029336730018258095,
+        0.13613398373126984,
+        -0.10361798107624054,
+        -0.04257578030228615,
+        0.01075779739767313,
+        -0.013186363503336906,
+        0.012953865341842175,
+        -0.06674547493457794,
+        0.003142769681289792,
+        0.14161993563175201,
+        0.06221163272857666,
+        -0.07569204270839691,
+        0.02553626336157322,
+        0.09779546409845352,
+        0.02870613895356655,
+        -0.013645333237946033,
+        -0.08142831176519394,
+        -0.04826299846172333,
+        -0.05479469895362854,
+        -0.09198828041553497,
+        -0.02754954993724823,
+        -0.04581315442919731,
+        0.09450044482946396,
+        -0.09672782570123672,
+        -0.014385784044861794,
+        -0.006831511855125427,
+        0.00736739719286561,
+        0.023485982790589333,
+        -0.06850697100162506,
+        -0.08787675201892853,
+        -0.046451471745967865,
+        -0.08432502299547195,
+        0.011053374037146568,
+        -0.048426538705825806,
+        0.030418958514928818,
+        -0.033304229378700256,
+        0.03094911202788353,
+        0.02145835943520069,
+        0.006380659993737936,
+        -0.04595738649368286,
+        -0.07007474452257156,
+        0.06843185424804688,
+        0.059098828583955765,
+        -0.001086350530385971,
+        -0.08214588463306427,
+        0.12013337761163712,
+        0.003048453014343977,
+        -0.021820539608597755,
+        -0.03658220171928406,
+        -0.0028130090795457363,
+        0.002586887450888753,
+        -0.006189635489135981,
+        0.03935680538415909,
+        0.04675070568919182,
+        0.007410785648971796,
+        -0.05511067435145378,
+        0.05920586735010147,
+        0.003452322678640485,
+        0.05485176295042038,
+        -0.014668482355773449,
+        -0.01724259927868843,
+        0.04236728698015213,
+        -0.004837524611502886,
+        -0.01392805390059948,
+        -0.04410545155405998,
+        -0.05689574033021927,
+        -0.021916959434747696,
+        -0.007212216500192881,
+        -0.036111585795879364,
+        -0.012890225276350975,
+        0.06834156066179276,
+        0.034532900899648666,
+        -0.06152904033660889,
+        -0.016810651868581772,
+        -0.05760619789361954,
+        -0.08176303654909134,
+        0.00048648114898242056,
+        0.05716563016176224,
+        -0.06719977408647537,
+        0.026077833026647568,
+        0.05205584689974785,
+        -0.02789478935301304,
+        -0.008249081671237946,
+        -0.028613653033971786,
+        -0.022656654939055443,
+        0.015285993926227093,
+        0.08275705575942993,
+        0.017979459837079048,
+        -0.08384707570075989,
+        -0.027907121926546097,
+        0.03634735941886902,
+        -0.008933620527386665,
+        0.08561113476753235,
+        -0.0014885693090036511,
+        -0.018928172066807747,
+        -0.00803427118808031,
+        0.03163813799619675,
+        -0.022757483646273613,
+        0.039376456290483475,
+        0.03152516484260559,
+        0.09807256609201431,
+        -0.019241904839873314,
+        0.018932554870843887,
+        0.0008067740127444267,
+        -0.020539797842502594,
+        4.818644115582308e-33,
+        0.00846474152058363,
+        0.03447937220335007,
+        0.03761608526110649,
+        0.12421116977930069,
+        0.026358967646956444,
+        -0.0028322546277195215,
+        -0.005752292461693287,
+        -0.02241726964712143,
+        -0.05198688060045242,
+        0.06504378467798233,
+        0.0678793266415596,
+        0.08110010623931885,
+        -0.017322048544883728,
+        0.15252210199832916,
+        0.06046805530786514,
+        -0.09726396948099136,
+        -0.10601788759231567,
+        -0.002535783452913165,
+        0.01696544699370861,
+        -0.014546307735145092,
+        -0.0670914500951767,
+        -0.050351399928331375,
+        0.01737286150455475,
+        7.448559335898608e-05,
+        0.061285026371479034,
+        0.04288213327527046,
+        0.06739888340234756,
+        0.015540416352450848,
+        -0.015697840601205826,
+        0.016321100294589996,
+        -0.015214720740914345,
+        -0.006857821252197027,
+        0.017701800912618637,
+        -0.036349836736917496,
+        -0.0026120406109839678,
+        -0.04565788060426712,
+        0.02368069626390934,
+        -0.14584413170814514,
+        0.011066931299865246,
+        0.03478897735476494,
+        -0.06311015784740448,
+        0.04019327834248543,
+        0.017789358273148537,
+        0.04978004842996597,
+        0.03538962081074715,
+        0.034825749695301056,
+        0.04162225127220154,
+        -0.01839071698486805,
+        0.011692840605974197,
+        0.07529870420694351,
+        -0.07140845060348511,
+        0.027068519964814186,
+        0.04291920363903046,
+        -0.08766008168458939,
+        -0.027619611471891403,
+        -0.08086030930280685,
+        -0.024841122329235077,
+        -0.05503688007593155,
+        0.00024193416174966842,
+        -0.0648413896560669,
+        0.015299183316528797,
+        0.02615237608551979,
+        -0.03309820964932442,
+        -0.02168874815106392,
+        -0.08938158303499222,
+        0.03842196241021156,
+        -0.015894828364253044,
+        -0.08908116072416306,
+        0.07863704860210419,
+        -0.013122436590492725,
+        -0.04912961646914482,
+        0.008998227305710316,
+        0.024608997628092766,
+        -0.0431230254471302,
+        0.043906137347221375,
+        -0.07673688977956772,
+        -0.033879540860652924,
+        -0.01032975222915411,
+        0.009378636255860329,
+        0.025123756378889084,
+        0.008386650122702122,
+        -0.048469871282577515,
+        0.01454628724604845,
+        0.0006093948031775653,
+        -0.011148598045110703,
+        0.0051196906715631485,
+        0.0732342004776001,
+        -0.08533957600593567,
+        -0.039417702704668045,
+        0.003690721932798624,
+        -0.021069951355457306,
+        -0.0006317912484519184,
+        0.08931039273738861,
+        0.09802071750164032,
+        0.07567531615495682,
+        -4.223671690675438e-33,
+        0.005403917748481035,
+        0.002744675148278475,
+        -0.01198924146592617,
+        0.00499314907938242,
+        0.16495785117149353,
+        -0.036372825503349304,
+        -0.011190266348421574,
+        -0.10546140372753143,
+        0.12056364119052887,
+        0.0657619908452034,
+        -0.027879346162080765,
+        -0.013572531752288342,
+        -0.05191053822636604,
+        0.04626191407442093,
+        0.021154537796974182,
+        -0.0579461045563221,
+        0.0061453296802937984,
+        -0.06638156622648239,
+        -0.02224925346672535,
+        0.00205173809081316,
+        0.008633964695036411,
+        0.0777592584490776,
+        -0.06843460351228714,
+        -0.020091872662305832,
+        -0.03889625146985054,
+        -0.0019739617127925158,
+        -0.016364915296435356,
+        -0.022512707859277725,
+        0.04039766266942024,
+        -0.003447409253567457,
+        0.011209582909941673,
+        -0.05828295275568962,
+        -0.026737770065665245,
+        0.0583811029791832,
+        -0.03288262337446213,
+        0.010012131184339523,
+        0.05943160504102707,
+        -0.028760632500052452,
+        -0.029940325766801834,
+        0.00872067455202341,
+        0.08137322962284088,
+        -0.10404279083013535,
+        -0.06772330403327942,
+        -0.008355843834578991,
+        -0.07670402526855469,
+        0.04071690887212753,
+        0.006990338675677776,
+        -0.06042226031422615,
+        0.017106590792536736,
+        0.02968589961528778,
+        -0.008292810060083866,
+        -0.013515536673367023,
+        -0.021158277988433838,
+        -0.07288257777690887,
+        -0.06281249225139618,
+        -0.037279292941093445,
+        0.05025457218289375,
+        -0.07449077814817429,
+        -0.04024768993258476,
+        0.08313103765249252,
+        0.08573759347200394,
+        0.08783551305532455,
+        0.03385300934314728,
+        -0.01702243648469448,
+        0.016922954469919205,
+        -0.028301069512963295,
+        -0.015059572644531727,
+        0.03486434370279312,
+        -0.07542426884174347,
+        -0.0032746517099440098,
+        -0.05451560020446777,
+        0.029428180307149887,
+        -0.050284165889024734,
+        0.008947095833718777,
+        -0.003934705164283514,
+        0.03417401388287544,
+        -0.11507363617420197,
+        -0.01259748823940754,
+        0.008264731615781784,
+        -0.056747741997241974,
+        -0.03227905556559563,
+        -0.0992160439491272,
+        0.04730585590004921,
+        0.012212449684739113,
+        0.025622714310884476,
+        0.07257317751646042,
+        0.002453660825267434,
+        0.08495236933231354,
+        0.0006780910771340132,
+        0.05570576339960098,
+        -0.04068643972277641,
+        -0.00796419009566307,
+        0.003972028382122517,
+        0.07891547679901123,
+        0.03463798761367798,
+        -3.529853387362891e-08,
+        0.005385385360568762,
+        -0.04563943296670914,
+        0.013521887362003326,
+        0.019343722611665726,
+        -0.010437170043587685,
+        0.054490409791469574,
+        -0.048039574176073074,
+        -0.045726411044597626,
+        0.002966612111777067,
+        0.05154569819569588,
+        -0.018768399953842163,
+        0.1250772625207901,
+        -0.0670526772737503,
+        0.08492650091648102,
+        0.002016907325014472,
+        -0.0171830914914608,
+        -0.0274297334253788,
+        0.045614633709192276,
+        -0.06644783914089203,
+        -0.043537501245737076,
+        0.07351841032505035,
+        0.0814896896481514,
+        -0.038241274654865265,
+        -0.07119680941104889,
+        -0.07308335602283478,
+        -0.0036989294458180666,
+        0.005369724705815315,
+        0.11249704658985138,
+        0.035086195915937424,
+        0.053014565259218216,
+        0.017528001219034195,
+        -0.028670841827988625,
+        -0.03079690970480442,
+        0.029874080792069435,
+        0.09393582493066788,
+        -0.014670511707663536,
+        0.014840158633887768,
+        0.018633441999554634,
+        -0.001632275409065187,
+        0.037222765386104584,
+        -0.022043801844120026,
+        0.044158078730106354,
+        -0.019075654447078705,
+        0.009789697825908661,
+        0.004808116238564253,
+        0.09876132756471634,
+        -0.05891812592744827,
+        -0.020721128210425377,
+        -0.04931281507015228,
+        0.030183112248778343,
+        -0.06681086868047714,
+        -0.05612979456782341,
+        -0.05226379632949829,
+        0.03904271125793457,
+        0.07326134294271469,
+        0.04584606736898422,
+        0.04846175014972687,
+        0.01087040826678276,
+        0.024222377687692642,
+        -0.0003041101444978267,
+        0.08133367449045181,
+        0.00596462469547987,
+        0.0021906511392444372,
+        0.004608420189470053
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 1.0,
+        "min_cosine_similarity": 1.0,
+        "max_cosine_similarity": 1.0,
+        "recipe_hash_consistency": 1.0,
+        "taxonomy_consistency": 1.0,
+        "embedding_cohesion": 1.0,
+        "hdbscan_mean_probability": 1.0
+      }
+    }
+  ],
+  "brand_insights": {
+    "POND'S": {
+      "brand": "POND'S",
+      "total_ads": 1,
+      "creative_strategies": [
+        {
+          "name": "Mixed Creative Approach",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "top_frameworks": [
+        "Problem → Solution"
+      ],
+      "top_hooks": [
+        "Problem Introduction"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "top_emotions": [
+        "Confidence"
+      ],
+      "top_visual_styles": [
+        "Lifestyle",
+        "UGC"
+      ],
+      "top_cta": [
+        "Learn More"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+      ],
+      "recommended_strategy": "Mixed Creative Approach",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Problem Introduction"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "dominant_emotions": [
+        "Confidence"
+      ],
+      "dominant_cta": [
+        "Learn More"
+      ]
+    },
+    "I Love Lakme": {
+      "brand": "I Love Lakme",
+      "total_ads": 2,
+      "creative_strategies": [
+        {
+          "name": "Mixed Creative Approach",
+          "ads": 1,
+          "percentage": 50.0
+        }
+      ],
+      "top_frameworks": [
+        "Problem → Solution"
+      ],
+      "top_hooks": [
+        "Problem Introduction"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "top_emotions": [
+        "Confidence"
+      ],
+      "top_visual_styles": [
+        "Lifestyle",
+        "UGC"
+      ],
+      "top_cta": [
+        "Learn More"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+      ],
+      "recommended_strategy": "Mixed Creative Approach",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Problem Introduction"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "dominant_emotions": [
+        "Confidence"
+      ],
+      "dominant_cta": [
+        "Learn More"
+      ]
+    },
+    "Purplle.com": {
+      "brand": "Purplle.com",
+      "total_ads": 2,
+      "creative_strategies": [
+        {
+          "name": "Mixed Creative Approach",
+          "ads": 1,
+          "percentage": 50.0
+        }
+      ],
+      "top_frameworks": [
+        "Problem → Solution"
+      ],
+      "top_hooks": [
+        "Problem Introduction"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "top_emotions": [
+        "Confidence"
+      ],
+      "top_visual_styles": [
+        "Lifestyle",
+        "UGC"
+      ],
+      "top_cta": [
+        "Learn More"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+      ],
+      "recommended_strategy": "Mixed Creative Approach",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Problem Introduction"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "dominant_emotions": [
+        "Confidence"
+      ],
+      "dominant_cta": [
+        "Learn More"
+      ]
+    }
+  },
+  "multi_brand_insights": {
+    "total_ads": 5,
+    "brands": [
+      "I Love Lakme",
+      "POND'S",
+      "Purplle.com"
+    ],
+    "creative_strategy_distribution": [
+      {
+        "name": "Mixed Creative Approach",
+        "ads": 5,
+        "percentage": 100.0
+      }
+    ],
+    "shared_strategies": [
+      {
+        "strategy_name": "Mixed Creative Approach",
+        "brands": [
+          "I Love Lakme",
+          "POND'S",
+          "Purplle.com"
+        ],
+        "total_ads": 5
+      }
+    ],
+    "unique_brand_strategies": {
+      "I Love Lakme": [],
+      "POND'S": [],
+      "Purplle.com": []
+    },
+    "dominant_psychology": [
+      "Convenience",
+      "Social Proof"
+    ],
+    "dominant_hooks": [
+      "Problem Introduction"
+    ],
+    "dominant_frameworks": [
+      "Problem → Solution"
+    ],
+    "dominant_cta": [
+      "Learn More"
+    ],
+    "dominant_recipe": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+    "cross_brand_similarity": 1.0,
+    "creative_overlap_matrix": {
+      "I Love Lakme": {
+        "I Love Lakme": 1.0,
+        "POND'S": 1.0,
+        "Purplle.com": 1.0
+      },
+      "POND'S": {
+        "I Love Lakme": 1.0,
+        "POND'S": 1.0,
+        "Purplle.com": 1.0
+      },
+      "Purplle.com": {
+        "I Love Lakme": 1.0,
+        "POND'S": 1.0,
+        "Purplle.com": 1.0
+      }
+    }
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+    "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+    "dominant_strategy": "Lifestyle Product Integration",
+    "recommended_recipe": {
+      "hook": "Lifestyle Situation",
+      "framework": "Problem → Solution",
+      "visual_style": "Lifestyle",
+      "psychology": [
+        "Convenience",
+        "Transformation",
+        "Identity"
+      ],
+      "emotion": "Relief",
+      "cta": "Learn More"
+    },
+    "recommended_hooks": [
+      "Lifestyle Situation",
+      "Pain Point",
+      "Question",
+      "Bold Statement",
+      "Feature Reveal"
+    ],
+    "recommended_frameworks": [
+      "Problem → Solution",
+      "Lifestyle → Product",
+      "Feature Demonstration",
+      "Before → After"
+    ],
+    "recommended_psychology": [
+      "Convenience",
+      "Identity",
+      "Transformation",
+      "Social Proof",
+      "Aspiration"
+    ],
+    "recommended_visual_style": [
+      "Lifestyle",
+      "Product Close-up",
+      "UGC",
+      "Studio"
+    ],
+    "recommended_cta": "Learn More",
+    "creative_guidelines": [
+      "Open with a relatable lifestyle situation before introducing the product",
+      "Lead with a clear and specific problem rather than a vague benefit",
+      "Let the product appear naturally within the content flow",
+      "Use real-world usage scenarios over staged studio shots",
+      "End with a low-friction CTA that invites exploration rather than demands purchase"
+    ],
+    "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+    "avoid_patterns": [
+      "Hard-sell discount messaging without lifestyle context",
+      "Feature-only demonstrations without emotional framing",
+      "High-urgency countdown-style CTAs",
+      "Overly polished studio-only visuals without authentic context"
+    ],
+    "marketing_recommendations": [
+      "Prioritize lifestyle integration over pure product showcase",
+      "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+      "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+      "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+      "Maintain visual consistency across carousel formats using lifestyle imagery"
+    ]
+  },
+  "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning.",
+  "similarity_graph": {
+    "1019925230672789": [
+      {
+        "ad_id": "941088818724797",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1633257557982480",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1633257557982480": [
+      {
+        "ad_id": "941088818724797",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "POND'S",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "3191242794596833": [
+      {
+        "ad_id": "941088818724797",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "4379510288974801",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1633257557982480",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "POND'S",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "4379510288974801": [
+      {
+        "ad_id": "941088818724797",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1633257557982480",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "POND'S",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "941088818724797": [
+      {
+        "ad_id": "4379510288974801",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1633257557982480",
+        "brand": "I Love Lakme",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "3191242794596833",
+        "brand": "Purplle.com",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1019925230672789",
+        "brand": "POND'S",
+        "similarity_score": 1.0,
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ]
+  },
+  "dashboard": {
+    "analysis_id": "dc96f44c-227e-45d0-b1f8-7a2ac0339a43",
+    "generated_at": "2026-07-20T13:35:17.765701+00:00",
+    "overview": {
+      "total_ads": 5,
+      "brands_analyzed": [
+        "purplle"
+      ],
+      "total_strategies_discovered": 1,
+      "top_strategy": "Mixed Creative Approach",
+      "top_strategy_percentage": 100.0,
+      "cross_brand_similarity": 1.0,
+      "noise_ads": 0,
+      "ads_with_embeddings": 5
+    },
+    "strategy_distribution": [
+      {
+        "name": "Mixed Creative Approach",
+        "ads": 5,
+        "percentage": 100.0
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "cluster_0",
+        "strategy_name": "Mixed Creative Approach",
+        "strategy_description": "This cluster contains a diverse mix of creative approaches that leverage lifestyle imagery and product demonstration to build brand consideration.",
+        "copy_strategy": "Open with a relatable lifestyle scenario. Introduce the product naturally as a solution. Demonstrate key features through real-world usage. Close with a soft, low-friction CTA.",
+        "when_to_use": "Use this strategy when building consideration for a new product or when targeting a broad audience with moderate awareness.",
+        "when_not_to_use": "Avoid this when you need an immediate direct-response conversion or have a very narrow niche audience.",
+        "ideal_business_types": [
+          "Consumer Electronics",
+          "Fashion",
+          "Lifestyle Brands",
+          "DTC Products",
+          "Mobile Apps"
+        ],
+        "marketing_goal": "Consideration",
+        "number_of_ads": 5,
+        "frequency_percentage": 100.0,
+        "cluster_confidence": 1.0,
+        "brands": [
+          "I Love Lakme",
+          "POND'S",
+          "Purplle.com"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "1019925230672789",
+            "brand": "POND'S",
+            "similarity_to_centroid": 1.0,
+            "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Problem Introduction",
+              "dominant_psychology": [
+                "Convenience",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1633257557982480",
+            "brand": "I Love Lakme",
+            "similarity_to_centroid": 1.0,
+            "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Problem Introduction",
+              "dominant_psychology": [
+                "Convenience",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "3191242794596833",
+            "brand": "Purplle.com",
+            "similarity_to_centroid": 1.0,
+            "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Problem Introduction",
+              "dominant_psychology": [
+                "Convenience",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Problem Introduction",
+        "dominant_visual_style": [
+          "Lifestyle",
+          "UGC"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Learn More",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE": 5
+        },
+        "dominant_features": [
+          "Problem → Solution",
+          "Lifestyle",
+          "Convenience",
+          "Product Demonstration"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Problem → Solution",
+          "dominant_hook": "Problem Introduction",
+          "dominant_psychology": [
+            "Convenience",
+            "Social Proof"
+          ],
+          "dominant_emotion": "Confidence",
+          "dominant_cta": "Learn More",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.06752238422632217,
+          0.04445432126522064,
+          -0.009940065443515778,
+          -0.006587998475879431,
+          0.04498849809169769,
+          0.05496039241552353,
+          0.03039265051484108,
+          0.06679730117321014,
+          -0.049441203474998474,
+          0.003816013690084219,
+          -0.015625594183802605,
+          -0.05485745146870613,
+          -0.039536502212285995,
+          0.007134393788874149,
+          0.1059708222746849,
+          -0.014196659438312054,
+          0.09736940264701843,
+          -0.02366059646010399,
+          0.039600010961294174,
+          -0.016561515629291534,
+          -0.018478835001587868,
+          -0.03593060001730919,
+          0.029336730018258095,
+          0.13613398373126984,
+          -0.10361798107624054,
+          -0.04257578030228615,
+          0.01075779739767313,
+          -0.013186363503336906,
+          0.012953865341842175,
+          -0.06674547493457794,
+          0.003142769681289792,
+          0.14161993563175201,
+          0.06221163272857666,
+          -0.07569204270839691,
+          0.02553626336157322,
+          0.09779546409845352,
+          0.02870613895356655,
+          -0.013645333237946033,
+          -0.08142831176519394,
+          -0.04826299846172333,
+          -0.05479469895362854,
+          -0.09198828041553497,
+          -0.02754954993724823,
+          -0.04581315442919731,
+          0.09450044482946396,
+          -0.09672782570123672,
+          -0.014385784044861794,
+          -0.006831511855125427,
+          0.00736739719286561,
+          0.023485982790589333,
+          -0.06850697100162506,
+          -0.08787675201892853,
+          -0.046451471745967865,
+          -0.08432502299547195,
+          0.011053374037146568,
+          -0.048426538705825806,
+          0.030418958514928818,
+          -0.033304229378700256,
+          0.03094911202788353,
+          0.02145835943520069,
+          0.006380659993737936,
+          -0.04595738649368286,
+          -0.07007474452257156,
+          0.06843185424804688,
+          0.059098828583955765,
+          -0.001086350530385971,
+          -0.08214588463306427,
+          0.12013337761163712,
+          0.003048453014343977,
+          -0.021820539608597755,
+          -0.03658220171928406,
+          -0.0028130090795457363,
+          0.002586887450888753,
+          -0.006189635489135981,
+          0.03935680538415909,
+          0.04675070568919182,
+          0.007410785648971796,
+          -0.05511067435145378,
+          0.05920586735010147,
+          0.003452322678640485,
+          0.05485176295042038,
+          -0.014668482355773449,
+          -0.01724259927868843,
+          0.04236728698015213,
+          -0.004837524611502886,
+          -0.01392805390059948,
+          -0.04410545155405998,
+          -0.05689574033021927,
+          -0.021916959434747696,
+          -0.007212216500192881,
+          -0.036111585795879364,
+          -0.012890225276350975,
+          0.06834156066179276,
+          0.034532900899648666,
+          -0.06152904033660889,
+          -0.016810651868581772,
+          -0.05760619789361954,
+          -0.08176303654909134,
+          0.00048648114898242056,
+          0.05716563016176224,
+          -0.06719977408647537,
+          0.026077833026647568,
+          0.05205584689974785,
+          -0.02789478935301304,
+          -0.008249081671237946,
+          -0.028613653033971786,
+          -0.022656654939055443,
+          0.015285993926227093,
+          0.08275705575942993,
+          0.017979459837079048,
+          -0.08384707570075989,
+          -0.027907121926546097,
+          0.03634735941886902,
+          -0.008933620527386665,
+          0.08561113476753235,
+          -0.0014885693090036511,
+          -0.018928172066807747,
+          -0.00803427118808031,
+          0.03163813799619675,
+          -0.022757483646273613,
+          0.039376456290483475,
+          0.03152516484260559,
+          0.09807256609201431,
+          -0.019241904839873314,
+          0.018932554870843887,
+          0.0008067740127444267,
+          -0.020539797842502594,
+          4.818644115582308e-33,
+          0.00846474152058363,
+          0.03447937220335007,
+          0.03761608526110649,
+          0.12421116977930069,
+          0.026358967646956444,
+          -0.0028322546277195215,
+          -0.005752292461693287,
+          -0.02241726964712143,
+          -0.05198688060045242,
+          0.06504378467798233,
+          0.0678793266415596,
+          0.08110010623931885,
+          -0.017322048544883728,
+          0.15252210199832916,
+          0.06046805530786514,
+          -0.09726396948099136,
+          -0.10601788759231567,
+          -0.002535783452913165,
+          0.01696544699370861,
+          -0.014546307735145092,
+          -0.0670914500951767,
+          -0.050351399928331375,
+          0.01737286150455475,
+          7.448559335898608e-05,
+          0.061285026371479034,
+          0.04288213327527046,
+          0.06739888340234756,
+          0.015540416352450848,
+          -0.015697840601205826,
+          0.016321100294589996,
+          -0.015214720740914345,
+          -0.006857821252197027,
+          0.017701800912618637,
+          -0.036349836736917496,
+          -0.0026120406109839678,
+          -0.04565788060426712,
+          0.02368069626390934,
+          -0.14584413170814514,
+          0.011066931299865246,
+          0.03478897735476494,
+          -0.06311015784740448,
+          0.04019327834248543,
+          0.017789358273148537,
+          0.04978004842996597,
+          0.03538962081074715,
+          0.034825749695301056,
+          0.04162225127220154,
+          -0.01839071698486805,
+          0.011692840605974197,
+          0.07529870420694351,
+          -0.07140845060348511,
+          0.027068519964814186,
+          0.04291920363903046,
+          -0.08766008168458939,
+          -0.027619611471891403,
+          -0.08086030930280685,
+          -0.024841122329235077,
+          -0.05503688007593155,
+          0.00024193416174966842,
+          -0.0648413896560669,
+          0.015299183316528797,
+          0.02615237608551979,
+          -0.03309820964932442,
+          -0.02168874815106392,
+          -0.08938158303499222,
+          0.03842196241021156,
+          -0.015894828364253044,
+          -0.08908116072416306,
+          0.07863704860210419,
+          -0.013122436590492725,
+          -0.04912961646914482,
+          0.008998227305710316,
+          0.024608997628092766,
+          -0.0431230254471302,
+          0.043906137347221375,
+          -0.07673688977956772,
+          -0.033879540860652924,
+          -0.01032975222915411,
+          0.009378636255860329,
+          0.025123756378889084,
+          0.008386650122702122,
+          -0.048469871282577515,
+          0.01454628724604845,
+          0.0006093948031775653,
+          -0.011148598045110703,
+          0.0051196906715631485,
+          0.0732342004776001,
+          -0.08533957600593567,
+          -0.039417702704668045,
+          0.003690721932798624,
+          -0.021069951355457306,
+          -0.0006317912484519184,
+          0.08931039273738861,
+          0.09802071750164032,
+          0.07567531615495682,
+          -4.223671690675438e-33,
+          0.005403917748481035,
+          0.002744675148278475,
+          -0.01198924146592617,
+          0.00499314907938242,
+          0.16495785117149353,
+          -0.036372825503349304,
+          -0.011190266348421574,
+          -0.10546140372753143,
+          0.12056364119052887,
+          0.0657619908452034,
+          -0.027879346162080765,
+          -0.013572531752288342,
+          -0.05191053822636604,
+          0.04626191407442093,
+          0.021154537796974182,
+          -0.0579461045563221,
+          0.0061453296802937984,
+          -0.06638156622648239,
+          -0.02224925346672535,
+          0.00205173809081316,
+          0.008633964695036411,
+          0.0777592584490776,
+          -0.06843460351228714,
+          -0.020091872662305832,
+          -0.03889625146985054,
+          -0.0019739617127925158,
+          -0.016364915296435356,
+          -0.022512707859277725,
+          0.04039766266942024,
+          -0.003447409253567457,
+          0.011209582909941673,
+          -0.05828295275568962,
+          -0.026737770065665245,
+          0.0583811029791832,
+          -0.03288262337446213,
+          0.010012131184339523,
+          0.05943160504102707,
+          -0.028760632500052452,
+          -0.029940325766801834,
+          0.00872067455202341,
+          0.08137322962284088,
+          -0.10404279083013535,
+          -0.06772330403327942,
+          -0.008355843834578991,
+          -0.07670402526855469,
+          0.04071690887212753,
+          0.006990338675677776,
+          -0.06042226031422615,
+          0.017106590792536736,
+          0.02968589961528778,
+          -0.008292810060083866,
+          -0.013515536673367023,
+          -0.021158277988433838,
+          -0.07288257777690887,
+          -0.06281249225139618,
+          -0.037279292941093445,
+          0.05025457218289375,
+          -0.07449077814817429,
+          -0.04024768993258476,
+          0.08313103765249252,
+          0.08573759347200394,
+          0.08783551305532455,
+          0.03385300934314728,
+          -0.01702243648469448,
+          0.016922954469919205,
+          -0.028301069512963295,
+          -0.015059572644531727,
+          0.03486434370279312,
+          -0.07542426884174347,
+          -0.0032746517099440098,
+          -0.05451560020446777,
+          0.029428180307149887,
+          -0.050284165889024734,
+          0.008947095833718777,
+          -0.003934705164283514,
+          0.03417401388287544,
+          -0.11507363617420197,
+          -0.01259748823940754,
+          0.008264731615781784,
+          -0.056747741997241974,
+          -0.03227905556559563,
+          -0.0992160439491272,
+          0.04730585590004921,
+          0.012212449684739113,
+          0.025622714310884476,
+          0.07257317751646042,
+          0.002453660825267434,
+          0.08495236933231354,
+          0.0006780910771340132,
+          0.05570576339960098,
+          -0.04068643972277641,
+          -0.00796419009566307,
+          0.003972028382122517,
+          0.07891547679901123,
+          0.03463798761367798,
+          -3.529853387362891e-08,
+          0.005385385360568762,
+          -0.04563943296670914,
+          0.013521887362003326,
+          0.019343722611665726,
+          -0.010437170043587685,
+          0.054490409791469574,
+          -0.048039574176073074,
+          -0.045726411044597626,
+          0.002966612111777067,
+          0.05154569819569588,
+          -0.018768399953842163,
+          0.1250772625207901,
+          -0.0670526772737503,
+          0.08492650091648102,
+          0.002016907325014472,
+          -0.0171830914914608,
+          -0.0274297334253788,
+          0.045614633709192276,
+          -0.06644783914089203,
+          -0.043537501245737076,
+          0.07351841032505035,
+          0.0814896896481514,
+          -0.038241274654865265,
+          -0.07119680941104889,
+          -0.07308335602283478,
+          -0.0036989294458180666,
+          0.005369724705815315,
+          0.11249704658985138,
+          0.035086195915937424,
+          0.053014565259218216,
+          0.017528001219034195,
+          -0.028670841827988625,
+          -0.03079690970480442,
+          0.029874080792069435,
+          0.09393582493066788,
+          -0.014670511707663536,
+          0.014840158633887768,
+          0.018633441999554634,
+          -0.001632275409065187,
+          0.037222765386104584,
+          -0.022043801844120026,
+          0.044158078730106354,
+          -0.019075654447078705,
+          0.009789697825908661,
+          0.004808116238564253,
+          0.09876132756471634,
+          -0.05891812592744827,
+          -0.020721128210425377,
+          -0.04931281507015228,
+          0.030183112248778343,
+          -0.06681086868047714,
+          -0.05612979456782341,
+          -0.05226379632949829,
+          0.03904271125793457,
+          0.07326134294271469,
+          0.04584606736898422,
+          0.04846175014972687,
+          0.01087040826678276,
+          0.024222377687692642,
+          -0.0003041101444978267,
+          0.08133367449045181,
+          0.00596462469547987,
+          0.0021906511392444372,
+          0.004608420189470053
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 1.0,
+          "min_cosine_similarity": 1.0,
+          "max_cosine_similarity": 1.0,
+          "recipe_hash_consistency": 1.0,
+          "taxonomy_consistency": 1.0,
+          "embedding_cohesion": 1.0,
+          "hdbscan_mean_probability": 1.0
+        }
+      }
+    ],
+    "top_hooks": [
+      "Problem Introduction"
+    ],
+    "top_frameworks": [
+      "Problem → Solution"
+    ],
+    "top_psychology": [
+      "Convenience",
+      "Social Proof"
+    ],
+    "top_cta": [
+      "Learn More"
+    ],
+    "top_emotions": [
+      "Confidence"
+    ],
+    "top_visual_styles": [
+      "Lifestyle",
+      "UGC"
+    ],
+    "brand_comparison": {
+      "POND'S": {
+        "brand": "POND'S",
+        "total_ads": 1,
+        "creative_strategies": [
+          {
+            "name": "Mixed Creative Approach",
+            "ads": 1,
+            "percentage": 100.0
+          }
+        ],
+        "top_frameworks": [
+          "Problem → Solution"
+        ],
+        "top_hooks": [
+          "Problem Introduction"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "top_emotions": [
+          "Confidence"
+        ],
+        "top_visual_styles": [
+          "Lifestyle",
+          "UGC"
+        ],
+        "top_cta": [
+          "Learn More"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+        ],
+        "recommended_strategy": "Mixed Creative Approach",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Problem Introduction"
+        ],
+        "dominant_frameworks": [
+          "Problem → Solution"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "dominant_emotions": [
+          "Confidence"
+        ],
+        "dominant_cta": [
+          "Learn More"
+        ]
+      },
+      "I Love Lakme": {
+        "brand": "I Love Lakme",
+        "total_ads": 2,
+        "creative_strategies": [
+          {
+            "name": "Mixed Creative Approach",
+            "ads": 1,
+            "percentage": 50.0
+          }
+        ],
+        "top_frameworks": [
+          "Problem → Solution"
+        ],
+        "top_hooks": [
+          "Problem Introduction"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "top_emotions": [
+          "Confidence"
+        ],
+        "top_visual_styles": [
+          "Lifestyle",
+          "UGC"
+        ],
+        "top_cta": [
+          "Learn More"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+        ],
+        "recommended_strategy": "Mixed Creative Approach",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Problem Introduction"
+        ],
+        "dominant_frameworks": [
+          "Problem → Solution"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "dominant_emotions": [
+          "Confidence"
+        ],
+        "dominant_cta": [
+          "Learn More"
+        ]
+      },
+      "Purplle.com": {
+        "brand": "Purplle.com",
+        "total_ads": 2,
+        "creative_strategies": [
+          {
+            "name": "Mixed Creative Approach",
+            "ads": 1,
+            "percentage": 50.0
+          }
+        ],
+        "top_frameworks": [
+          "Problem → Solution"
+        ],
+        "top_hooks": [
+          "Problem Introduction"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "top_emotions": [
+          "Confidence"
+        ],
+        "top_visual_styles": [
+          "Lifestyle",
+          "UGC"
+        ],
+        "top_cta": [
+          "Learn More"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+        ],
+        "recommended_strategy": "Mixed Creative Approach",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Problem Introduction"
+        ],
+        "dominant_frameworks": [
+          "Problem → Solution"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Social Proof"
+        ],
+        "dominant_emotions": [
+          "Confidence"
+        ],
+        "dominant_cta": [
+          "Learn More"
+        ]
+      }
+    },
+    "cross_brand_analysis": {
+      "total_ads": 5,
+      "brands": [
+        "I Love Lakme",
+        "POND'S",
+        "Purplle.com"
+      ],
+      "creative_strategy_distribution": [
+        {
+          "name": "Mixed Creative Approach",
+          "ads": 5,
+          "percentage": 100.0
+        }
+      ],
+      "shared_strategies": [
+        {
+          "strategy_name": "Mixed Creative Approach",
+          "brands": [
+            "I Love Lakme",
+            "POND'S",
+            "Purplle.com"
+          ],
+          "total_ads": 5
+        }
+      ],
+      "unique_brand_strategies": {
+        "I Love Lakme": [],
+        "POND'S": [],
+        "Purplle.com": []
+      },
+      "dominant_psychology": [
+        "Convenience",
+        "Social Proof"
+      ],
+      "dominant_hooks": [
+        "Problem Introduction"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution"
+      ],
+      "dominant_cta": [
+        "Learn More"
+      ],
+      "dominant_recipe": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+      "cross_brand_similarity": 1.0,
+      "creative_overlap_matrix": {
+        "I Love Lakme": {
+          "I Love Lakme": 1.0,
+          "POND'S": 1.0,
+          "Purplle.com": 1.0
+        },
+        "POND'S": {
+          "I Love Lakme": 1.0,
+          "POND'S": 1.0,
+          "Purplle.com": 1.0
+        },
+        "Purplle.com": {
+          "I Love Lakme": 1.0,
+          "POND'S": 1.0,
+          "Purplle.com": 1.0
+        }
+      }
+    },
+    "representative_ads": [
+      {
+        "ad_id": "1019925230672789",
+        "brand": "POND'S",
+        "strategy_name": "Mixed Creative Approach",
+        "similarity_to_centroid": 1.0,
+        "thumbnail": "",
+        "recipe_hash": "HOOK_PROBLEM_INTRODUCTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_UGC|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "cluster_id": "cluster_0"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+      "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+      "dominant_strategy": "Lifestyle Product Integration",
+      "recommended_recipe": {
+        "hook": "Lifestyle Situation",
+        "framework": "Problem → Solution",
+        "visual_style": "Lifestyle",
+        "psychology": [
+          "Convenience",
+          "Transformation",
+          "Identity"
+        ],
+        "emotion": "Relief",
+        "cta": "Learn More"
+      },
+      "recommended_hooks": [
+        "Lifestyle Situation",
+        "Pain Point",
+        "Question",
+        "Bold Statement",
+        "Feature Reveal"
+      ],
+      "recommended_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Feature Demonstration",
+        "Before → After"
+      ],
+      "recommended_psychology": [
+        "Convenience",
+        "Identity",
+        "Transformation",
+        "Social Proof",
+        "Aspiration"
+      ],
+      "recommended_visual_style": [
+        "Lifestyle",
+        "Product Close-up",
+        "UGC",
+        "Studio"
+      ],
+      "recommended_cta": "Learn More",
+      "creative_guidelines": [
+        "Open with a relatable lifestyle situation before introducing the product",
+        "Lead with a clear and specific problem rather than a vague benefit",
+        "Let the product appear naturally within the content flow",
+        "Use real-world usage scenarios over staged studio shots",
+        "End with a low-friction CTA that invites exploration rather than demands purchase"
+      ],
+      "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+      "avoid_patterns": [
+        "Hard-sell discount messaging without lifestyle context",
+        "Feature-only demonstrations without emotional framing",
+        "High-urgency countdown-style CTAs",
+        "Overly polished studio-only visuals without authentic context"
+      ],
+      "marketing_recommendations": [
+        "Prioritize lifestyle integration over pure product showcase",
+        "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+        "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+        "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+        "Maintain visual consistency across carousel formats using lifestyle imagery"
+      ]
+    },
+    "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning."
+  },
+  "created_at": "2026-07-20T13:34:54.961059+00:00",
+  "completed_at": "2026-07-20T13:35:17.765701+00:00",
+  "error": null
+}

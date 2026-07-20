@@ -1,0 +1,172 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Conversion",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "BOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Offer",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Product Showcase",
+      "confidence": 0.8
+    },
+    "story_structure": {
+      "value": "Feature → Proof → CTA",
+      "confidence": 0.8
+    },
+    "visual_style": {
+      "value": [
+        "Studio",
+        "Product Close-up"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Hero Product",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Minimal",
+        "Playful"
+      ],
+      "confidence": 0.8
+    },
+    "psychological_triggers": {
+      "value": [
+        "Convenience",
+        "FOMO",
+        "Urgency",
+        "Savings"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Desire",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "No Proof",
+      "confidence": 0.7
+    },
+    "offer_strategy": {
+      "value": "Discount",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Shop Now",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "General Consumers"
+      ],
+      "confidence": 0.8
+    },
+    "value_proposition": {
+      "value": [
+        "Save Money",
+        "Convenience"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Affordable",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Minimal Editing",
+        "Text Overlay"
+      ],
+      "confidence": 0.8
+    },
+    "camera_style": {
+      "value": [
+        "Static",
+        "Close-up"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "No Proof",
+      "confidence": 0.7
+    },
+    "attention_strategy": {
+      "value": "Offer",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "Limited Time",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "Discount",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Offer",
+        "reason": "The ad immediately grabs attention by showcasing a significant discount and free delivery offer."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The ad implies the convenience of ordering food without the hassle of cooking or going out."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Product Demonstration",
+        "reason": "The visuals highlight the product in an appealing and appetizing manner."
+      },
+      {
+        "stage": "PROOF",
+        "type": "No Proof",
+        "reason": "The ad relies on the visual appeal and offer rather than explicit proof."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Save Money",
+        "reason": "The discount and free delivery emphasize cost savings for the consumer."
+      },
+      {
+        "stage": "CTA",
+        "type": "Shop Now",
+        "reason": "The call-to-action encourages immediate action to capitalize on the offer."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_NO_PROOF|CTA_SHOP_NOW"
+    ],
+    "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_NO_PROOF|CTA_SHOP_NOW",
+    "dominant_features": [
+      "Offer",
+      "Product Showcase",
+      "Convenience",
+      "Save Money"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Conversion Stage: BOFU Framework: Product Showcase Hook: Offer Visual: Studio Product Close-up Product Role: Hero Product Psychology: Convenience FOMO Urgency Savings Emotion: Desire Proof: No Proof CTA: Shop Now Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This recipe drives user action by combining an enticing discount offer with visually appealing product imagery, emphasizing convenience and cost savings to encourage immediate conversion."
+  },
+  "metadata": {
+    "ad_id": "1242408168055244",
+    "brand": "Zomato",
+    "media_type": "carousel",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T16:01:21.291130+00:00",
+    "signature_version": "4.0"
+  }
+}

@@ -1,0 +1,1615 @@
+{
+  "analysis_id": "74037660-dd32-4c95-bd94-4886f0c9b199",
+  "status": "completed",
+  "brands_analyzed": [
+    "zomato",
+    "swiggy"
+  ],
+  "total_ads": 39,
+  "ads_embedded": 0,
+  "ads_skipped": 39,
+  "clusters": [
+    {
+      "cluster_id": "incomplete",
+      "strategy_name": "Analysis Incomplete",
+      "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+      "copy_strategy": "No strategy available.",
+      "when_to_use": "",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Awareness",
+      "number_of_ads": 39,
+      "frequency_percentage": 100.0,
+      "cluster_confidence": 0.0,
+      "brands": [
+        "Big Bowl",
+        "Cadbury Dairy Milk",
+        "Cadbury Dairy Milk SILK - Have you felt Silk lately?",
+        "Swiggy",
+        "Swiggy Delivery Partners",
+        "Swiggy Instamart",
+        "TMBill",
+        "Thalairaj Biryani",
+        "Zomato",
+        "unknown"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "1028127826423954",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1229483559312467",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1229483559312467\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1242408168055244",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1242408168055244\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "1028127826423954",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1229483559312467",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1229483559312467\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1242408168055244",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1242408168055244\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1263224845685264",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1324266289606368",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1324266289606368\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1350509203793735",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\1350509203793735\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1352828483464126",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1451912700046436",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\1451912700046436\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1542158567317174",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1656331322359993",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1656331322359993\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1694736765064436",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1694736765064436\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "2086696462203738",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\2086696462203738\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "26768551326064396",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\26768551326064396\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "771662032004791",
+          "brand": "Thalairaj Biryani",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "803395675958776",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\803395675958776\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "805021639034212",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\805021639034212\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "846679221210055",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\846679221210055\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "856357634174685",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\856357634174685\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "861714086789868",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "941069662083977",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "944296834891188",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\944296834891188\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "967113812862915",
+          "brand": "Big Bowl",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\967113812862915\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "969909645839778",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\969909645839778\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1170308026159076",
+          "brand": "Swiggy",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\1170308026159076\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1230798115515661",
+          "brand": "Swiggy",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\1230798115515661\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1299951774829650",
+          "brand": "Thalairaj Biryani",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1490702225956798",
+          "brand": "TMBill",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1490702225956798\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1538574837888431",
+          "brand": "Swiggy Delivery Partners",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1538574837888431\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1617270786598178",
+          "brand": "Swiggy Instamart",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1617270786598178\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1618080226053775",
+          "brand": "Cadbury Dairy Milk SILK - Have you felt Silk lately?",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1618080226053775\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1680586933089613",
+          "brand": "Swiggy",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\1680586933089613\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1721710571818144",
+          "brand": "Thalairaj Biryani",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1947654279276332",
+          "brand": "Swiggy",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1969614067135732",
+          "brand": "Thalairaj Biryani",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "26394167990232657",
+          "brand": "Swiggy Delivery Partners",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\26394167990232657\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "3177665762416078",
+          "brand": "Swiggy",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\3177665762416078\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "3328395467316650",
+          "brand": "Swiggy",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\3328395467316650\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "4256500624612197",
+          "brand": "Swiggy",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\4256500624612197\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "970287569311470",
+          "brand": "Cadbury Dairy Milk",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\970287569311470\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "dominant_framework": "",
+      "dominant_hook": "",
+      "dominant_visual_style": [],
+      "dominant_psychology": [],
+      "dominant_emotion": "",
+      "dominant_cta": "",
+      "common_recipe_flow": [],
+      "recipe_hashes": {},
+      "dominant_features": [],
+      "creative_recipe": {},
+      "centroid": null,
+      "similarity_statistics": null
+    }
+  ],
+  "brand_insights": {},
+  "multi_brand_insights": {
+    "total_ads": 0,
+    "brands": [],
+    "creative_strategy_distribution": [
+      {
+        "name": "Analysis Incomplete",
+        "ads": 39,
+        "percentage": 0.0
+      }
+    ],
+    "shared_strategies": [
+      {
+        "strategy_name": "Analysis Incomplete",
+        "brands": [
+          "Big Bowl",
+          "Cadbury Dairy Milk",
+          "Cadbury Dairy Milk SILK - Have you felt Silk lately?",
+          "Swiggy",
+          "Swiggy Delivery Partners",
+          "Swiggy Instamart",
+          "TMBill",
+          "Thalairaj Biryani",
+          "Zomato",
+          "unknown"
+        ],
+        "total_ads": 39
+      }
+    ],
+    "unique_brand_strategies": {},
+    "dominant_psychology": [],
+    "dominant_hooks": [],
+    "dominant_frameworks": [],
+    "dominant_cta": [],
+    "dominant_recipe": "",
+    "cross_brand_similarity": 0.0,
+    "creative_overlap_matrix": {}
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+    "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+    "dominant_strategy": "Lifestyle Product Integration",
+    "recommended_recipe": {
+      "hook": "Lifestyle Situation",
+      "framework": "Problem → Solution",
+      "visual_style": "Lifestyle",
+      "psychology": [
+        "Convenience",
+        "Transformation",
+        "Identity"
+      ],
+      "emotion": "Relief",
+      "cta": "Learn More"
+    },
+    "recommended_hooks": [
+      "Lifestyle Situation",
+      "Pain Point",
+      "Question",
+      "Bold Statement",
+      "Feature Reveal"
+    ],
+    "recommended_frameworks": [
+      "Problem → Solution",
+      "Lifestyle → Product",
+      "Feature Demonstration",
+      "Before → After"
+    ],
+    "recommended_psychology": [
+      "Convenience",
+      "Identity",
+      "Transformation",
+      "Social Proof",
+      "Aspiration"
+    ],
+    "recommended_visual_style": [
+      "Lifestyle",
+      "Product Close-up",
+      "UGC",
+      "Studio"
+    ],
+    "recommended_cta": "Learn More",
+    "creative_guidelines": [
+      "Open with a relatable lifestyle situation before introducing the product",
+      "Lead with a clear and specific problem rather than a vague benefit",
+      "Let the product appear naturally within the content flow",
+      "Use real-world usage scenarios over staged studio shots",
+      "End with a low-friction CTA that invites exploration rather than demands purchase"
+    ],
+    "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+    "avoid_patterns": [
+      "Hard-sell discount messaging without lifestyle context",
+      "Feature-only demonstrations without emotional framing",
+      "High-urgency countdown-style CTAs",
+      "Overly polished studio-only visuals without authentic context"
+    ],
+    "marketing_recommendations": [
+      "Prioritize lifestyle integration over pure product showcase",
+      "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+      "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+      "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+      "Maintain visual consistency across carousel formats using lifestyle imagery"
+    ]
+  },
+  "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning.",
+  "similarity_graph": {
+    "nodes": [],
+    "links": []
+  },
+  "dashboard": {
+    "analysis_id": "74037660-dd32-4c95-bd94-4886f0c9b199",
+    "generated_at": "2026-07-20T14:26:01.833611+00:00",
+    "overview": {
+      "total_ads": 39,
+      "brands_analyzed": [
+        "zomato",
+        "swiggy"
+      ],
+      "total_strategies_discovered": 1,
+      "top_strategy": "Analysis Incomplete",
+      "top_strategy_percentage": 100.0,
+      "cross_brand_similarity": 0.0,
+      "noise_ads": 0,
+      "ads_with_embeddings": 0
+    },
+    "strategy_distribution": [
+      {
+        "name": "Analysis Incomplete",
+        "ads": 39,
+        "percentage": 100.0
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "incomplete",
+        "strategy_name": "Analysis Incomplete",
+        "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+        "copy_strategy": "No strategy available.",
+        "when_to_use": "",
+        "when_not_to_use": "",
+        "ideal_business_types": [],
+        "marketing_goal": "Awareness",
+        "number_of_ads": 39,
+        "frequency_percentage": 100.0,
+        "cluster_confidence": 0.0,
+        "brands": [
+          "Big Bowl",
+          "Cadbury Dairy Milk",
+          "Cadbury Dairy Milk SILK - Have you felt Silk lately?",
+          "Swiggy",
+          "Swiggy Delivery Partners",
+          "Swiggy Instamart",
+          "TMBill",
+          "Thalairaj Biryani",
+          "Zomato",
+          "unknown"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "1028127826423954",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1229483559312467",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1229483559312467\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1242408168055244",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1242408168055244\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "1028127826423954",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1229483559312467",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1229483559312467\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1242408168055244",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1242408168055244\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1263224845685264",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1324266289606368",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1324266289606368\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1350509203793735",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\1350509203793735\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1352828483464126",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1451912700046436",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\1451912700046436\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1542158567317174",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1656331322359993",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1656331322359993\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1694736765064436",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1694736765064436\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "2086696462203738",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\2086696462203738\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "26768551326064396",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\26768551326064396\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "771662032004791",
+            "brand": "Thalairaj Biryani",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "803395675958776",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\803395675958776\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "805021639034212",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\805021639034212\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "846679221210055",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\846679221210055\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "856357634174685",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\856357634174685\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "861714086789868",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "941069662083977",
+            "brand": "unknown",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "944296834891188",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\944296834891188\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "967113812862915",
+            "brand": "Big Bowl",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\967113812862915\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "969909645839778",
+            "brand": "Zomato",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\969909645839778\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1170308026159076",
+            "brand": "Swiggy",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\1170308026159076\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1230798115515661",
+            "brand": "Swiggy",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\1230798115515661\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1299951774829650",
+            "brand": "Thalairaj Biryani",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1490702225956798",
+            "brand": "TMBill",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1490702225956798\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1538574837888431",
+            "brand": "Swiggy Delivery Partners",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1538574837888431\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1617270786598178",
+            "brand": "Swiggy Instamart",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1617270786598178\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1618080226053775",
+            "brand": "Cadbury Dairy Milk SILK - Have you felt Silk lately?",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\1618080226053775\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1680586933089613",
+            "brand": "Swiggy",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\1680586933089613\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1721710571818144",
+            "brand": "Thalairaj Biryani",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1947654279276332",
+            "brand": "Swiggy",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "1969614067135732",
+            "brand": "Thalairaj Biryani",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "26394167990232657",
+            "brand": "Swiggy Delivery Partners",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\26394167990232657\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "3177665762416078",
+            "brand": "Swiggy",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\3177665762416078\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "3328395467316650",
+            "brand": "Swiggy",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\3328395467316650\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "4256500624612197",
+            "brand": "Swiggy",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Swiggy\\ads\\4256500624612197\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          },
+          {
+            "ad_id": "970287569311470",
+            "brand": "Cadbury Dairy Milk",
+            "similarity_to_centroid": 0.0,
+            "recipe_hash": "",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\swiggy\\ads\\970287569311470\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Incomplete",
+              "dominant_hook": "Incomplete",
+              "dominant_psychology": [],
+              "dominant_emotion": "Incomplete",
+              "dominant_cta": "Incomplete",
+              "recipe_flow": []
+            }
+          }
+        ],
+        "dominant_framework": "",
+        "dominant_hook": "",
+        "dominant_visual_style": [],
+        "dominant_psychology": [],
+        "dominant_emotion": "",
+        "dominant_cta": "",
+        "common_recipe_flow": [],
+        "recipe_hashes": {},
+        "dominant_features": [],
+        "creative_recipe": {},
+        "centroid": null,
+        "similarity_statistics": null
+      }
+    ],
+    "top_hooks": [],
+    "top_frameworks": [],
+    "top_psychology": [],
+    "top_cta": [],
+    "top_emotions": [],
+    "top_visual_styles": [],
+    "brand_comparison": {},
+    "cross_brand_analysis": {
+      "total_ads": 0,
+      "brands": [],
+      "creative_strategy_distribution": [
+        {
+          "name": "Analysis Incomplete",
+          "ads": 39,
+          "percentage": 0.0
+        }
+      ],
+      "shared_strategies": [
+        {
+          "strategy_name": "Analysis Incomplete",
+          "brands": [
+            "Big Bowl",
+            "Cadbury Dairy Milk",
+            "Cadbury Dairy Milk SILK - Have you felt Silk lately?",
+            "Swiggy",
+            "Swiggy Delivery Partners",
+            "Swiggy Instamart",
+            "TMBill",
+            "Thalairaj Biryani",
+            "Zomato",
+            "unknown"
+          ],
+          "total_ads": 39
+        }
+      ],
+      "unique_brand_strategies": {},
+      "dominant_psychology": [],
+      "dominant_hooks": [],
+      "dominant_frameworks": [],
+      "dominant_cta": [],
+      "dominant_recipe": "",
+      "cross_brand_similarity": 0.0,
+      "creative_overlap_matrix": {}
+    },
+    "representative_ads": [
+      {
+        "ad_id": "1028127826423954",
+        "brand": "Zomato",
+        "strategy_name": "Analysis Incomplete",
+        "similarity_to_centroid": 0.0,
+        "thumbnail": "",
+        "recipe_hash": "",
+        "cluster_id": "incomplete"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+      "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+      "dominant_strategy": "Lifestyle Product Integration",
+      "recommended_recipe": {
+        "hook": "Lifestyle Situation",
+        "framework": "Problem → Solution",
+        "visual_style": "Lifestyle",
+        "psychology": [
+          "Convenience",
+          "Transformation",
+          "Identity"
+        ],
+        "emotion": "Relief",
+        "cta": "Learn More"
+      },
+      "recommended_hooks": [
+        "Lifestyle Situation",
+        "Pain Point",
+        "Question",
+        "Bold Statement",
+        "Feature Reveal"
+      ],
+      "recommended_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Feature Demonstration",
+        "Before → After"
+      ],
+      "recommended_psychology": [
+        "Convenience",
+        "Identity",
+        "Transformation",
+        "Social Proof",
+        "Aspiration"
+      ],
+      "recommended_visual_style": [
+        "Lifestyle",
+        "Product Close-up",
+        "UGC",
+        "Studio"
+      ],
+      "recommended_cta": "Learn More",
+      "creative_guidelines": [
+        "Open with a relatable lifestyle situation before introducing the product",
+        "Lead with a clear and specific problem rather than a vague benefit",
+        "Let the product appear naturally within the content flow",
+        "Use real-world usage scenarios over staged studio shots",
+        "End with a low-friction CTA that invites exploration rather than demands purchase"
+      ],
+      "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+      "avoid_patterns": [
+        "Hard-sell discount messaging without lifestyle context",
+        "Feature-only demonstrations without emotional framing",
+        "High-urgency countdown-style CTAs",
+        "Overly polished studio-only visuals without authentic context"
+      ],
+      "marketing_recommendations": [
+        "Prioritize lifestyle integration over pure product showcase",
+        "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+        "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+        "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+        "Maintain visual consistency across carousel formats using lifestyle imagery"
+      ]
+    },
+    "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning."
+  },
+  "created_at": "2026-07-20T14:25:46.698136+00:00",
+  "completed_at": "2026-07-20T14:26:01.833611+00:00",
+  "error": null
+}

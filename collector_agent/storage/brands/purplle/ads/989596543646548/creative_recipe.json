@@ -1,0 +1,12 @@
+{
+  "error": "api_failed",
+  "message": "All 3 attempts failed. Last error: Connection error.",
+  "metadata": {
+    "ad_id": "989596543646548",
+    "brand": "I Love Lakme",
+    "media_type": "carousel",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T18:06:01.807182+00:00",
+    "signature_version": "4.0"
+  }
+}

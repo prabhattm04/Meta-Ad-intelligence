@@ -1,0 +1,178 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Awareness",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "TOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Feature Reveal",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Feature Demonstration",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Hook → Feature → Proof → CTA",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Product Close-up",
+        "Studio",
+        "Lifestyle"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Hero Product",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Premium",
+        "Minimal",
+        "Innovative"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Curiosity",
+        "Innovation",
+        "Convenience"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Excitement",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "offer_strategy": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Watch More",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Young Professionals",
+        "General Consumers",
+        "Creators"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Innovation",
+        "Convenience",
+        "Premium Experience"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Innovative",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Dynamic Zoom",
+        "Text Overlay",
+        "Minimal Editing"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Close-up",
+        "Static",
+        "Mixed"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "attention_strategy": {
+      "value": "Feature Reveal",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "None",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Feature Reveal",
+        "reason": "The ad opens with a bold statement about a unique feature to immediately capture attention."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The ad subtly highlights the inconvenience of lacking privacy in public settings."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Feature Explanation",
+        "reason": "The ad demonstrates how the product solves the privacy issue with its innovative feature."
+      },
+      {
+        "stage": "PROOF",
+        "type": "Feature Walkthrough",
+        "reason": "The ad visually showcases the feature in action to build trust and credibility."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Convenience",
+        "reason": "The ad emphasizes how the feature enhances user convenience and security."
+      },
+      {
+        "stage": "CTA",
+        "type": "Watch More",
+        "reason": "The ad encourages further exploration of the product through a clear and engaging CTA."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE"
+    ],
+    "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+    "dominant_features": [
+      "Feature Demonstration",
+      "Curiosity",
+      "Product Close-up",
+      "Innovation"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Awareness Stage: TOFU Framework: Feature Demonstration Hook: Feature Reveal Visual: Product Close-up Studio Lifestyle Product Role: Hero Product Psychology: Curiosity Innovation Convenience Emotion: Excitement Proof: Feature Walkthrough CTA: Watch More Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This framework effectively drives user action by showcasing a unique and innovative feature that solves a relatable problem, creating excitement and curiosity while establishing trust through a clear demonstration."
+  },
+  "metadata": {
+    "ad_id": "2372156193300275",
+    "brand": "Samsung",
+    "media_type": "video",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T15:53:08.591945+00:00",
+    "signature_version": "4.0"
+  }
+}

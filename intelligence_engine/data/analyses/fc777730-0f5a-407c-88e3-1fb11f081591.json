@@ -1,0 +1,2074 @@
+{
+  "analysis_id": "fc777730-0f5a-407c-88e3-1fb11f081591",
+  "status": "completed",
+  "brands_analyzed": [
+    "samsung",
+    "zomato"
+  ],
+  "total_ads": 36,
+  "ads_embedded": 1,
+  "ads_skipped": 35,
+  "clusters": [
+    {
+      "cluster_id": "cluster_0",
+      "strategy_name": "Comparison Strategy",
+      "strategy_description": "This strategy utilizes a Comparison framework with a Offer hook.",
+      "copy_strategy": "Open with a Offer. Transition to a Comparison. Close with a clear Shop Now.",
+      "when_to_use": "Ideal for campaigns targeting Conversion.",
+      "when_not_to_use": "Avoid if looking for simple branding without transactional intent.",
+      "ideal_business_types": [
+        "Consumer Brands",
+        "E-commerce",
+        "DTC",
+        "Mobile Apps"
+      ],
+      "marketing_goal": "Conversion",
+      "number_of_ads": 1,
+      "frequency_percentage": 100.0,
+      "cluster_confidence": 1.0,
+      "brands": [
+        "Back Market"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "10037136853032294",
+          "brand": "Back Market",
+          "similarity_to_centroid": 1.0,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Comparison",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Identity",
+              "Relief"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "10037136853032294",
+          "brand": "Back Market",
+          "similarity_to_centroid": 1.0,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Comparison",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Identity",
+              "Relief"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Comparison",
+      "dominant_hook": "Offer",
+      "dominant_visual_style": [
+        "Studio",
+        "Product Close-up"
+      ],
+      "dominant_psychology": [
+        "Identity",
+        "Relief"
+      ],
+      "dominant_emotion": "Confidence",
+      "dominant_cta": "Shop Now",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW": 1
+      },
+      "dominant_features": [
+        "Comparison",
+        "Product Showcase",
+        "Statistics",
+        "Save Money"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Comparison",
+        "dominant_hook": "Offer",
+        "dominant_psychology": [
+          "Identity",
+          "Relief"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Shop Now",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.06697086989879608,
+        0.008915068581700325,
+        -0.014337769709527493,
+        -0.033047888427972794,
+        0.029150323942303658,
+        0.06524080038070679,
+        0.019118094816803932,
+        0.08272901922464371,
+        -0.030232995748519897,
+        -0.015553576871752739,
+        -0.03636397048830986,
+        -0.04759250208735466,
+        -0.02246260456740856,
+        -0.028843548148870468,
+        0.09769462794065475,
+        0.015026566572487354,
+        0.06894917041063309,
+        0.0022823840845376253,
+        0.028818180784583092,
+        -0.026159940287470818,
+        -0.03342093154788017,
+        -0.0071259415708482265,
+        0.01836651936173439,
+        0.12613330781459808,
+        -0.06987910717725754,
+        -0.04240129888057709,
+        -0.0042804209515452385,
+        -0.019108256325125694,
+        -0.012476010248064995,
+        -0.04523665830492973,
+        -0.04336412623524666,
+        0.12580479681491852,
+        0.039136696606874466,
+        -0.057745132595300674,
+        0.06504257023334503,
+        0.060075610876083374,
+        0.04533642530441284,
+        -0.025260087102651596,
+        -0.05268186330795288,
+        -0.05261674523353577,
+        -0.07733970135450363,
+        -0.08464638888835907,
+        -0.06728564947843552,
+        -0.043654609471559525,
+        0.11253216862678528,
+        -0.10019148886203766,
+        -0.010593469254672527,
+        -0.019389411434531212,
+        -0.026134494692087173,
+        0.05639175698161125,
+        -0.05364285781979561,
+        -0.06217625364661217,
+        -0.0890713706612587,
+        -0.028678659349679947,
+        -0.01228353288024664,
+        -0.014152541756629944,
+        0.020849432796239853,
+        -0.040238454937934875,
+        0.009701353497803211,
+        0.031443096697330475,
+        -0.028974788263440132,
+        -0.07094792276620865,
+        -0.06010730192065239,
+        0.07364598661661148,
+        0.04114598035812378,
+        -0.007875841110944748,
+        -0.06867385655641556,
+        0.09750138223171234,
+        -0.03487769141793251,
+        -0.057455096393823624,
+        -0.04974640533328056,
+        -0.04618271067738533,
+        0.004089217633008957,
+        0.003343483665958047,
+        0.05184129998087883,
+        0.01381119154393673,
+        0.015060773119330406,
+        -0.026669878512620926,
+        0.06889735162258148,
+        -0.003543806727975607,
+        0.028889397159218788,
+        0.0006234142929315567,
+        -0.045817237347364426,
+        0.04044893756508827,
+        -0.013637960888445377,
+        0.010927730239927769,
+        -0.015123864635825157,
+        -0.0738876610994339,
+        -0.0005753515870310366,
+        0.0059920186176896095,
+        -0.07059551030397415,
+        0.004449825268238783,
+        0.06651367247104645,
+        0.03372691199183464,
+        -0.025241192430257797,
+        -0.04287758097052574,
+        -0.05347231775522232,
+        -0.08390633761882782,
+        0.06759053468704224,
+        0.05042022839188576,
+        -0.07927326112985611,
+        -0.01711437478661537,
+        0.04068082198500633,
+        -0.05281589925289154,
+        -0.01808813586831093,
+        -0.015008680522441864,
+        0.013081931509077549,
+        0.012120120227336884,
+        0.04426205903291702,
+        0.009013081900775433,
+        -0.07575882226228714,
+        -0.015286379493772984,
+        0.0592360757291317,
+        -0.07224495708942413,
+        0.08344835042953491,
+        0.015918809920549393,
+        -0.06114262342453003,
+        0.014725283719599247,
+        0.07045716047286987,
+        -0.012208021245896816,
+        0.014912635087966919,
+        0.02560482546687126,
+        0.08342036604881287,
+        -0.013902148231863976,
+        -0.0020404004026204348,
+        0.016346249729394913,
+        -0.03731556981801987,
+        4.0153175210440956e-33,
+        0.002788505284115672,
+        0.049381207674741745,
+        0.01977616548538208,
+        0.1294333040714264,
+        0.031672608107328415,
+        0.005675801541656256,
+        0.0035946571733802557,
+        -0.010748861357569695,
+        -0.07175527513027191,
+        0.0599839873611927,
+        0.025115719065070152,
+        0.12712401151657104,
+        -0.04909795895218849,
+        0.1562473624944687,
+        0.062126316130161285,
+        -0.05106079578399658,
+        -0.038478784263134,
+        -0.0012422610307112336,
+        0.023857712745666504,
+        -0.015691041946411133,
+        -0.02807081677019596,
+        -0.015827151015400887,
+        0.004703359212726355,
+        0.048629771918058395,
+        0.0795029029250145,
+        0.056325968354940414,
+        0.033434197306632996,
+        0.042455170303583145,
+        -0.025355324149131775,
+        0.01186970341950655,
+        -0.03465356305241585,
+        -0.019593462347984314,
+        0.07333249598741531,
+        -0.03398286923766136,
+        -0.019083242863416672,
+        -0.06834804266691208,
+        -0.015625156462192535,
+        -0.1537252515554428,
+        0.009840102866292,
+        0.05861915275454521,
+        -0.08595743775367737,
+        0.05884295329451561,
+        0.004583023954182863,
+        0.04335923492908478,
+        0.02820524014532566,
+        0.003960113041102886,
+        0.00834839791059494,
+        -0.03265092894434929,
+        0.05097537487745285,
+        0.09766297042369843,
+        -0.0594467855989933,
+        0.039492201060056686,
+        0.010627643205225468,
+        -0.030838318169116974,
+        -0.03115537203848362,
+        -0.09746421873569489,
+        -0.01945514976978302,
+        -0.06344742327928543,
+        -0.007323399651795626,
+        -0.038250405341386795,
+        -0.001801139791496098,
+        0.039591267704963684,
+        -0.02767227031290531,
+        -0.05502399802207947,
+        -0.09609995037317276,
+        0.020922377705574036,
+        0.0187664981931448,
+        -0.09164340794086456,
+        0.046926192939281464,
+        -0.017122628167271614,
+        -0.06905689090490341,
+        0.001807127264328301,
+        -0.012613676488399506,
+        -0.030821917578577995,
+        0.0727798342704773,
+        -0.10508135706186295,
+        -0.045250553637742996,
+        0.004780974239110947,
+        0.04406942427158356,
+        0.006463079247623682,
+        -0.002093059942126274,
+        -0.028243867680430412,
+        0.04181083291769028,
+        -0.004936679266393185,
+        -0.013857410289347172,
+        0.01395376492291689,
+        0.07501065731048584,
+        -0.1176225021481514,
+        -0.021637052297592163,
+        -0.013670786283910275,
+        -0.022396622225642204,
+        0.0279216468334198,
+        0.06252802163362503,
+        0.06896720826625824,
+        0.065064437687397,
+        -4.345080053306226e-33,
+        0.023421987891197205,
+        -0.01276865229010582,
+        -0.03244272246956825,
+        0.0385032519698143,
+        0.11579899489879608,
+        0.0014167331391945481,
+        0.004099668003618717,
+        -0.1263313889503479,
+        0.10681861639022827,
+        0.039858024567365646,
+        -0.014806416817009449,
+        0.00587399210780859,
+        -0.021947989240288734,
+        0.029250934720039368,
+        0.006652964744716883,
+        -0.04277021065354347,
+        0.07105221599340439,
+        -0.08794603496789932,
+        -0.006276406347751617,
+        -0.02138318493962288,
+        0.04717900976538658,
+        0.07100698351860046,
+        -0.022621873766183853,
+        -0.04489235579967499,
+        -0.05227101966738701,
+        -0.040513839572668076,
+        -0.06984740495681763,
+        -0.02133561670780182,
+        0.022728482261300087,
+        -0.03373834490776062,
+        0.024328293278813362,
+        -0.044398292899131775,
+        0.0027474770322442055,
+        0.07808774709701538,
+        -0.026668554171919823,
+        -0.011013461276888847,
+        0.08850350230932236,
+        -0.0548027865588665,
+        -0.026357807219028473,
+        0.007033825386315584,
+        0.06378214061260223,
+        -0.09991312772035599,
+        0.0016755317337810993,
+        0.024367939680814743,
+        -0.09744676202535629,
+        0.02745641954243183,
+        -0.007399565540254116,
+        -0.055056918412446976,
+        0.018506580963730812,
+        0.0233707707375288,
+        -0.01490031462162733,
+        0.010235982947051525,
+        -0.026031117886304855,
+        -0.07579150795936584,
+        -0.07512880861759186,
+        -0.03660847246646881,
+        0.048390697687864304,
+        -0.12947294116020203,
+        -0.04812578856945038,
+        0.10669982433319092,
+        0.08812418580055237,
+        0.07496701180934906,
+        0.015586219727993011,
+        -0.02211690880358219,
+        0.031688254326581955,
+        -0.02286830171942711,
+        -0.008518708869814873,
+        0.035211801528930664,
+        -0.05622805655002594,
+        0.005453331395983696,
+        -0.012479712255299091,
+        0.0046242461539804935,
+        -0.042903296649456024,
+        -0.0011126702884212136,
+        -0.052005503326654434,
+        -0.005409132223576307,
+        -0.08220460265874863,
+        -0.009942722506821156,
+        0.012346785515546799,
+        -0.05187490954995155,
+        -0.05932474508881569,
+        -0.07099014520645142,
+        0.06726101785898209,
+        -0.0147352684289217,
+        0.019310643896460533,
+        0.12336145341396332,
+        0.010107913985848427,
+        0.028485793620347977,
+        -1.589769271959085e-05,
+        0.06894467771053314,
+        -0.05865306779742241,
+        -0.0023313697893172503,
+        0.007878659293055534,
+        0.07775761932134628,
+        0.03824570029973984,
+        -3.421780192525148e-08,
+        -0.003872596425935626,
+        -0.009737289510667324,
+        -0.029010949656367302,
+        0.021317290142178535,
+        0.006343357264995575,
+        0.0189138762652874,
+        -0.079290010035038,
+        0.027058245614171028,
+        0.030404558405280113,
+        0.0327785387635231,
+        0.008740197867155075,
+        0.121709905564785,
+        -0.10799015313386917,
+        0.07790407538414001,
+        0.01826978102326393,
+        0.027092985808849335,
+        -0.026469463482499123,
+        0.05646996945142746,
+        -0.033678002655506134,
+        -0.02458057925105095,
+        0.07307862490415573,
+        0.1341599076986313,
+        -0.015197561122477055,
+        -0.0945301279425621,
+        -0.052529651671648026,
+        -0.010262543335556984,
+        0.0024978527799248695,
+        0.11163060367107391,
+        0.026993805542588234,
+        0.025043345987796783,
+        0.03406590223312378,
+        0.0075928401201963425,
+        -0.020607324317097664,
+        0.009935491718351841,
+        0.0669645145535469,
+        -0.018111135810613632,
+        0.04106930270791054,
+        0.05483407899737358,
+        -0.024524612352252007,
+        0.06692206114530563,
+        0.01932808756828308,
+        0.031353674829006195,
+        -0.05872160941362381,
+        0.005568052176386118,
+        -0.004519918002188206,
+        0.07325071841478348,
+        -0.0537465363740921,
+        -0.03136492148041725,
+        -0.01559719443321228,
+        0.01756477914750576,
+        -0.0336226187646389,
+        -0.00934528186917305,
+        -0.057111915200948715,
+        0.010213998146355152,
+        0.05597822740674019,
+        -0.005593645386397839,
+        0.028949487954378128,
+        -0.009720353409647942,
+        0.04256527125835419,
+        -0.012835711240768433,
+        0.05078253522515297,
+        -0.04424547776579857,
+        0.028626415878534317,
+        -0.008786543272435665
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 1.0,
+        "min_cosine_similarity": 1.0,
+        "max_cosine_similarity": 1.0,
+        "recipe_hash_consistency": 1.0,
+        "taxonomy_consistency": 1.0,
+        "embedding_cohesion": 1.0,
+        "hdbscan_mean_probability": 1.0
+      }
+    },
+    {
+      "cluster_id": "incomplete",
+      "strategy_name": "Analysis Incomplete",
+      "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+      "copy_strategy": "No strategy available.",
+      "when_to_use": "",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Awareness",
+      "number_of_ads": 35,
+      "frequency_percentage": 97.22,
+      "cluster_confidence": 0.0,
+      "brands": [
+        "Big Bowl",
+        "Samsung",
+        "Studio Luxco",
+        "Thalairaj Biryani",
+        "Zomato",
+        "unknown"
+      ],
+      "is_noise_cluster": true,
+      "representative_ads": [
+        {
+          "ad_id": "1083087300289055",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1093019936311495",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1176487517475714",
+          "brand": "Studio Luxco",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "1083087300289055",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1093019936311495",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1176487517475714",
+          "brand": "Studio Luxco",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1259377542831835",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1380088743611820",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1386615955388344",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1572710767104487",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "2372156193300275",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "2488012481627548",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "2886834131678977",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "801522032212185",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "867539832390652",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1028127826423954",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1229483559312467",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1229483559312467\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1242408168055244",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1242408168055244\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1263224845685264",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1324266289606368",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1324266289606368\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1350509203793735",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\1350509203793735\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1352828483464126",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1451912700046436",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\1451912700046436\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1542158567317174",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1656331322359993",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1656331322359993\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "1694736765064436",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\1694736765064436\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "2086696462203738",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\2086696462203738\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "26768551326064396",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\26768551326064396\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "771662032004791",
+          "brand": "Thalairaj Biryani",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "803395675958776",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\803395675958776\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "805021639034212",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\805021639034212\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "846679221210055",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\846679221210055\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "856357634174685",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\856357634174685\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "861714086789868",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "941069662083977",
+          "brand": "unknown",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "944296834891188",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\944296834891188\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "967113812862915",
+          "brand": "Big Bowl",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\zomato\\ads\\967113812862915\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "969909645839778",
+          "brand": "Zomato",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Zomato\\ads\\969909645839778\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "dominant_framework": "",
+      "dominant_hook": "",
+      "dominant_visual_style": [],
+      "dominant_psychology": [],
+      "dominant_emotion": "",
+      "dominant_cta": "",
+      "common_recipe_flow": [],
+      "recipe_hashes": {},
+      "dominant_features": [],
+      "creative_recipe": {},
+      "centroid": null,
+      "similarity_statistics": null
+    }
+  ],
+  "brand_insights": {
+    "Back Market": {
+      "brand": "Back Market",
+      "total_ads": 1,
+      "creative_strategies": [
+        {
+          "name": "Comparison Strategy",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "top_frameworks": [
+        "Comparison"
+      ],
+      "top_hooks": [
+        "Offer"
+      ],
+      "top_psychology": [
+        "Identity",
+        "Relief"
+      ],
+      "top_emotions": [
+        "Confidence"
+      ],
+      "top_visual_styles": [
+        "Studio",
+        "Product Close-up"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "Comparison Strategy",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Comparison"
+      ],
+      "dominant_psychology": [
+        "Identity",
+        "Relief"
+      ],
+      "dominant_emotions": [
+        "Confidence"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    }
+  },
+  "multi_brand_insights": {
+    "total_ads": 1,
+    "brands": [
+      "Back Market"
+    ],
+    "creative_strategy_distribution": [
+      {
+        "name": "Analysis Incomplete",
+        "ads": 35,
+        "percentage": 3500.0
+      },
+      {
+        "name": "Comparison Strategy",
+        "ads": 1,
+        "percentage": 100.0
+      }
+    ],
+    "shared_strategies": [
+      {
+        "strategy_name": "Analysis Incomplete",
+        "brands": [
+          "Big Bowl",
+          "Samsung",
+          "Studio Luxco",
+          "Thalairaj Biryani",
+          "Zomato",
+          "unknown"
+        ],
+        "total_ads": 35
+      }
+    ],
+    "unique_brand_strategies": {
+      "Back Market": [
+        "Comparison Strategy"
+      ]
+    },
+    "dominant_psychology": [
+      "Identity",
+      "Relief"
+    ],
+    "dominant_hooks": [
+      "Offer"
+    ],
+    "dominant_frameworks": [
+      "Comparison"
+    ],
+    "dominant_cta": [
+      "Shop Now"
+    ],
+    "dominant_recipe": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+    "cross_brand_similarity": 0.0,
+    "creative_overlap_matrix": {
+      "Back Market": {
+        "Back Market": 1.0
+      }
+    }
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+    "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+    "dominant_strategy": "Lifestyle Product Integration",
+    "recommended_recipe": {
+      "hook": "Lifestyle Situation",
+      "framework": "Problem → Solution",
+      "visual_style": "Lifestyle",
+      "psychology": [
+        "Convenience",
+        "Transformation",
+        "Identity"
+      ],
+      "emotion": "Relief",
+      "cta": "Learn More"
+    },
+    "recommended_hooks": [
+      "Lifestyle Situation",
+      "Pain Point",
+      "Question",
+      "Bold Statement",
+      "Feature Reveal"
+    ],
+    "recommended_frameworks": [
+      "Problem → Solution",
+      "Lifestyle → Product",
+      "Feature Demonstration",
+      "Before → After"
+    ],
+    "recommended_psychology": [
+      "Convenience",
+      "Identity",
+      "Transformation",
+      "Social Proof",
+      "Aspiration"
+    ],
+    "recommended_visual_style": [
+      "Lifestyle",
+      "Product Close-up",
+      "UGC",
+      "Studio"
+    ],
+    "recommended_cta": "Learn More",
+    "creative_guidelines": [
+      "Open with a relatable lifestyle situation before introducing the product",
+      "Lead with a clear and specific problem rather than a vague benefit",
+      "Let the product appear naturally within the content flow",
+      "Use real-world usage scenarios over staged studio shots",
+      "End with a low-friction CTA that invites exploration rather than demands purchase"
+    ],
+    "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+    "avoid_patterns": [
+      "Hard-sell discount messaging without lifestyle context",
+      "Feature-only demonstrations without emotional framing",
+      "High-urgency countdown-style CTAs",
+      "Overly polished studio-only visuals without authentic context"
+    ],
+    "marketing_recommendations": [
+      "Prioritize lifestyle integration over pure product showcase",
+      "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+      "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+      "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+      "Maintain visual consistency across carousel formats using lifestyle imagery"
+    ]
+  },
+  "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning.",
+  "similarity_graph": {
+    "10037136853032294": []
+  },
+  "dashboard": {
+    "analysis_id": "fc777730-0f5a-407c-88e3-1fb11f081591",
+    "generated_at": "2026-07-20T14:20:48.561284+00:00",
+    "overview": {
+      "total_ads": 36,
+      "brands_analyzed": [
+        "samsung",
+        "zomato"
+      ],
+      "total_strategies_discovered": 1,
+      "top_strategy": "Comparison Strategy",
+      "top_strategy_percentage": 100.0,
+      "cross_brand_similarity": 0.0,
+      "noise_ads": 35,
+      "ads_with_embeddings": 1
+    },
+    "strategy_distribution": [
+      {
+        "name": "Comparison Strategy",
+        "ads": 1,
+        "percentage": 100.0
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "cluster_0",
+        "strategy_name": "Comparison Strategy",
+        "strategy_description": "This strategy utilizes a Comparison framework with a Offer hook.",
+        "copy_strategy": "Open with a Offer. Transition to a Comparison. Close with a clear Shop Now.",
+        "when_to_use": "Ideal for campaigns targeting Conversion.",
+        "when_not_to_use": "Avoid if looking for simple branding without transactional intent.",
+        "ideal_business_types": [
+          "Consumer Brands",
+          "E-commerce",
+          "DTC",
+          "Mobile Apps"
+        ],
+        "marketing_goal": "Conversion",
+        "number_of_ads": 1,
+        "frequency_percentage": 100.0,
+        "cluster_confidence": 1.0,
+        "brands": [
+          "Back Market"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "10037136853032294",
+            "brand": "Back Market",
+            "similarity_to_centroid": 1.0,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Comparison",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Identity",
+                "Relief"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "10037136853032294",
+            "brand": "Back Market",
+            "similarity_to_centroid": 1.0,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Comparison",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Identity",
+                "Relief"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Comparison",
+        "dominant_hook": "Offer",
+        "dominant_visual_style": [
+          "Studio",
+          "Product Close-up"
+        ],
+        "dominant_psychology": [
+          "Identity",
+          "Relief"
+        ],
+        "dominant_emotion": "Confidence",
+        "dominant_cta": "Shop Now",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW": 1
+        },
+        "dominant_features": [
+          "Comparison",
+          "Product Showcase",
+          "Statistics",
+          "Save Money"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Comparison",
+          "dominant_hook": "Offer",
+          "dominant_psychology": [
+            "Identity",
+            "Relief"
+          ],
+          "dominant_emotion": "Confidence",
+          "dominant_cta": "Shop Now",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.06697086989879608,
+          0.008915068581700325,
+          -0.014337769709527493,
+          -0.033047888427972794,
+          0.029150323942303658,
+          0.06524080038070679,
+          0.019118094816803932,
+          0.08272901922464371,
+          -0.030232995748519897,
+          -0.015553576871752739,
+          -0.03636397048830986,
+          -0.04759250208735466,
+          -0.02246260456740856,
+          -0.028843548148870468,
+          0.09769462794065475,
+          0.015026566572487354,
+          0.06894917041063309,
+          0.0022823840845376253,
+          0.028818180784583092,
+          -0.026159940287470818,
+          -0.03342093154788017,
+          -0.0071259415708482265,
+          0.01836651936173439,
+          0.12613330781459808,
+          -0.06987910717725754,
+          -0.04240129888057709,
+          -0.0042804209515452385,
+          -0.019108256325125694,
+          -0.012476010248064995,
+          -0.04523665830492973,
+          -0.04336412623524666,
+          0.12580479681491852,
+          0.039136696606874466,
+          -0.057745132595300674,
+          0.06504257023334503,
+          0.060075610876083374,
+          0.04533642530441284,
+          -0.025260087102651596,
+          -0.05268186330795288,
+          -0.05261674523353577,
+          -0.07733970135450363,
+          -0.08464638888835907,
+          -0.06728564947843552,
+          -0.043654609471559525,
+          0.11253216862678528,
+          -0.10019148886203766,
+          -0.010593469254672527,
+          -0.019389411434531212,
+          -0.026134494692087173,
+          0.05639175698161125,
+          -0.05364285781979561,
+          -0.06217625364661217,
+          -0.0890713706612587,
+          -0.028678659349679947,
+          -0.01228353288024664,
+          -0.014152541756629944,
+          0.020849432796239853,
+          -0.040238454937934875,
+          0.009701353497803211,
+          0.031443096697330475,
+          -0.028974788263440132,
+          -0.07094792276620865,
+          -0.06010730192065239,
+          0.07364598661661148,
+          0.04114598035812378,
+          -0.007875841110944748,
+          -0.06867385655641556,
+          0.09750138223171234,
+          -0.03487769141793251,
+          -0.057455096393823624,
+          -0.04974640533328056,
+          -0.04618271067738533,
+          0.004089217633008957,
+          0.003343483665958047,
+          0.05184129998087883,
+          0.01381119154393673,
+          0.015060773119330406,
+          -0.026669878512620926,
+          0.06889735162258148,
+          -0.003543806727975607,
+          0.028889397159218788,
+          0.0006234142929315567,
+          -0.045817237347364426,
+          0.04044893756508827,
+          -0.013637960888445377,
+          0.010927730239927769,
+          -0.015123864635825157,
+          -0.0738876610994339,
+          -0.0005753515870310366,
+          0.0059920186176896095,
+          -0.07059551030397415,
+          0.004449825268238783,
+          0.06651367247104645,
+          0.03372691199183464,
+          -0.025241192430257797,
+          -0.04287758097052574,
+          -0.05347231775522232,
+          -0.08390633761882782,
+          0.06759053468704224,
+          0.05042022839188576,
+          -0.07927326112985611,
+          -0.01711437478661537,
+          0.04068082198500633,
+          -0.05281589925289154,
+          -0.01808813586831093,
+          -0.015008680522441864,
+          0.013081931509077549,
+          0.012120120227336884,
+          0.04426205903291702,
+          0.009013081900775433,
+          -0.07575882226228714,
+          -0.015286379493772984,
+          0.0592360757291317,
+          -0.07224495708942413,
+          0.08344835042953491,
+          0.015918809920549393,
+          -0.06114262342453003,
+          0.014725283719599247,
+          0.07045716047286987,
+          -0.012208021245896816,
+          0.014912635087966919,
+          0.02560482546687126,
+          0.08342036604881287,
+          -0.013902148231863976,
+          -0.0020404004026204348,
+          0.016346249729394913,
+          -0.03731556981801987,
+          4.0153175210440956e-33,
+          0.002788505284115672,
+          0.049381207674741745,
+          0.01977616548538208,
+          0.1294333040714264,
+          0.031672608107328415,
+          0.005675801541656256,
+          0.0035946571733802557,
+          -0.010748861357569695,
+          -0.07175527513027191,
+          0.0599839873611927,
+          0.025115719065070152,
+          0.12712401151657104,
+          -0.04909795895218849,
+          0.1562473624944687,
+          0.062126316130161285,
+          -0.05106079578399658,
+          -0.038478784263134,
+          -0.0012422610307112336,
+          0.023857712745666504,
+          -0.015691041946411133,
+          -0.02807081677019596,
+          -0.015827151015400887,
+          0.004703359212726355,
+          0.048629771918058395,
+          0.0795029029250145,
+          0.056325968354940414,
+          0.033434197306632996,
+          0.042455170303583145,
+          -0.025355324149131775,
+          0.01186970341950655,
+          -0.03465356305241585,
+          -0.019593462347984314,
+          0.07333249598741531,
+          -0.03398286923766136,
+          -0.019083242863416672,
+          -0.06834804266691208,
+          -0.015625156462192535,
+          -0.1537252515554428,
+          0.009840102866292,
+          0.05861915275454521,
+          -0.08595743775367737,
+          0.05884295329451561,
+          0.004583023954182863,
+          0.04335923492908478,
+          0.02820524014532566,
+          0.003960113041102886,
+          0.00834839791059494,
+          -0.03265092894434929,
+          0.05097537487745285,
+          0.09766297042369843,
+          -0.0594467855989933,
+          0.039492201060056686,
+          0.010627643205225468,
+          -0.030838318169116974,
+          -0.03115537203848362,
+          -0.09746421873569489,
+          -0.01945514976978302,
+          -0.06344742327928543,
+          -0.007323399651795626,
+          -0.038250405341386795,
+          -0.001801139791496098,
+          0.039591267704963684,
+          -0.02767227031290531,
+          -0.05502399802207947,
+          -0.09609995037317276,
+          0.020922377705574036,
+          0.0187664981931448,
+          -0.09164340794086456,
+          0.046926192939281464,
+          -0.017122628167271614,
+          -0.06905689090490341,
+          0.001807127264328301,
+          -0.012613676488399506,
+          -0.030821917578577995,
+          0.0727798342704773,
+          -0.10508135706186295,
+          -0.045250553637742996,
+          0.004780974239110947,
+          0.04406942427158356,
+          0.006463079247623682,
+          -0.002093059942126274,
+          -0.028243867680430412,
+          0.04181083291769028,
+          -0.004936679266393185,
+          -0.013857410289347172,
+          0.01395376492291689,
+          0.07501065731048584,
+          -0.1176225021481514,
+          -0.021637052297592163,
+          -0.013670786283910275,
+          -0.022396622225642204,
+          0.0279216468334198,
+          0.06252802163362503,
+          0.06896720826625824,
+          0.065064437687397,
+          -4.345080053306226e-33,
+          0.023421987891197205,
+          -0.01276865229010582,
+          -0.03244272246956825,
+          0.0385032519698143,
+          0.11579899489879608,
+          0.0014167331391945481,
+          0.004099668003618717,
+          -0.1263313889503479,
+          0.10681861639022827,
+          0.039858024567365646,
+          -0.014806416817009449,
+          0.00587399210780859,
+          -0.021947989240288734,
+          0.029250934720039368,
+          0.006652964744716883,
+          -0.04277021065354347,
+          0.07105221599340439,
+          -0.08794603496789932,
+          -0.006276406347751617,
+          -0.02138318493962288,
+          0.04717900976538658,
+          0.07100698351860046,
+          -0.022621873766183853,
+          -0.04489235579967499,
+          -0.05227101966738701,
+          -0.040513839572668076,
+          -0.06984740495681763,
+          -0.02133561670780182,
+          0.022728482261300087,
+          -0.03373834490776062,
+          0.024328293278813362,
+          -0.044398292899131775,
+          0.0027474770322442055,
+          0.07808774709701538,
+          -0.026668554171919823,
+          -0.011013461276888847,
+          0.08850350230932236,
+          -0.0548027865588665,
+          -0.026357807219028473,
+          0.007033825386315584,
+          0.06378214061260223,
+          -0.09991312772035599,
+          0.0016755317337810993,
+          0.024367939680814743,
+          -0.09744676202535629,
+          0.02745641954243183,
+          -0.007399565540254116,
+          -0.055056918412446976,
+          0.018506580963730812,
+          0.0233707707375288,
+          -0.01490031462162733,
+          0.010235982947051525,
+          -0.026031117886304855,
+          -0.07579150795936584,
+          -0.07512880861759186,
+          -0.03660847246646881,
+          0.048390697687864304,
+          -0.12947294116020203,
+          -0.04812578856945038,
+          0.10669982433319092,
+          0.08812418580055237,
+          0.07496701180934906,
+          0.015586219727993011,
+          -0.02211690880358219,
+          0.031688254326581955,
+          -0.02286830171942711,
+          -0.008518708869814873,
+          0.035211801528930664,
+          -0.05622805655002594,
+          0.005453331395983696,
+          -0.012479712255299091,
+          0.0046242461539804935,
+          -0.042903296649456024,
+          -0.0011126702884212136,
+          -0.052005503326654434,
+          -0.005409132223576307,
+          -0.08220460265874863,
+          -0.009942722506821156,
+          0.012346785515546799,
+          -0.05187490954995155,
+          -0.05932474508881569,
+          -0.07099014520645142,
+          0.06726101785898209,
+          -0.0147352684289217,
+          0.019310643896460533,
+          0.12336145341396332,
+          0.010107913985848427,
+          0.028485793620347977,
+          -1.589769271959085e-05,
+          0.06894467771053314,
+          -0.05865306779742241,
+          -0.0023313697893172503,
+          0.007878659293055534,
+          0.07775761932134628,
+          0.03824570029973984,
+          -3.421780192525148e-08,
+          -0.003872596425935626,
+          -0.009737289510667324,
+          -0.029010949656367302,
+          0.021317290142178535,
+          0.006343357264995575,
+          0.0189138762652874,
+          -0.079290010035038,
+          0.027058245614171028,
+          0.030404558405280113,
+          0.0327785387635231,
+          0.008740197867155075,
+          0.121709905564785,
+          -0.10799015313386917,
+          0.07790407538414001,
+          0.01826978102326393,
+          0.027092985808849335,
+          -0.026469463482499123,
+          0.05646996945142746,
+          -0.033678002655506134,
+          -0.02458057925105095,
+          0.07307862490415573,
+          0.1341599076986313,
+          -0.015197561122477055,
+          -0.0945301279425621,
+          -0.052529651671648026,
+          -0.010262543335556984,
+          0.0024978527799248695,
+          0.11163060367107391,
+          0.026993805542588234,
+          0.025043345987796783,
+          0.03406590223312378,
+          0.0075928401201963425,
+          -0.020607324317097664,
+          0.009935491718351841,
+          0.0669645145535469,
+          -0.018111135810613632,
+          0.04106930270791054,
+          0.05483407899737358,
+          -0.024524612352252007,
+          0.06692206114530563,
+          0.01932808756828308,
+          0.031353674829006195,
+          -0.05872160941362381,
+          0.005568052176386118,
+          -0.004519918002188206,
+          0.07325071841478348,
+          -0.0537465363740921,
+          -0.03136492148041725,
+          -0.01559719443321228,
+          0.01756477914750576,
+          -0.0336226187646389,
+          -0.00934528186917305,
+          -0.057111915200948715,
+          0.010213998146355152,
+          0.05597822740674019,
+          -0.005593645386397839,
+          0.028949487954378128,
+          -0.009720353409647942,
+          0.04256527125835419,
+          -0.012835711240768433,
+          0.05078253522515297,
+          -0.04424547776579857,
+          0.028626415878534317,
+          -0.008786543272435665
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 1.0,
+          "min_cosine_similarity": 1.0,
+          "max_cosine_similarity": 1.0,
+          "recipe_hash_consistency": 1.0,
+          "taxonomy_consistency": 1.0,
+          "embedding_cohesion": 1.0,
+          "hdbscan_mean_probability": 1.0
+        }
+      }
+    ],
+    "top_hooks": [
+      "Offer"
+    ],
+    "top_frameworks": [
+      "Comparison"
+    ],
+    "top_psychology": [
+      "Identity",
+      "Relief"
+    ],
+    "top_cta": [
+      "Shop Now"
+    ],
+    "top_emotions": [
+      "Confidence"
+    ],
+    "top_visual_styles": [
+      "Studio",
+      "Product Close-up"
+    ],
+    "brand_comparison": {
+      "Back Market": {
+        "brand": "Back Market",
+        "total_ads": 1,
+        "creative_strategies": [
+          {
+            "name": "Comparison Strategy",
+            "ads": 1,
+            "percentage": 100.0
+          }
+        ],
+        "top_frameworks": [
+          "Comparison"
+        ],
+        "top_hooks": [
+          "Offer"
+        ],
+        "top_psychology": [
+          "Identity",
+          "Relief"
+        ],
+        "top_emotions": [
+          "Confidence"
+        ],
+        "top_visual_styles": [
+          "Studio",
+          "Product Close-up"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "Comparison Strategy",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Offer"
+        ],
+        "dominant_frameworks": [
+          "Comparison"
+        ],
+        "dominant_psychology": [
+          "Identity",
+          "Relief"
+        ],
+        "dominant_emotions": [
+          "Confidence"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      }
+    },
+    "cross_brand_analysis": {
+      "total_ads": 1,
+      "brands": [
+        "Back Market"
+      ],
+      "creative_strategy_distribution": [
+        {
+          "name": "Analysis Incomplete",
+          "ads": 35,
+          "percentage": 3500.0
+        },
+        {
+          "name": "Comparison Strategy",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "shared_strategies": [
+        {
+          "strategy_name": "Analysis Incomplete",
+          "brands": [
+            "Big Bowl",
+            "Samsung",
+            "Studio Luxco",
+            "Thalairaj Biryani",
+            "Zomato",
+            "unknown"
+          ],
+          "total_ads": 35
+        }
+      ],
+      "unique_brand_strategies": {
+        "Back Market": [
+          "Comparison Strategy"
+        ]
+      },
+      "dominant_psychology": [
+        "Identity",
+        "Relief"
+      ],
+      "dominant_hooks": [
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Comparison"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ],
+      "dominant_recipe": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+      "cross_brand_similarity": 0.0,
+      "creative_overlap_matrix": {
+        "Back Market": {
+          "Back Market": 1.0
+        }
+      }
+    },
+    "representative_ads": [
+      {
+        "ad_id": "10037136853032294",
+        "brand": "Back Market",
+        "strategy_name": "Comparison Strategy",
+        "similarity_to_centroid": 1.0,
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "cluster_id": "cluster_0"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Lifestyle & Product Integration",
+      "executive_summary": "The analyzed advertisements predominantly use lifestyle integration and problem-solution frameworks. Convenience, identity, and transformation are the core psychological drivers. Soft Learn More CTAs dominate across all strategies.",
+      "dominant_strategy": "Lifestyle Product Integration",
+      "recommended_recipe": {
+        "hook": "Lifestyle Situation",
+        "framework": "Problem → Solution",
+        "visual_style": "Lifestyle",
+        "psychology": [
+          "Convenience",
+          "Transformation",
+          "Identity"
+        ],
+        "emotion": "Relief",
+        "cta": "Learn More"
+      },
+      "recommended_hooks": [
+        "Lifestyle Situation",
+        "Pain Point",
+        "Question",
+        "Bold Statement",
+        "Feature Reveal"
+      ],
+      "recommended_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Feature Demonstration",
+        "Before → After"
+      ],
+      "recommended_psychology": [
+        "Convenience",
+        "Identity",
+        "Transformation",
+        "Social Proof",
+        "Aspiration"
+      ],
+      "recommended_visual_style": [
+        "Lifestyle",
+        "Product Close-up",
+        "UGC",
+        "Studio"
+      ],
+      "recommended_cta": "Learn More",
+      "creative_guidelines": [
+        "Open with a relatable lifestyle situation before introducing the product",
+        "Lead with a clear and specific problem rather than a vague benefit",
+        "Let the product appear naturally within the content flow",
+        "Use real-world usage scenarios over staged studio shots",
+        "End with a low-friction CTA that invites exploration rather than demands purchase"
+      ],
+      "copy_this_strategy": "Start with a familiar daily moment your audience experiences. Introduce a specific friction point within that moment. Position the product as the natural next step. Show it in use with authentic visual language. Close with a simple Learn More CTA.",
+      "avoid_patterns": [
+        "Hard-sell discount messaging without lifestyle context",
+        "Feature-only demonstrations without emotional framing",
+        "High-urgency countdown-style CTAs",
+        "Overly polished studio-only visuals without authentic context"
+      ],
+      "marketing_recommendations": [
+        "Prioritize lifestyle integration over pure product showcase",
+        "Lead campaigns with a dominant psychological trigger (convenience or transformation)",
+        "Test Learn More CTAs before committing to Shop Now for TOFU audiences",
+        "Build a recurring creative sequence: Hook → Problem → Solution → Proof → CTA",
+        "Maintain visual consistency across carousel formats using lifestyle imagery"
+      ]
+    },
+    "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning."
+  },
+  "created_at": "2026-07-20T14:20:15.534069+00:00",
+  "completed_at": "2026-07-20T14:20:48.561284+00:00",
+  "error": null
+}

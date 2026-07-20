@@ -1,0 +1,40 @@
+{
+  "ad_id": "26768551326064396",
+  "page_id": "170229159669841",
+  "page_name": "Zomato",
+  "media_type": "image",
+  "media_count": 1,
+  "ad_creative_body": "What's better than biryani for your first order? Get up to 60% OFF + FREE delivery",
+  "ad_creative_title": "60% OFF + FREE Delivery",
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": false,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "start_date": "2026-04-09T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "image_urls": [
+    "https://scontent.fbom19-1.fna.fbcdn.net/v/t39.35426-6/668156220_983021950741797_6596733593458188688_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qCxv8Rohn00Q7kNvwHRalTG&_nc_oc=Adp-FZgCF8FhdIsm7s_ghCoKRPF75Tz7q7f_Oy5nkLgHj6RbIepxSKo6CxzQft7pQ8pHbZ3Czm4yJgCx9jLaQo9S&_nc_zt=14&_nc_ht=scontent.fbom19-1.fna&_nc_gid=6jvtSBl6T7s6x_1RPfXkeg&_nc_ss=7b289&oh=00_AQAwQomNp-n9TTVui0Y6wmB8OCaPea2ZSwEsHWuHAqYKKw&oe=6A63E02E"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:02:17.077216+00:00",
+  "local_images": [
+    "image_0.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

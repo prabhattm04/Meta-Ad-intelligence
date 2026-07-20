@@ -1,0 +1,12 @@
+{
+  "error": "api_failed",
+  "message": "All 3 attempts failed. Last error: Connection error.",
+  "metadata": {
+    "ad_id": "861714086789868",
+    "brand": "Zomato",
+    "media_type": "video",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T18:07:34.778624+00:00",
+    "signature_version": "4.0"
+  }
+}

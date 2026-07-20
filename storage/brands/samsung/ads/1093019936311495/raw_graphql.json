@@ -1,0 +1,94 @@
+{
+  "ad_archive_id": "1093019936311495",
+  "collation_count": 4,
+  "collation_id": "2142458136185942",
+  "is_active": false,
+  "page_id": "103493572853752",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": null,
+    "page_id": "103493572853752",
+    "page_is_deleted": true,
+    "page_profile_uri": "https://www.facebook.com/61550588214265/",
+    "root_reshared_post": null,
+    "byline": "",
+    "disclaimer_label": null,
+    "page_name": "Themepack You Like",
+    "page_profile_picture_url": "https://scontent.fbom19-3.fna.fbcdn.net/v/t39.35426-6/518872021_727758780114241_998995021996417917_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3aO5cDqCS5gQ7kNvwG3-sA6&_nc_oc=AdowH1NG_0bgDjw8N7iZPVokHVhLi5RQJI_Zy6Yw1rBWn9Xj916P0g7dvsnjBLvlV3xCiw_aYd-fZA8J4I671Y7e&_nc_zt=14&_nc_ht=scontent.fbom19-3.fna&_nc_gid=FATUKkFIUD4kYAFz6hfmfQ&_nc_ss=7b289&oh=00_AQAduQhr-aDkEzXXVpOYeD5o-22BeQbfqFd_9Q985PhLmw&oe=6A63FAE2",
+    "event": null,
+    "caption": "play.google.com",
+    "cta_text": "Install now",
+    "cards": [],
+    "body": {
+      "text": "🔥🍭Themepack is a FREE and personalized APP😍 various styles of Theme💎 、Weather💖、Photo😊、Clock、Calendar to pick any widget to dress up your home screen！"
+    },
+    "cta_type": "INSTALL_MOBILE_APP",
+    "display_format": "IMAGE",
+    "link_description": null,
+    "link_url": "http://play.google.com/store/apps/details?id=com.iconchanger.widget.theme.shortcut",
+    "images": [
+      {
+        "image_crops": [],
+        "original_image_url": "https://scontent.fbom19-5.fna.fbcdn.net/v/t39.35426-6/520377512_4096351130642006_6366440737890099641_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aQ7uwKs87GIQ7kNvwEdFfJv&_nc_oc=Adp2b5bcZ8VHe6BkOOem9Ws80TUFwrWz7jvX8gh4BXlc-SKvKEDxQR8hdu_hIOPKHbA5xvWV9wr2uNX9mUcUPksV&_nc_zt=14&_nc_ht=scontent.fbom19-5.fna&_nc_gid=FATUKkFIUD4kYAFz6hfmfQ&_nc_ss=7b289&oh=00_AQCuNmVQ0imHHxkn4CGnKRqYdwX9o40fGL7RLqMB5YEFAQ&oe=6A63DA87",
+        "resized_image_url": "https://scontent.fbom19-3.fna.fbcdn.net/v/t39.35426-6/520295883_10092850337503898_9190848428267025126_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=t-oI95QvMLgQ7kNvwE7b35q&_nc_oc=Adq3sYuXZYh-QJyN1PW7XzRtL7HoLvh93Z1weN0lKWp6_ZMxPSijLORaEgNbh86NJFZuTPu_JegkFjm8OuN_huPd&_nc_zt=14&_nc_ht=scontent.fbom19-3.fna&_nc_gid=FATUKkFIUD4kYAFz6hfmfQ&_nc_ss=7b289&oh=00_AQAYyar2P-A9JhVbpRe_d2YTgSaJGzF68vTlfeRnSA9FZQ&oe=6A63E052",
+        "watermarked_resized_image_url": ""
+      }
+    ],
+    "page_categories": [
+      "Topic"
+    ],
+    "page_like_count": 1084,
+    "title": "𝔹𝕖𝕤𝕥 𝕨𝕚𝕕𝕘𝕖𝕥𝕤 𝔸ℙℙ 𝕗𝕣𝕖𝕖 𝕟𝕠𝕨🔥",
+    "videos": [],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "Themepack You Like",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": true,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1761375600,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER"
+  ],
+  "start_date": 1752822000,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": []
+}

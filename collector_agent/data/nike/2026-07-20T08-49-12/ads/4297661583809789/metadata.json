@@ -1,0 +1,47 @@
+{
+  "ad_id": "4297661583809789",
+  "page_id": "15087023444",
+  "page_name": "Nike",
+  "ad_creative_body": "Celebra tu cumpleaños con Nike y obtén acceso a productos exclusivos, MSI, envío y devoluciones gratis el resto del año.",
+  "ad_creative_title": "{{product.name}}",
+  "ad_creative_caption": "play.google.com",
+  "cta_text": "Shop now",
+  "cta_url": "http://play.google.com/",
+  "start_date": "2026-03-19T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/",
+  "image_urls": [
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/653018956_26189773087310510_4333514475517731412_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-kuUJa_zLuoQ7kNvwF90CZd&_nc_oc=AdpA7Sei7-rDtDw4j-qxJ3tLgt7lS3pf-Vu-yAfeA8Xd6AP7ILOa2MHkwc3XpBwl1Df4m6auJqSQtnqB8-yr_pUl&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQCqPGGSivSmiG5knIh6eJGFDuuPpE7q-Tdl0v8BoxCOmQ&oe=6A63AC72",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/654464238_1427500762443783_3146835724645686793_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SVV1dvvhmRYQ7kNvwEZEB43&_nc_oc=Adq0mkGJKG6LJ2iAnQUgI875fLWXwJ004djWCihPubN0PXgNrbUazyyTJlKyx_rXQfiX-uHpoUQFhEham6cUaucm&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQDSBrxIzIkdjPn-PcYcVr2NL5wHluU4ZoCHExvBjRlNHA&oe=6A639FFD",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/653985441_1591765018714275_2907692776787896681_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lcicLF7rmiYQ7kNvwGnBCoG&_nc_oc=AdqbM_nZc28V4Q1lTHBCWR7IinuMES_zaeo-1jW9C9hsWCGvki-p1BdmE0wGjAVdes37y7-vssGUxfy1Od28VdaS&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQCwqunErNniCZCL0NC0LrQbOzZtQvHlWol8ASu17sPSFw&oe=6A639D50",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/653947923_1701114181264343_7200274906638085937_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=OjdsT-dk5ioQ7kNvwGxs7IA&_nc_oc=AdqYi-YBsWiBFDYrIiAnxCn6z_4G9hPaOOtldnt6yYQf5pcbB9FyqHxdjjYbTl9RKaYXgrWm7cjU_SZCYDIDvKUi&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQB9MdG8RlMfpEhFoXdJ0uY9u0kj5VwCivZ9dh9tdEZtzA&oe=6A63A24A",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/653904440_2142930966460109_4135110087592094391_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wn1wbHYjPMYQ7kNvwFHNJON&_nc_oc=AdpqDKMHhbfr2AMxxl6u-YYrHxqQ95UQQOYJA32Nfcmkd4o6gqIjsAC-o2t7BSx5T7MCkLeJrgslGSn1Mgc0eous&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQA_sxFxQTNhj8u7aPuXrbKhuOiv1o2hE9-qH9X6stoFeg&oe=6A63A367",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/651854589_1641544940367520_153318872580083450_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yChv3FOXPHoQ7kNvwFybOGi&_nc_oc=AdprU99m03-xjsf904TQ0tz4XimqKTF0uz2tAPhaPyXh-qbcmrT-bhtnZ8SG5D7lUQCY1KI0f4zJHAYimPR8-GCz&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQBihn9qhTN7OPE5dwdkYXSvlanFHxei4kRKsRsLAUb4WQ&oe=6A63A650"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T08:49:24.288739+00:00",
+  "local_images": [
+    "image_0.jpg",
+    "image_1.jpg",
+    "image_2.jpg",
+    "image_3.jpg",
+    "image_4.jpg",
+    "image_5.jpg"
+  ],
+  "local_videos": []
+}

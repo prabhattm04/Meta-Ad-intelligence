@@ -1,0 +1,40 @@
+{
+  "ad_id": "846679221210055",
+  "page_id": "170229159669841",
+  "page_name": "Zomato",
+  "media_type": "image",
+  "media_count": 1,
+  "ad_creative_body": "Your go-to burgers, grab them now",
+  "ad_creative_title": "Get burgers on a budget!",
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": false,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "start_date": "2026-05-09T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "image_urls": [
+    "https://scontent.fbom19-1.fna.fbcdn.net/v/t39.35426-6/689471875_26636274506035000_8849103369783527871_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qgk1cw41vcAQ7kNvwET2Cp1&_nc_oc=Adp_uPnUYJ2wnQQ2Yyn2z6ncc53vP6C383R7TzRBGIUq63j_3wkcKC6Isd95rm_1tpvJxGtoJ_57deGA80ze8774&_nc_zt=14&_nc_ht=scontent.fbom19-1.fna&_nc_gid=nvtrscm96zPrZVwLSLwNOA&_nc_ss=7b289&oh=00_AQCOSUswRvfrvvH3rdk5NwUnV9N3HA3SvqTYxM99feKXHg&oe=6A63F993"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:03:28.860146+00:00",
+  "local_images": [
+    "image_0.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

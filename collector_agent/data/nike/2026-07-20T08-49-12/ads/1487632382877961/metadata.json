@@ -1,0 +1,46 @@
+{
+  "ad_id": "1487632382877961",
+  "page_id": "881132045263769",
+  "page_name": "ANSWEAR",
+  "ad_creative_body": null,
+  "ad_creative_title": "{{product.name}}",
+  "ad_creative_caption": "answear.ua",
+  "cta_text": "Shop now",
+  "cta_url": "https://answear.ua/c/vona",
+  "start_date": "2026-03-31T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "https://answear.ua/c/vona",
+  "image_urls": [
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/649225205_899360086199594_8235347451303373362_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5CrsnRa6KyUQ7kNvwFtUsh6&_nc_oc=AdpsNzp8FJExTrhDB9tp1rpM8ysj1mPjb2ysqsAqrc5m3t3F10H7G3rPO9koerQtI7k81hyjcT7RhaTXWP0abOLo&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQDWrSjXTnM1FtPG4sHRdxsFHoCYpjFVx2CParkptS_lmQ&oe=6A63B000",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/648108855_1472881771032976_3143493654689671947_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CtAxPNfBdN4Q7kNvwGXVkHS&_nc_oc=Adp9LjmxnKrfXq-fs7l0DbRel9lg0RDLfrZPQSHztbikdzFAbpnVVQJFl6WN-BdCXDb4-B6TpnyJMRBsoLoJ0nLT&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQBxfUXHPjLj3sALXyRehIr-1huEJ21Ysim-db8HIgJWvw&oe=6A63ABE2",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/649159518_4423597557924664_7676422107762505338_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WDr898cBm5gQ7kNvwGqC6Er&_nc_oc=AdpZHFwfFVLILRqBLnGZ9LSwGISy2dyXwLfTOmwstqDGpqCoKmNGRliMUL-x0CWM34r2pKAJMmrHCMgFE7Iem9FM&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQDiK_26cRuw-kT-NZrd0ziYKjNmJGKrkkT8V0CwfzuM0g&oe=6A639A03",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/648851846_901904629434839_343482446751266645_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vv5LqbfnLtwQ7kNvwGYkiwu&_nc_oc=AdruCrpgAvyQM62PJPrr-KW9_-aTrEznlF0XC1CtSgPvokI_hPRgFr48OZ1MTMYmPqFpxP2crNZlBRK045SbTpQn&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQD1L0fqAJ5O0Synbb_sfgZV9AuU81krIbJ79j09A6KjXg&oe=6A63C219",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/649016901_929279189486774_8061565474455333105_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=H3YP8JvpkQsQ7kNvwGTCYQL&_nc_oc=AdqfiWIyJH_DolxGzczBlP27UIfb46gacKcJaFs4rdUFyi_AZaX4hjQRu4CFhTu4mNcNcYKAe125Nd8iQFKk7j0D&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQCqRlxFzpQ5oxqwzGBUK_z1zaQJVFaoue_k-FCMILbqHQ&oe=6A63C65A",
+    "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/648905003_926336920355787_6815541147416544025_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SGNrDGwRUo0Q7kNvwHCxDb8&_nc_oc=Adq9XKDtNjm8yO_pw9HV9ztK7AOfx2Kawu3KXN7NTPwzg3TCffCH65-Kr12p-_Ox_1XCaiQwOFFUcJu7HUGj1qII&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=fXKgJF93RwtkMg22YOx16w&_nc_ss=7b289&oh=00_AQBotK-ntiF86ez1ui2EbcO5UW5xPNGfbAeJPikCTBlwRw&oe=6A63B3E1"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "THREADS"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T08:49:24.288739+00:00",
+  "local_images": [
+    "image_0.jpg",
+    "image_1.jpg",
+    "image_2.jpg",
+    "image_3.jpg",
+    "image_4.jpg",
+    "image_5.jpg"
+  ],
+  "local_videos": []
+}

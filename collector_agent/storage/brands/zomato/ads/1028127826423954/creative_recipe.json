@@ -1,0 +1,176 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Conversion",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "BOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Pain Point",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Problem → Solution",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Hook → Problem → Solution → CTA",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Lifestyle",
+        "UGC",
+        "Animation"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Hero Product",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Playful",
+        "Authentic",
+        "High Energy"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Convenience",
+        "Relief",
+        "Urgency"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Relief",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "No Proof",
+      "confidence": 0.8
+    },
+    "offer_strategy": {
+      "value": "Discount",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Shop Now",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Young Professionals",
+        "General Consumers"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Save Time",
+        "Convenience"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Affordable",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Fast Cuts",
+        "Text Overlay",
+        "Dynamic Zoom"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Close-up",
+        "POV",
+        "Mixed"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "No Proof",
+      "confidence": 0.8
+    },
+    "attention_strategy": {
+      "value": "Pain Point",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "Limited Time",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "Discount",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Pain Point",
+        "reason": "The ad opens by highlighting a relatable daily struggle, immediately capturing attention and resonating with the audience."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The ad identifies a common inconvenience (e.g., skipping meals or being too tired to cook) that the audience can empathize with."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Product Demonstration",
+        "reason": "The ad presents the product as the immediate and convenient solution to the identified problem."
+      },
+      {
+        "stage": "PROOF",
+        "type": "No Proof",
+        "reason": "The ad relies on the simplicity and relatability of the problem-solution dynamic without additional proof elements."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Save Time",
+        "reason": "The ad emphasizes the time-saving benefit of the product, appealing to the audience's desire for convenience."
+      },
+      {
+        "stage": "CTA",
+        "type": "Shop Now",
+        "reason": "The ad concludes with a clear and actionable call-to-action, encouraging immediate purchase."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_NO_PROOF|CTA_SHOP_NOW"
+    ],
+    "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_NO_PROOF|CTA_SHOP_NOW",
+    "dominant_features": [
+      "Problem Solution",
+      "Convenience",
+      "Discount",
+      "Relief"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Conversion Stage: BOFU Framework: Problem → Solution Hook: Pain Point Visual: Lifestyle UGC Animation Product Role: Hero Product Psychology: Convenience Relief Urgency Emotion: Relief Proof: No Proof CTA: Shop Now Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This ad effectively drives user action by addressing a common pain point, presenting a convenient solution, and emphasizing time-saving benefits, while concluding with a clear call-to-action and a sense of urgency."
+  },
+  "metadata": {
+    "ad_id": "1028127826423954",
+    "brand": "Zomato",
+    "media_type": "video",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T15:58:03.401050+00:00",
+    "signature_version": "4.0"
+  }
+}

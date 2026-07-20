@@ -1,0 +1,93 @@
+{
+  "ad_archive_id": "805021639034212",
+  "collation_count": null,
+  "collation_id": "944171291778926",
+  "is_active": true,
+  "page_id": "170229159669841",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": null,
+    "page_id": "170229159669841",
+    "page_is_deleted": false,
+    "page_profile_uri": "https://www.facebook.com/zomato/",
+    "root_reshared_post": null,
+    "byline": null,
+    "disclaimer_label": null,
+    "page_name": "Zomato",
+    "page_profile_picture_url": "https://scontent.fbom19-3.fna.fbcdn.net/v/t39.35426-6/682650805_1277706683954636_2889510861324816582_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jgUYltBqe2gQ7kNvwHfAUuj&_nc_oc=Adod-fXwMJSCHUWT3oCdcQSu91Mmyxt_YqHACpqLkmOqxaWPCua2Ce-o938-4KLlFO0WuJ5VVtsKcoVgDe6uALyI&_nc_zt=14&_nc_ht=scontent.fbom19-3.fna&_nc_gid=-4VJU3Fm1oq5OMvmkmh23Q&_nc_ss=7b289&oh=00_AQB-jZ-RF8Rmtx69A8tmx5ahlqbbn1I_tFi-NkdvwPTHIw&oe=6A63EB2E",
+    "event": null,
+    "caption": "play.google.com",
+    "cta_text": "Order now",
+    "cards": [],
+    "body": {
+      "text": "Momo lovers, rejoice! 🥟\nUp to 60% OFF on steaming hot momos!\nFREE delivery on your first order \nReady for a taste adventure? Order now and save big!"
+    },
+    "cta_type": "ORDER_NOW",
+    "display_format": "IMAGE",
+    "link_description": null,
+    "link_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+    "images": [
+      {
+        "image_crops": [],
+        "original_image_url": "https://scontent.fbom19-4.fna.fbcdn.net/v/t39.35426-6/683239297_1602006690893745_6131979018622023187_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NhZZlCUX4fQQ7kNvwEdfMfd&_nc_oc=AdoEmRHzXM91urI4JBvNpAFCot_RSS7D_r4lkc2_w-zYnlKT5UM9jvBpPBAoGenq7nZUYt_XeZfjk2BZOZbu7Nhq&_nc_zt=14&_nc_ht=scontent.fbom19-4.fna&_nc_gid=-4VJU3Fm1oq5OMvmkmh23Q&_nc_ss=7b289&oh=00_AQA3H8MSUFjSkpD56pFFiO6VnmPG0QoGsNL-o6Wh3fugJA&oe=6A63F6DD",
+        "resized_image_url": "https://scontent.fbom19-5.fna.fbcdn.net/v/t39.35426-6/681890568_1303622921698933_1485583995641117778_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Mu6yUb0rQ3cQ7kNvwE5332E&_nc_oc=Ado8zBZ9Q2KSurRqmNRqI02cHBhtNWmVIVDcLW_Ymh-zHVqfbR4GVDxuKQaIQ4V94bBiREtKFLQ4iEPk5lOtaMG1&_nc_zt=14&_nc_ht=scontent.fbom19-5.fna&_nc_gid=-4VJU3Fm1oq5OMvmkmh23Q&_nc_ss=7b289&oh=00_AQDlTtfkjUkyyp3kjVTheYyQDx2lf-4NnKsCky_Q0qIzIg&oe=6A63E460",
+        "watermarked_resized_image_url": ""
+      }
+    ],
+    "page_categories": [
+      "Food & Drink"
+    ],
+    "page_like_count": 1940275,
+    "title": "Momos on Fire: 60% OFF + Free Delivery",
+    "videos": [],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "Zomato",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": false,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1784530800,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK"
+  ],
+  "start_date": 1777359600,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": []
+}

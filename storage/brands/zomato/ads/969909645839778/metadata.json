@@ -1,0 +1,41 @@
+{
+  "ad_id": "969909645839778",
+  "page_id": "170229159669841",
+  "page_name": "Zomato",
+  "media_type": "image",
+  "media_count": 1,
+  "ad_creative_body": "Momo lovers, rejoice! 🥟\nUp to 60% OFF on steaming hot momos!\nFREE delivery on your first order \nReady for a taste adventure? Order now and save big!",
+  "ad_creative_title": "Momos on Fire: 60% OFF + Free Delivery",
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": false,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "start_date": "2026-04-28T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "image_urls": [
+    "https://scontent.fbom19-3.fna.fbcdn.net/v/t39.35426-6/682913957_980405054566920_4576210716336215347_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=bGqEFKJfRLkQ7kNvwF5vuzo&_nc_oc=AdoArp3iymxyYvDwcgh62sWA00CfdLPfI2LtFU6nXEG8dihuAXZ2oOnc_5cOvC9WVbXUKgkoQSoQvOeRjTPQ1UVX&_nc_zt=14&_nc_ht=scontent.fbom19-3.fna&_nc_gid=-4VJU3Fm1oq5OMvmkmh23Q&_nc_ss=7b289&oh=00_AQD7tfwRuC--zJS5mTrAin5Y0Sk2akhwetskUgKU08ktsg&oe=6A63E577"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:02:17.077216+00:00",
+  "local_images": [
+    "image_0.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

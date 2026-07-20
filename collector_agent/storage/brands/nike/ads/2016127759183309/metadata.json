@@ -1,0 +1,43 @@
+{
+  "ad_id": "2016127759183309",
+  "page_id": "114308365327046",
+  "page_name": "Travis Scott",
+  "media_type": "image",
+  "media_count": 1,
+  "ad_creative_body": "CACTUS JACK X FRAGMENT X NIKE APPAREL AVAILABLE NOW\n\nshop.travisscott.com\n\nCactus Jack/Fragment AJ-1 Low SOON",
+  "ad_creative_title": "SHOP.TRAVISSCOTT.COM",
+  "ad_creative_caption": "shop.travisscott.com",
+  "contains_template_variables": false,
+  "cta_text": "Shop now",
+  "cta_url": "https://shop.travisscott.com/",
+  "start_date": "2025-11-15T08:00:00+00:00",
+  "end_date": "2025-11-17T08:00:00+00:00",
+  "is_active": false,
+  "ad_url": "https://shop.travisscott.com/",
+  "image_urls": [
+    "https://scontent.fbom19-1.fna.fbcdn.net/v/t39.35426-6/581061255_1412833940269620_8352968769182557991_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WO0_t4x2IH0Q7kNvwG_7oX0&_nc_oc=AdrkK8CaWsWcY8f48cAYxXVOY9FJ_QYpBdlSnUzdrSL5c6kJ1nXt4asrv46NTMfvtdnFgG2jrX-KQ2NoxfP9cyJ7&_nc_zt=14&_nc_ht=scontent.fbom19-1.fna&_nc_gid=yGrEz7ioW9bSKLahXqb2PQ&_nc_ss=7b289&oh=00_AQBy0Ltzy-A1M-k-YjFQj29xPEwbhp7r_XBrs3i07XsR8Q&oe=6A63FA5A"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER",
+    "THREADS"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:28:15.864649+00:00",
+  "local_images": [
+    "image_0.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

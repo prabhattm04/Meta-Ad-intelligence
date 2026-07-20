@@ -1,0 +1,48 @@
+{
+  "ad_id": "2086696462203738",
+  "page_id": "170229159669841",
+  "page_name": "Zomato",
+  "media_type": "carousel",
+  "media_count": 9,
+  "ad_creative_body": null,
+  "ad_creative_title": null,
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": true,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "start_date": "2026-05-07T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "image_urls": [
+    "https://scontent.fbom19-6.fna.fbcdn.net/v/t39.35426-6/689008547_827952777053961_1387684390837011366_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aUQU8EC_46MQ7kNvwGtJpVZ&_nc_oc=Ado7guk0hRltX3-ub51Hbb2oBFIBkbLGkWgsF58WZqBaS_pvbXsJz3_upfJgu3Se_12JSRt3J5DbWm3ki3i389ro&_nc_zt=14&_nc_ht=scontent.fbom19-6.fna&_nc_gid=XyYuZCmVCR8wYTOM-VGKcw&_nc_ss=7b289&oh=00_AQADt1ICudtevF1rmf0iJfDKkoFA8Z9O6iHes5zeUcbliA&oe=6A63DEE4",
+    "https://scontent.fbom19-3.fna.fbcdn.net/v/t39.35426-6/688571341_1426434905917797_3813977601717960128_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=49xyLK0SqigQ7kNvwFTIUXl&_nc_oc=AdrylTKNtscEM694xMB5cpmN2Xy9ulhm0m3L9i8yNYEVJjOQ30R6v5TnBlfqUEufu9nuYL7beYBgEkuR81yD3wIY&_nc_zt=14&_nc_ht=scontent.fbom19-3.fna&_nc_gid=XyYuZCmVCR8wYTOM-VGKcw&_nc_ss=7b289&oh=00_AQBRQKZaTOEONLYWd2DolvDr1Va-4y2tV-OPWlcW-adJeg&oe=6A63EFD3",
+    "https://scontent.fbom19-3.fna.fbcdn.net/v/t39.35426-6/690752377_1513010807201827_1964462202841354187_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=hgASWg7APw4Q7kNvwFEM3LQ&_nc_oc=AdqoOHbPBTJXvz0t-ql2o7gWJBqzAqSrBfq60Bqy8f8PWeCXJ5SyKlMaWcHhar-vHK-G8-YJytJq4Yf-r1H_XiY3&_nc_zt=14&_nc_ht=scontent.fbom19-3.fna&_nc_gid=XyYuZCmVCR8wYTOM-VGKcw&_nc_ss=7b289&oh=00_AQAHBUBxBbPGZmWAQyFU8jYPflU3ArUekY_tO45jfA0JLA&oe=6A63F54E",
+    "https://scontent.fbom19-5.fna.fbcdn.net/v/t39.35426-6/690745352_1706404060560039_1859673468156330963_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iTZmYljwgY8Q7kNvwEBY8BA&_nc_oc=AdpgfvoKIH-F0U-aHfeZ6Sc5mJ76Yx2YqYwf-MsCFIIS3_qC-dEfJjBrgWSoETHrKh1dFR93ziNQlfNvF9h8nVbL&_nc_zt=14&_nc_ht=scontent.fbom19-5.fna&_nc_gid=XyYuZCmVCR8wYTOM-VGKcw&_nc_ss=7b289&oh=00_AQCQFG-hPc957d-cinY0OreB_SFwBqm_kcmUKXKLM9vXzQ&oe=6A6403EC",
+    "https://scontent.fbom19-6.fna.fbcdn.net/v/t39.35426-6/687046242_1636266214262574_1707474172523232066_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iwyLkY2-yJcQ7kNvwFZ60mt&_nc_oc=AdrXtkhsu5iaz5WpHpGUoyt8JlHWKphTHUaggqsNy3wt2yAXrnaYdOSbjEOFj-m6t9709fRFSGlBFRKJn7C4sl7k&_nc_zt=14&_nc_ht=scontent.fbom19-6.fna&_nc_gid=XyYuZCmVCR8wYTOM-VGKcw&_nc_ss=7b289&oh=00_AQDVfFUPQEoyzwdrDgdbXdKuHXlF2gCM3FI-Qb6EUXqrbQ&oe=6A63DE52"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:06:25.089210+00:00",
+  "local_images": [
+    "image_0.jpg",
+    "image_1.jpg",
+    "image_2.jpg",
+    "image_3.jpg",
+    "image_4.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

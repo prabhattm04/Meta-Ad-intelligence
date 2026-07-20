@@ -1,0 +1,18 @@
+{
+  "analysis_id": "559f8db6-2d81-452a-a256-33d67c0f27a1",
+  "status": "failed",
+  "brands_analyzed": [
+    "nike",
+    "samsung"
+  ],
+  "total_ads": 5,
+  "ads_embedded": 5,
+  "ads_skipped": 0,
+  "clusters": [],
+  "brand_insights": {},
+  "multi_brand_insights": null,
+  "executive_summary": "",
+  "created_at": "2026-07-20T11:09:27.657555+00:00",
+  "completed_at": "2026-07-20T11:09:34.150188+00:00",
+  "error": "Failed to import transformers.integrations.integration_utils because of the following error (look up to see its traceback):\nFailed to import transformers.modeling_utils because of the following error (look up to see its traceback):\nDetected incompatible Protobuf Gencode/Runtime versions when loading tensorflow/core/framework/attr_value.proto: gencode 6.31.1 runtime 5.29.6. Runtime version cannot be older than the linked gencode version. See Protobuf version guarantees at https://protobuf.dev/support/cross-version-runtime-guarantee."
+}

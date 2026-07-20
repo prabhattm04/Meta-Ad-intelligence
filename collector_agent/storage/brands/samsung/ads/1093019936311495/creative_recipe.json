@@ -1,0 +1,173 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Conversion",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "BOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Feature Reveal",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Feature Demonstration",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Hook → Demo → CTA",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Screen Recording",
+        "Animation"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Feature Demonstration",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Playful",
+        "High Energy"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Convenience",
+        "Novelty",
+        "Identity"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Excitement",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "offer_strategy": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Download",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Young Professionals",
+        "Creators",
+        "General Consumers"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Convenience",
+        "Better Lifestyle",
+        "Simplicity"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Affordable",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Motion Graphics",
+        "Text Overlay"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Screen Recording"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "attention_strategy": {
+      "value": "Feature Reveal",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "None",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Feature Reveal",
+        "reason": "The ad immediately highlights the customizable and visually appealing features of the product to grab attention."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The ad subtly addresses the lack of personalization in standard interfaces, which resonates with users seeking uniqueness."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Feature Explanation",
+        "reason": "The ad demonstrates how the product allows users to customize their interface with ease."
+      },
+      {
+        "stage": "PROOF",
+        "type": "Screen Capture",
+        "reason": "The visuals showcase the product in action, providing a clear demonstration of its features."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Better Lifestyle",
+        "reason": "The ad emphasizes how the product enhances the user experience by making their interface more enjoyable and personalized."
+      },
+      {
+        "stage": "CTA",
+        "type": "Download",
+        "reason": "The ad concludes with a clear call-to-action, encouraging users to install the app immediately."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD"
+    ],
+    "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+    "dominant_features": [
+      "Feature Demonstration",
+      "Convenience",
+      "Excitement",
+      "Feature Reveal"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Conversion Stage: BOFU Framework: Feature Demonstration Hook: Feature Reveal Visual: Screen Recording Animation Product Role: Feature Demonstration Psychology: Convenience Novelty Identity Emotion: Excitement Proof: Feature Walkthrough CTA: Download Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This ad effectively drives user action by showcasing the product's customizable features, addressing a minor pain point, and providing a clear call-to-action to download the app."
+  },
+  "metadata": {
+    "ad_id": "1093019936311495",
+    "brand": "Themepack You Like",
+    "media_type": "image",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T15:50:13.827120+00:00",
+    "signature_version": "4.0"
+  }
+}

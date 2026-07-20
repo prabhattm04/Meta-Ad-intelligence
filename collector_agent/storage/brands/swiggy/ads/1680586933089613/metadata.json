@@ -1,0 +1,42 @@
+{
+  "ad_id": "1680586933089613",
+  "page_id": "313788932116395",
+  "page_name": "Swiggy",
+  "media_type": "image",
+  "media_count": 1,
+  "ad_creative_body": "Donut cravings hitting? Get warm, melt-in-your-mouth donuts from ₹99!.",
+  "ad_creative_title": "Fresh Donuts at Just ₹99",
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": false,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=in.swiggy.android",
+  "start_date": "2026-04-16T07:00:00+00:00",
+  "end_date": "2026-07-17T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=in.swiggy.android",
+  "image_urls": [
+    "https://scontent.fbom19-5.fna.fbcdn.net/v/t39.35426-6/672019533_864523402714429_2683045220776819826_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mR3R_6c0xMoQ7kNvwFqaror&_nc_oc=AdpibWKka95JbbM4XEcAr1kkZvOXCvRvyiIF_wz4s7lOvMI7pLYI8-XPEVk5xB8oxEuHVGyYEBOrEucK5D6PsuZB&_nc_zt=14&_nc_ht=scontent.fbom19-5.fna&_nc_gid=PqoZGk21LHB1nwf1ncD_Hg&_nc_ss=7b289&oh=00_AQD8EU6c7kQu7LGOoKR8IDeL43XZmFHYSGLMXGyDUvlyTQ&oe=6A640ABC"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "MESSENGER",
+    "THREADS"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:58:18.162263+00:00",
+  "local_images": [
+    "image_0.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

@@ -1,0 +1,173 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Consideration",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "MOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Feature Reveal",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Feature Demonstration",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Hook → Demo → CTA",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Lifestyle",
+        "Product Close-up"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Hero Product",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Minimal",
+        "Authentic"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Convenience",
+        "Curiosity",
+        "Novelty"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Curiosity",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "offer_strategy": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Visit Instagram profile",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Young Professionals",
+        "General Consumers"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Convenience",
+        "Better Lifestyle",
+        "Simplicity"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Lifestyle Brand",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Minimal Editing",
+        "Dynamic Zoom"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Close-up",
+        "Handheld"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "attention_strategy": {
+      "value": "Feature Reveal",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "None",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "Feature Highlight",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Feature Reveal",
+        "reason": "The ad opens with a visual focus on the product, immediately drawing attention to its unique features."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Minor Daily Friction",
+        "reason": "The product addresses a common need for a durable and weather-proof pouch for daily essentials."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Feature Explanation",
+        "reason": "The video demonstrates the product's features, such as durability and design, to solve the identified problem."
+      },
+      {
+        "stage": "PROOF",
+        "type": "Real World Usage",
+        "reason": "The product is shown in use, highlighting its practicality and functionality."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Convenience",
+        "reason": "The product's ability to fit daily essentials and its weather-proof nature emphasize its convenience."
+      },
+      {
+        "stage": "CTA",
+        "type": "Visit Instagram profile",
+        "reason": "The CTA encourages users to explore more details about the product on the brand's Instagram profile."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM"
+    ],
+    "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+    "dominant_features": [
+      "Feature Demonstration",
+      "Convenience",
+      "Feature Reveal",
+      "Product Close-up"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Consideration Stage: MOFU Framework: Feature Demonstration Hook: Feature Reveal Visual: Lifestyle Product Close-up Product Role: Hero Product Psychology: Convenience Curiosity Novelty Emotion: Curiosity Proof: Feature Walkthrough CTA: Visit Instagram profile Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This framework effectively drives user action by showcasing the product's unique features in an authentic and relatable context, emphasizing convenience and sparking curiosity."
+  },
+  "metadata": {
+    "ad_id": "1176487517475714",
+    "brand": "Studio Luxco",
+    "media_type": "video",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T15:50:34.666392+00:00",
+    "signature_version": "4.0"
+  }
+}

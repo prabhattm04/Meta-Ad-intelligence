@@ -1,0 +1,73 @@
+{
+  "creative_pattern": {
+    "value": "Clean studio product catalog showcase featuring isolated athletic wear and footwear against plain white backgrounds.",
+    "confidence": 0.95
+  },
+  "hook": {
+    "value": "Limited-time stock of newly added premium athletic styles expiring on a strict deadline.",
+    "confidence": 0.9
+  },
+  "story": {
+    "value": "Upgrade your workout wardrobe with Nike's classic essentials—ranging from supportive footwear to lightweight training gear—now updated with fresh styles on a strictly limited offer.",
+    "confidence": 0.85
+  },
+  "emotional_trigger": {
+    "value": "The fear of missing out (FOMO) on high-quality essentials combined with the excitement of finding coveted sportswear on sale.",
+    "confidence": 0.9
+  },
+  "marketing_goal": {
+    "value": "Drive direct e-commerce sales and conversions through high-urgency promotional catalog retargeting.",
+    "confidence": 0.95
+  },
+  "psychological_trigger": {
+    "value": [
+      "Scarcity",
+      "Urgency"
+    ],
+    "confidence": 0.95
+  },
+  "target_audience": {
+    "value": "Active lifestyle individuals, fitness enthusiasts, and budget-conscious Nike brand loyalists looking for workout apparel and shoes.",
+    "confidence": 0.9
+  },
+  "offer": {
+    "value": "Promotion on new styles valid until Dec 2, 9am CET, while stocks last.",
+    "confidence": 0.95
+  },
+  "cta": {
+    "value": "Shop now",
+    "confidence": 0.99
+  },
+  "summary": {
+    "value": "This Nike carousel ad leverages clean, distraction-free product catalog visuals paired with urgent, time-sensitive copy to compel quick checkout behavior for activewear staples.",
+    "confidence": 0.95
+  },
+  "keywords": {
+    "value": [
+      "Nike",
+      "carousel ad",
+      "Air Monarch",
+      "running shorts",
+      "duffel bag",
+      "activewear",
+      "limited time sale",
+      "sportswear"
+    ],
+    "confidence": 0.9
+  },
+  "creative_signature": [
+    "FORMAT_CAROUSEL",
+    "STRUCTURE_CATALOG",
+    "CAMERA_STUDIO",
+    "PRODUCT_SPORTSWEAR",
+    "CTA_SHOP_NOW",
+    "PSYCHOLOGY_URGENCY",
+    "THEME_MINIMALIST"
+  ],
+  "ad_id": "1553150022349593",
+  "brand": "Nike",
+  "media_type": "carousel",
+  "analyzed_at": "2026-07-20T09:53:29.036851+00:00",
+  "model_used": "gemini-flash-latest",
+  "signature_version": "1.0"
+}

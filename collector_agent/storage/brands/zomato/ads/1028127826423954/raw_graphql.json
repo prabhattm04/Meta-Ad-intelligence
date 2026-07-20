@@ -1,0 +1,98 @@
+{
+  "ad_archive_id": "1028127826423954",
+  "collation_count": 3,
+  "collation_id": "962920306738967",
+  "is_active": true,
+  "page_id": "170229159669841",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": {
+      "page_id": "170229159669841",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/zomato/",
+      "page_name": "Zomato"
+    },
+    "page_id": "101162059557371",
+    "page_is_deleted": false,
+    "page_profile_uri": "https://www.instagram.com/_u/apoooooooooooooorva",
+    "root_reshared_post": null,
+    "byline": null,
+    "disclaimer_label": null,
+    "page_name": "apoooooooooooooorva",
+    "page_profile_picture_url": "https://scontent.cdninstagram.com/v/t51.82787-19/522564685_18414055594101269_7419267845697813914_n.jpg?stp=dst-jpg_s206x206_tt6&_nc_cat=1&ccb=7-5&_nc_sid=525117&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDIzLkMzIn0%3D&_nc_ohc=TIDaRV46UdgQ7kNvwEZ6xgw&_nc_oc=AdodT_u_GF_Ndh7RaIb127waVddtz3AD1jWmxRsgkILGH6u0gdhxlQ1fD5TQPwSte4D99TfAmb9aElKXZzK_IQJu&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=I6daMPPKwQjobqNQ0GOJuQ&_nc_ss=7b289&oh=00_AQDAYmqafWUgxI870HgEhOkZ3o_B309wlIBT6shC9gdVkg&oe=6A63ED00",
+    "event": null,
+    "caption": "play.google.com",
+    "cta_text": "Order now",
+    "cards": [],
+    "body": {
+      "text": "Too hot to cook. Too tired to go outside.\nSo… Zomato it is 🍜 @zomato"
+    },
+    "cta_type": "ORDER_NOW",
+    "display_format": "VIDEO",
+    "link_description": null,
+    "link_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+    "images": [],
+    "page_categories": [
+      "Profile"
+    ],
+    "page_like_count": 0,
+    "title": null,
+    "videos": [
+      {
+        "video_hd_url": "https://video.fbom19-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQPztThvF_9x9G40wHAS5hlix5abQEsWRVnZ1TwtIKLTvw9NK0ov-ff9de4Ftx436klyn8If1PD258YktkdGW5KDFZUGLquGSD5jHhobKQ.mp4?_nc_cat=109&_nc_oc=AdoHJXwcdajV7YmSvOe4o_iDAXmvYx9ydID_ow36ZSZ2rqjM7LZkxTy35aDRnn9YhRKwxP2RFMZfkk3WO9NIRQ2V&_nc_sid=ef5aa3&_nc_ht=video.fbom19-4.fna.fbcdn.net&_nc_ohc=gMK11AaD8dwQ7kNvwHPbAqx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMDk1NTQyNzc3Njk4MjQ0LCJhc3NldF9hZ2VfZGF5cyI6NDUsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoyOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=I6daMPPKwQjobqNQ0GOJuQ&_nc_ss=7b289&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQCQJjCHAFd7trhdzV9CK1K5u5HQ-SSiRiqifceiXj4uIA&oe=6A63E645",
+        "video_preview_image_url": "https://scontent.fbom19-6.fna.fbcdn.net/v/t39.35426-6/730223814_907738545688902_6923930141671078164_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=7LlSgnEIlOIQ7kNvwHp_gGu&_nc_oc=AdqVyuMhlE0HcFDJaEOFAj70Z1ykKGgNHWVVmn1efUVzzzv5nA288MZ5VsLy3xrZuzTnCXdWqmIvk4fF1d7bFjd6&_nc_zt=14&_nc_ht=scontent.fbom19-6.fna&_nc_gid=I6daMPPKwQjobqNQ0GOJuQ&_nc_ss=7b289&oh=00_AQDFVBG17hCHJFnq8FQ5fLzn4-WzkuIJGgpaoVBemy-hLQ&oe=6A64065D",
+        "video_sd_url": "https://video.fbom19-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQOGJMuYpAGUhn_62-99zJfKiJg-xwQflDhTa3NKPODEV2aId49idDuroBXpuK1BLbrgDJB9H_Sr4NUHzzWPFIXRPaFxIYrZRblYlsc4-g.mp4?_nc_cat=110&_nc_oc=AdrGTbRdaS8F2s3NoL2fk-O0yngTFePoL1c0pGuyuU6iT2vEARti3VFA715sIpuZMf_WRCWHS54hZLvPaHTy9Riw&_nc_sid=ef5aa3&_nc_ht=video.fbom19-3.fna.fbcdn.net&_nc_ohc=agJNYCylPdAQ7kNvwHCtddJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyMDk1NTQyNzc3Njk4MjQ0LCJhc3NldF9hZ2VfZGF5cyI6NDUsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoyOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=I6daMPPKwQjobqNQ0GOJuQ&_nc_ss=7b289&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQAqKIZOaJAr-pqSk0-uwZUcUtCoygt_xpboGmC8pyobXw&oe=6A63E81C",
+        "watermarked_video_hd_url": null,
+        "watermarked_video_sd_url": null
+      }
+    ],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "Zomato",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": false,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1784530800,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "start_date": 1782198000,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": []
+}

@@ -1,0 +1,47 @@
+{
+  "ad_id": "1686816615767987",
+  "page_id": "102657402174736",
+  "page_name": "Swiggy Instamart",
+  "media_type": "carousel",
+  "media_count": 3,
+  "ad_creative_body": null,
+  "ad_creative_title": null,
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": true,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=in.swiggy.android.instamart",
+  "start_date": "2026-07-15T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=in.swiggy.android.instamart",
+  "image_urls": [
+    "https://scontent.fbom19-4.fna.fbcdn.net/v/t39.35426-6/740765653_1503948151745460_4967582440085431448_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4R15g--U0egQ7kNvwFEHzgd&_nc_oc=Adq8mfFfQu5wfjFNUzuvtDDOIvCnh46a_2mrNPuUAVA7ttST_CtNoGPoDIV7dHCFbT64gV4B35-YuRUi33gMk7VS&_nc_zt=14&_nc_ht=scontent.fbom19-4.fna&_nc_gid=CKm1JSoCrw5ew0LnzUTi5w&_nc_ss=7b289&oh=00_AQAfym_L6Jb8t0KnEk_n13jKMr4r3rwtIFse8HrUrwXqLw&oe=6A6405F9",
+    "https://scontent.fbom19-1.fna.fbcdn.net/v/t39.35426-6/738271018_1484776173690392_9028769333370131654_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TWlKgf87Ol8Q7kNvwHpKr8o&_nc_oc=AdozkXvJv8Gkj-lzuyBVqEkk8q0YjdQc_rJU2KEOTGp0sH1MET5XGOlXJYHhCRtn4A4-M_HB695Qe-LnSFzm7sp0&_nc_zt=14&_nc_ht=scontent.fbom19-1.fna&_nc_gid=CKm1JSoCrw5ew0LnzUTi5w&_nc_ss=7b289&oh=00_AQDsWrIaB3QHBYs8TQj1yoFi8b1cae7dpVoDaYNVSqAhWg&oe=6A64134F",
+    "https://scontent.fbom19-4.fna.fbcdn.net/v/t39.35426-6/740812619_1729902471473438_612127882792661184_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CE9YEK9mkg4Q7kNvwF-hKQ3&_nc_oc=AdqvRL9TLcAQy9Ylt2sclzvKrqYZAjVohoYCFuae2czlIZVzfXhwQ7G71I8-fa-H7gspEfSobBwuUUsVGeBENikG&_nc_zt=14&_nc_ht=scontent.fbom19-4.fna&_nc_gid=CKm1JSoCrw5ew0LnzUTi5w&_nc_ss=7b289&oh=00_AQDjp1Vj8EmimQKLk3CptmIAO96mm8wUEpxF0bXs3c8X2Q&oe=6A63EBBA"
+  ],
+  "video_urls": [],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER",
+    "THREADS"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T14:41:42.141789+00:00",
+  "local_images": [
+    "image_0.jpg",
+    "image_1.jpg",
+    "image_2.jpg"
+  ],
+  "local_videos": [],
+  "thumbnail": "thumbnail.jpg",
+  "download_status": "completed"
+}

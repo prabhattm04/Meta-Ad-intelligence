@@ -1,0 +1,92 @@
+{
+  "ad_archive_id": "26768551326064396",
+  "collation_count": 2,
+  "collation_id": "975898984830649",
+  "is_active": true,
+  "page_id": "170229159669841",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": null,
+    "page_id": "170229159669841",
+    "page_is_deleted": false,
+    "page_profile_uri": "https://www.facebook.com/zomato/",
+    "root_reshared_post": null,
+    "byline": null,
+    "disclaimer_label": null,
+    "page_name": "Zomato",
+    "page_profile_picture_url": "https://scontent.fbom19-1.fna.fbcdn.net/v/t39.35426-6/667070588_1099314739061535_6841753748065116154_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=p9z7KchLWvAQ7kNvwFDcmqn&_nc_oc=AdrPj2bDCOJVR606dudsyCAi8muTDxer4fh99u7PL86K-SO-4kGFTHPXE2DFze8E9Fsv8hMjdUl_gXMVIr0UqKnt&_nc_zt=14&_nc_ht=scontent.fbom19-1.fna&_nc_gid=6jvtSBl6T7s6x_1RPfXkeg&_nc_ss=7b289&oh=00_AQBtO5QtZ95vdC1gPYpaf74DkfwgJtJMJ-rTta818LKy6A&oe=6A63E4BE",
+    "event": null,
+    "caption": "play.google.com",
+    "cta_text": "Order now",
+    "cards": [],
+    "body": {
+      "text": "What's better than biryani for your first order? Get up to 60% OFF + FREE delivery"
+    },
+    "cta_type": "ORDER_NOW",
+    "display_format": "IMAGE",
+    "link_description": null,
+    "link_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+    "images": [
+      {
+        "image_crops": [],
+        "original_image_url": "https://scontent.fbom19-5.fna.fbcdn.net/v/t39.35426-6/669124727_1698481801175455_307681072831920661_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=MRfRB0iLCl4Q7kNvwG-9iEz&_nc_oc=AdqRZTSjxP9dxe2Y1eUPTciyG07l-lbZMsP5fOqQ5ywsBrtJRzhyLY0HqmM9kJS-va9tjdnUBjDcHykQAuAcUpoQ&_nc_zt=14&_nc_ht=scontent.fbom19-5.fna&_nc_gid=6jvtSBl6T7s6x_1RPfXkeg&_nc_ss=7b289&oh=00_AQDBhHTgDVA93CxsRX-kOIw7grJ5p5NDImTIt7k-lX0DkA&oe=6A63FD7D",
+        "resized_image_url": "https://scontent.fbom19-1.fna.fbcdn.net/v/t39.35426-6/668156220_983021950741797_6596733593458188688_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qCxv8Rohn00Q7kNvwHRalTG&_nc_oc=Adp-FZgCF8FhdIsm7s_ghCoKRPF75Tz7q7f_Oy5nkLgHj6RbIepxSKo6CxzQft7pQ8pHbZ3Czm4yJgCx9jLaQo9S&_nc_zt=14&_nc_ht=scontent.fbom19-1.fna&_nc_gid=6jvtSBl6T7s6x_1RPfXkeg&_nc_ss=7b289&oh=00_AQAwQomNp-n9TTVui0Y6wmB8OCaPea2ZSwEsHWuHAqYKKw&oe=6A63E02E",
+        "watermarked_resized_image_url": ""
+      }
+    ],
+    "page_categories": [
+      "Food & Drink"
+    ],
+    "page_like_count": 1940275,
+    "title": "60% OFF + FREE Delivery",
+    "videos": [],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "Zomato",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": false,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1784530800,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "start_date": 1775718000,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": []
+}

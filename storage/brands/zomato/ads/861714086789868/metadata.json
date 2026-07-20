@@ -1,0 +1,40 @@
+{
+  "ad_id": "861714086789868",
+  "page_id": "170229159669841",
+  "page_name": "Zomato",
+  "media_type": "video",
+  "media_count": 1,
+  "ad_creative_body": "Fresh food delivered right to your seat while you just sit back and enjoy the journey >>\nNo stress, no compromise, just your favourite cravings arriving on time like they belong there 🤌❤️\nZomato really said train food, but make it elite\n\nLowkey this just makes train journeys way better @zomato ✨",
+  "ad_creative_title": "VIDEO",
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": false,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "start_date": "2026-06-23T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "image_urls": [],
+  "video_urls": [
+    "https://video.fbom19-6.fna.fbcdn.net/o1/v/t2/f2/m367/AQNEpcIm7X4CIdO-NhbBSQLhlcoGb5mncmKpdRsg4e5tGiqF691rO6wZXyStvtCqTL_ZjbSDPhkh3L6sEAMzvxHc-auNeGWiO-glMaRJ1g.mp4?_nc_cat=101&_nc_oc=AdraNgmzwGF0LonqEADtGSSfeHPUZ039hfqcvPr1LAAZldgsqvaH-NKnI9_FoLL7kAAZfxvt83ogWTamxSiamY0j&_nc_sid=ef5aa3&_nc_ht=video.fbom19-6.fna.fbcdn.net&_nc_ohc=Nb2qyo-FWQUQ7kNvwE8c22d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyNzA2NTY5NTA3NjQyNzIxNCwiYXNzZXRfYWdlX2RheXMiOjU4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=nvtrscm96zPrZVwLSLwNOA&_nc_ss=7b289&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQC7g_ry1Ce81rLMU4PmyZe4zXVI_SYmcAiohf_QXviIow&oe=6A63DF31"
+  ],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:03:28.860146+00:00",
+  "local_images": [],
+  "local_videos": [
+    "video_0.mp4"
+  ],
+  "thumbnail": null,
+  "download_status": "completed"
+}

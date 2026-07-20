@@ -1,0 +1,93 @@
+{
+  "ad_archive_id": "1386615955388344",
+  "collation_count": 1,
+  "collation_id": "517227250924009",
+  "is_active": false,
+  "page_id": "146502135408236",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": null,
+    "page_id": "146502135408236",
+    "page_is_deleted": false,
+    "page_profile_uri": "https://www.facebook.com/AckermansSA/",
+    "root_reshared_post": null,
+    "byline": null,
+    "disclaimer_label": null,
+    "page_name": "Ackermans",
+    "page_profile_picture_url": "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/464419845_1755110681911752_3871095358181039879_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=103&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yi0zXG1S3MgQ7kNvwF_a_wP&_nc_oc=Ado8YcGNyQK_29gh5jW2rd5J4Jzo3_ttoec1jEA4tM548IttsYeHm5gPoeSDAwW8V5gXLrvDRH8mXC_1_VpbqgM_&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=chJ3xIB0xtd-_HwW0Wn0jw&_nc_ss=7b289&oh=00_AQCRL9rAW79JeaqII_ctlX_JHPzzDbif2GXR8KjM2VTsVw&oe=6A63A04C",
+    "event": null,
+    "caption": "https://www.ackermans.co.za",
+    "cta_text": "Learn more",
+    "cards": [],
+    "body": {
+      "text": "Unleash your world: explore our latest phones! From cutting-edge features to sleek designs, find your perfect match NOW!"
+    },
+    "cta_type": "LEARN_MORE",
+    "display_format": "IMAGE",
+    "link_description": "Upgrade NOW!",
+    "link_url": "https://www.ackermans.co.za/pages/connect?utm_source=facebook&utm_medium=cpc&utm_campaign=Ackermans|Always_On_Cellular|website-traffic|SouthAfrica|d62ecff8",
+    "images": [
+      {
+        "image_crops": [],
+        "original_image_url": "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/464306676_1025942099285768_7174753561892916092_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U7s8R_ob0gYQ7kNvwFqcwzU&_nc_oc=AdqTqGLSP2H6_LZP3C-TU0YQkWz5BmIpuAgk3ARyTlUfoWIkiITe1Hf1Y1Udkg2s9qvzDVvDYwh-HpLX6SHtFJSx&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=chJ3xIB0xtd-_HwW0Wn0jw&_nc_ss=7b289&oh=00_AQD5JnkBoJtdObVE8vm1LOI3q6FLK8ZmpraoZQXYPHQ-kA&oe=6A63D037",
+        "resized_image_url": "https://scontent.fbom4-2.fna.fbcdn.net/v/t39.35426-6/464283108_881710734124127_1312684778140327739_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NsVoqZsTND4Q7kNvwFOyjn5&_nc_oc=AdqFA6GNipfJFLO3CpPyS4a0au07HQI3kElBYJk7KJovP4ckzhKr7M-gtfum4XB8NZL07-bsyx5I9T2dxV6uLmyA&_nc_zt=14&_nc_ht=scontent.fbom4-2.fna&_nc_gid=chJ3xIB0xtd-_HwW0Wn0jw&_nc_ss=7b289&oh=00_AQC1f5Es2iV8QgCpKzAI7zoc4o86aHfI-WAJsrUbuHwmKA&oe=6A63CC4F",
+        "watermarked_resized_image_url": ""
+      }
+    ],
+    "page_categories": [
+      "Business"
+    ],
+    "page_like_count": 1949903,
+    "title": "Stay ahead of the curve!",
+    "videos": [],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "Ackermans",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": true,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1758870000,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK"
+  ],
+  "start_date": 1729753200,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": []
+}

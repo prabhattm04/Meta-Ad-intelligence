@@ -1,0 +1,40 @@
+{
+  "ad_id": "1352828483464126",
+  "page_id": "170229159669841",
+  "page_name": "Zomato",
+  "media_type": "video",
+  "media_count": 1,
+  "ad_creative_body": "go make someone feel a little more special. order now :)\n\n#ad",
+  "ad_creative_title": "VIDEO",
+  "ad_creative_caption": "play.google.com",
+  "contains_template_variables": false,
+  "cta_text": "Order now",
+  "cta_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "start_date": "2026-06-23T07:00:00+00:00",
+  "end_date": "2026-07-20T07:00:00+00:00",
+  "is_active": true,
+  "ad_url": "http://play.google.com/store/apps/details?id=com.application.zomato",
+  "image_urls": [],
+  "video_urls": [
+    "https://video.fbom19-6.fna.fbcdn.net/o1/v/t2/f2/m367/AQN1M6WRAWHt6BArE-SMGS65np85GZ4IVGP0TepKdOrZp8Z-uGrNcEcUgiBuMmA5IzA3G_rgphlE-aARXY_eoY8zw88nbjjbZMNhFv9uOQ.mp4?_nc_cat=104&_nc_oc=Adpo8jlBSMUACN6_53wbYfNBjK0sL2DqZHt9orAb7dNnIJgWqFsILqlGhh_sFhA8WCXz5sXLkhQq5oaAmZiNIDnA&_nc_sid=ef5aa3&_nc_ht=video.fbom19-6.fna.fbcdn.net&_nc_ohc=VMAjV0RdHT4Q7kNvwGmQ7tt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMjk5NDg5NTg5MDU2MTQ1LCJhc3NldF9hZ2VfZGF5cyI6MzMsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjo1MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=t4F4fYfzg_vxBnvIE8svbg&_nc_ss=7b289&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQCo5xJk0-Li4pRiM5YtHKRwv8mTXMCYY8nFQS6BDN9SPQ&oe=6A63FBDE"
+  ],
+  "publisher_platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+  ],
+  "currency": "",
+  "spend_lower": null,
+  "spend_upper": null,
+  "impressions_lower": null,
+  "impressions_upper": null,
+  "demographic_distribution": [],
+  "delivery_regions": [],
+  "languages": [],
+  "collected_at": "2026-07-20T13:56:47.202283+00:00",
+  "local_images": [],
+  "local_videos": [
+    "video_0.mp4"
+  ],
+  "thumbnail": null,
+  "download_status": "completed"
+}

@@ -1,0 +1,178 @@
+{
+  "taxonomy": {
+    "campaign_objective": {
+      "value": "Consideration",
+      "confidence": 0.9
+    },
+    "marketing_funnel_stage": {
+      "value": "MOFU",
+      "confidence": 0.9
+    },
+    "hook_type": {
+      "value": "Lifestyle Situation",
+      "confidence": 0.9
+    },
+    "creative_framework": {
+      "value": "Lifestyle → Product",
+      "confidence": 0.9
+    },
+    "story_structure": {
+      "value": "Lifestyle → Product → Benefit",
+      "confidence": 0.9
+    },
+    "visual_style": {
+      "value": [
+        "Lifestyle",
+        "Cinematic",
+        "Product Close-up"
+      ],
+      "confidence": 0.9
+    },
+    "product_role": {
+      "value": "Hero Product",
+      "confidence": 0.9
+    },
+    "content_style": {
+      "value": [
+        "Premium",
+        "Emotional",
+        "Luxury"
+      ],
+      "confidence": 0.9
+    },
+    "psychological_triggers": {
+      "value": [
+        "Identity",
+        "Status",
+        "Aspiration"
+      ],
+      "confidence": 0.9
+    },
+    "primary_emotion": {
+      "value": "Inspiration",
+      "confidence": 0.9
+    },
+    "proof_strategy": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "offer_strategy": {
+      "value": "No Offer",
+      "confidence": 0.9
+    },
+    "cta_strategy": {
+      "value": "Shop Now",
+      "confidence": 0.9
+    },
+    "audience_type": {
+      "value": [
+        "Young Professionals",
+        "Creators",
+        "Luxury Buyers"
+      ],
+      "confidence": 0.9
+    },
+    "value_proposition": {
+      "value": [
+        "Premium Experience",
+        "Innovation",
+        "Better Lifestyle"
+      ],
+      "confidence": 0.9
+    },
+    "competitive_positioning": {
+      "value": "Premium",
+      "confidence": 0.9
+    },
+    "editing_style": {
+      "value": [
+        "Dynamic Zoom",
+        "Transitions",
+        "Fast Cuts"
+      ],
+      "confidence": 0.9
+    },
+    "camera_style": {
+      "value": [
+        "Close-up",
+        "Tracking",
+        "Mixed"
+      ],
+      "confidence": 0.9
+    },
+    "trust_method": {
+      "value": "Feature Walkthrough",
+      "confidence": 0.9
+    },
+    "attention_strategy": {
+      "value": "Lifestyle Situation",
+      "confidence": 0.9
+    },
+    "urgency": {
+      "value": "None",
+      "confidence": 0.9
+    },
+    "offer_type": {
+      "value": "No Offer",
+      "confidence": 0.9
+    }
+  },
+  "recipe": {
+    "recipe_flow": [
+      {
+        "stage": "HOOK",
+        "type": "Lifestyle Situation",
+        "reason": "The ad opens with a visually engaging and aspirational lifestyle scene to immediately capture attention and establish relevance."
+      },
+      {
+        "stage": "PROBLEM",
+        "type": "Status Quo",
+        "reason": "The ad subtly implies the need for a premium, innovative product to enhance everyday moments."
+      },
+      {
+        "stage": "SOLUTION",
+        "type": "Feature Explanation",
+        "reason": "The product is showcased as the solution to elevate lifestyle experiences through its premium features."
+      },
+      {
+        "stage": "PROOF",
+        "type": "Feature Walkthrough",
+        "reason": "The ad demonstrates the product's features in action to build trust and highlight its capabilities."
+      },
+      {
+        "stage": "BENEFIT",
+        "type": "Premium Experience",
+        "reason": "The ad emphasizes how the product enhances the user's lifestyle and status."
+      },
+      {
+        "stage": "CTA",
+        "type": "Shop Now",
+        "reason": "The ad concludes with a clear call-to-action encouraging immediate engagement."
+      }
+    ],
+    "recipe_fingerprint": [
+      "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+    ],
+    "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+    "dominant_features": [
+      "Lifestyle",
+      "Premium Experience",
+      "Feature Walkthrough",
+      "Identity"
+    ]
+  },
+  "embedding": {
+    "embedding_text": "Campaign: Consideration Stage: MOFU Framework: Lifestyle → Product Hook: Lifestyle Situation Visual: Lifestyle Cinematic Product Close-up Product Role: Hero Product Psychology: Identity Status Aspiration Emotion: Inspiration Proof: Feature Walkthrough CTA: Shop Now Recipe Flow: HOOK PROBLEM SOLUTION PROOF BENEFIT CTA"
+  },
+  "human_interpretation": {
+    "recipe_summary": "This framework leverages aspirational lifestyle visuals and premium positioning to inspire the audience, demonstrate product value, and drive consideration."
+  },
+  "metadata": {
+    "ad_id": "1380088743611820",
+    "brand": "Samsung",
+    "media_type": "video",
+    "model_used": "gemini-flash-latest",
+    "analyzed_at": "2026-07-20T15:51:12.377569+00:00",
+    "signature_version": "4.0"
+  }
+}
