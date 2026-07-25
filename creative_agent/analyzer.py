@@ -174,7 +174,7 @@ Return ONLY valid JSON with this EXACT structure (no markdown, no surrounding te
     ]
   }},
   "embedding": {{
-    "embedding_text": "Create a space-separated structured text block containing: Campaign: [campaign_objective], Stage: [marketing_funnel_stage], Framework: [creative_framework], Hook: [hook_type], Visual: [visual_style values], Product Role: [product_role], Psychology: [psychological_triggers values], Emotion: [primary_emotion], Proof: [proof_strategy], CTA: [cta_strategy], Recipe Flow: [stages from recipe_flow]. No punctuation or conversational text."
+    "embedding_text": "Write a 3-5 sentence natural language narrative paragraph summarizing how this ad opens, what visual setting and product role it uses, what narrative transformation it demonstrates, its psychological triggers, call to action, target audience, and marketing goal. Example: 'This advertisement opens with a limited-time offer, demonstrates a product in a studio setting, shows transformation results, uses achievement-oriented messaging, and concludes with a Shop Now CTA. Target audience: General consumers. Marketing objective: Conversion.'"
   }},
   "human_interpretation": {{
     "recipe_summary": "One-sentence brand-agnostic strategic explanation of why this recipe framework drives user action. Do not mention brands or products."
@@ -194,7 +194,11 @@ def analyze_ad(ad_folder: Path) -> Dict[str, Any]:
 
     try:
         # 1. Load manifest
-        manifest = media_loader.load(ad_folder)
+        try:
+            manifest = media_loader.load(ad_folder)
+        except media_loader.MediaLoadError as mle:
+            logger.warning(f"[Analyzer] {ad_id}: Media load failed — {mle}")
+            return _make_result(ad_id, {}, error="missing_metadata", message=str(mle))
 
         # 2. Validate download status
         if manifest["download_status"] != "completed":
@@ -203,7 +207,15 @@ def analyze_ad(ad_folder: Path) -> Dict[str, Any]:
                                 message=f"download_status={manifest['download_status']}")
 
         # 3. Normalize media → List[PIL.Image]
-        images = media_normalizer.normalize(manifest)
+        try:
+            images = media_normalizer.normalize(manifest)
+        except Exception as media_err:
+            logger.warning(f"[Analyzer] {ad_id}: Media normalization failed — {media_err}")
+            return _make_result(ad_id, manifest, error="invalid_media", message=str(media_err))
+
+        if not images:
+            logger.warning(f"[Analyzer] {ad_id}: No usable media frames — skipping")
+            return _make_result(ad_id, manifest, error="invalid_media", message="No usable images or video frames found.")
 
         # 4. Build prompt
         prompt = SIGNATURE_PROMPT_TEMPLATE.format(
@@ -213,7 +225,7 @@ def analyze_ad(ad_folder: Path) -> Dict[str, Any]:
             n=len(images),
         )
 
-        # 5. Call Gemini with fallback support
+        # 5. Call Gemini/Azure API with fallback support
         try:
             client = GeminiClient()
             raw_json = client.call(images, prompt)
@@ -223,11 +235,19 @@ def analyze_ad(ad_folder: Path) -> Dict[str, Any]:
                 result = json.loads(raw_json)
             except (json.JSONDecodeError, ValueError) as e:
                 logger.error(f"[Analyzer] {ad_id}: JSON parse failed — {e}")
-                return _make_result(ad_id, manifest, error="parse_failed",
+                return _make_result(ad_id, manifest, error="parsing_failed",
                                     message=str(e), raw=raw_json[:500])
         except Exception as api_err:
-            logger.warning(f"[Analyzer] Gemini API failed for {ad_id}: {api_err} — Saving error recipe.")
-            return _make_result(ad_id, manifest, error="api_failed", message=str(api_err))
+            err_str = str(api_err).lower()
+            if "429" in err_str or "rate limit" in err_str or "quota" in err_str:
+                err_code = "quota_exceeded"
+            elif "timeout" in err_str or "connection" in err_str or "network" in err_str:
+                err_code = "timeout"
+            else:
+                err_code = "api_failed"
+
+            logger.warning(f"[Analyzer] API call failed for {ad_id} ({err_code}): {api_err} — Saving error recipe.")
+            return _make_result(ad_id, manifest, error=err_code, message=str(api_err))
 
         # 7. Inject metadata layer
         if "metadata" not in result:

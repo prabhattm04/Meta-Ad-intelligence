@@ -11,7 +11,7 @@ from typing import Dict, List, Tuple
 
 import numpy as np
 
-from intelligence_engine.models.cluster import SimilarityStatistics
+from intelligence_engine.models.cluster import SimilarityStatistics, ClusterQualityMetrics
 from intelligence_engine.models.recipe import CreativeRecipe
 
 _WEIGHTS = {
@@ -90,6 +90,108 @@ def compute_confidence(
     )
 
     return confidence, stats
+
+
+def compute_quality_metrics(
+    vectors: np.ndarray,
+    member_indices: List[int],
+    recipes: List[CreativeRecipe],
+    centroids: np.ndarray,
+    cluster_id: int,
+    sim_mean: float,
+    dom_framework: str,
+    dom_hook: str,
+    dom_cta: str,
+) -> ClusterQualityMetrics:
+    """
+    Compute explicit quality evaluation metrics & plain-English strength rationale.
+    """
+    n = len(member_indices)
+    if n == 0:
+        return ClusterQualityMetrics()
+
+    # 1. Internal cohesion
+    cohesion = round(max(0.0, min(1.0, sim_mean)), 4)
+
+    # 2. Cross-cluster separation (distance to nearest other centroid)
+    sep = 1.0
+    if centroids is not None and len(centroids) > 1 and cluster_id >= 0 and cluster_id < len(centroids):
+        my_centroid = centroids[cluster_id]
+        distances = []
+        for other_id, other_centroid in enumerate(centroids):
+            if other_id != cluster_id and np.any(other_centroid):
+                cos_sim = float(my_centroid @ other_centroid)
+                distances.append(1.0 - cos_sim)
+        if distances:
+            sep = round(max(0.0, min(1.0, float(min(distances)))), 4)
+
+    # 3. Dominant brand percentage
+    brands = [recipes[idx].brand for idx in member_indices if recipes[idx].brand]
+    top_brand_pct = 1.0
+    if brands:
+        top_brand_count = max(_count(brands).values())
+        top_brand_pct = round(top_brand_count / n, 4)
+
+    # 4. Recipe & Visual Diversity
+    hashes = set(recipes[idx].recipe_hash for idx in member_indices if recipes[idx].recipe_hash)
+    recipe_div = round(len(hashes) / n, 4) if n else 0.0
+
+    visual_styles = set()
+    for idx in member_indices:
+        vs = recipes[idx].get_taxonomy_value("visual_style")
+        if isinstance(vs, list):
+            visual_styles.update(vs)
+        elif vs:
+            visual_styles.add(str(vs))
+    visual_div = round(len(visual_styles) / n, 4) if n else 0.0
+
+    # 5. Narrative similarity & Psychological consistency
+    flows = [tuple(s.get("stage", "") for s in recipes[idx].recipe_flow if s.get("stage")) for idx in member_indices]
+    top_flow_count = max(_count(flows).values()) if flows else 0
+    narrative_sim = round(top_flow_count / n, 4) if n else 0.0
+
+    psych_counts: Dict[str, int] = {}
+    for idx in member_indices:
+        p_list = recipes[idx].get_taxonomy_value("psychological_triggers")
+        if isinstance(p_list, list):
+            for p in p_list:
+                psych_counts[p] = psych_counts.get(p, 0) + 1
+        elif p_list:
+            psych_counts[str(p_list)] = psych_counts.get(str(p_list), 0) + 1
+    top_psych_count = max(psych_counts.values()) if psych_counts else 0
+    psych_cons = round(top_psych_count / n, 4) if n else 0.0
+
+    # 6. Plain-English Strength Explanation
+    reasons = []
+    if cohesion >= 0.7:
+        reasons.append("High semantic cohesion across ad copy & visual descriptions")
+    elif cohesion >= 0.5:
+        reasons.append("Moderate semantic alignment")
+
+    if narrative_sim >= 0.5:
+        reasons.append(f"Consistent storytelling pattern ({int(narrative_sim * 100)}% share identical stage flow)")
+
+    if dom_cta:
+        reasons.append(f"Identical Call-To-Action strategy ('{dom_cta}')")
+
+    if dom_framework:
+        reasons.append(f"Unified creative framework ('{dom_framework}')")
+
+    if psych_cons < 0.5:
+        reasons.append("Psychological motivators differ slightly across member ads")
+
+    strength_explanation = f"This cluster is strong because: {'. '.join(reasons)}."
+
+    return ClusterQualityMetrics(
+        internal_cohesion=cohesion,
+        cross_cluster_separation=sep,
+        dominant_brand_percentage=top_brand_pct,
+        recipe_diversity=recipe_div,
+        visual_diversity=visual_div,
+        narrative_similarity=narrative_sim,
+        psychological_consistency=psych_cons,
+        strength_explanation=strength_explanation,
+    )
 
 
 def _count(items: List[str]) -> Dict[str, int]:

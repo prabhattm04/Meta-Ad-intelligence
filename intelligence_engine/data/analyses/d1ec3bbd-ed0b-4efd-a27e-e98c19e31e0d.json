@@ -1,0 +1,2013 @@
+{
+  "analysis_id": "d1ec3bbd-ed0b-4efd-a27e-e98c19e31e0d",
+  "status": "completed",
+  "brands_analyzed": [
+    "plix"
+  ],
+  "total_ads": 5,
+  "ads_embedded": 4,
+  "ads_skipped": 1,
+  "skipped_reasons": {
+    "quota_exceeded": 1
+  },
+  "clusters": [
+    {
+      "cluster_id": "cluster_0",
+      "strategy_name": "Problem → Solution Transformation Conversion Strategy",
+      "strategy_description": "This strategy effectively drives conversions by presenting a relatable problem, showcasing a clear and desirable transformation through the product, and reinforcing trust with social proof and convenience. The ads leverage emotional resonance and a structured narrative to guide viewers toward immediate action.",
+      "copy_strategy": "• All ads open with a relatable problem to capture attention.\n• Each ad highlights a clear transformation enabled by the product.\n• The solution is presented as convenient, accessible, and easy to implement.\n• Social proof or visual evidence is used to build trust and credibility.\n• All ads conclude with a strong, direct call-to-action ('Shop Now').",
+      "when_to_use": "Start with a strong hook that highlights a relatable problem or pain point.\nClearly demonstrate the transformation your product enables, using before-and-after visuals or storytelling.\nIncorporate social proof, such as testimonials, reviews, or visual evidence, to build trust.\nEmphasize the convenience and ease of using your product to reduce perceived barriers.\nEnd with a direct and compelling call-to-action, such as 'Shop Now,' to drive immediate conversions.",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Conversion",
+      "marketing_report": {
+        "strategy_name": "Problem → Solution Transformation Conversion Strategy",
+        "executive_summary": "This strategy effectively drives conversions by presenting a relatable problem, showcasing a clear and desirable transformation through the product, and reinforcing trust with social proof and convenience. The ads leverage emotional resonance and a structured narrative to guide viewers toward immediate action.",
+        "why_grouped_together": "• All ads open with a relatable problem to capture attention.\n• Each ad highlights a clear transformation enabled by the product.\n• The solution is presented as convenient, accessible, and easy to implement.\n• Social proof or visual evidence is used to build trust and credibility.\n• All ads conclude with a strong, direct call-to-action ('Shop Now').",
+        "visual_pattern": "The ads use a mix of product close-ups to emphasize features, lifestyle shots to show real-world application, and talking head segments to build relatability and trust. Editing is clean and focused, with transitions that highlight the transformation from problem to solution.",
+        "storytelling_pattern": "The narrative follows a consistent flow: HOOK → PROBLEM → SOLUTION → PROOF → BENEFIT → CTA. The hook grabs attention by addressing a common pain point, followed by a clear presentation of the solution and its benefits, supported by proof and ending with a direct call to action.",
+        "psychology": "The ads tap into the desire for transformation and improvement, leveraging convenience to reduce friction in decision-making. Social proof builds trust and credibility, while the emotional appeal of solving a relatable problem creates urgency to act.",
+        "marketing_goal": "Conversion",
+        "how_to_replicate": [
+          "Start with a strong hook that highlights a relatable problem or pain point.",
+          "Clearly demonstrate the transformation your product enables, using before-and-after visuals or storytelling.",
+          "Incorporate social proof, such as testimonials, reviews, or visual evidence, to build trust.",
+          "Emphasize the convenience and ease of using your product to reduce perceived barriers.",
+          "End with a direct and compelling call-to-action, such as 'Shop Now,' to drive immediate conversions."
+        ]
+      },
+      "quality_metrics": {
+        "internal_cohesion": 0.7268,
+        "cross_cluster_separation": 1.0,
+        "dominant_brand_percentage": 1.0,
+        "recipe_diversity": 1.0,
+        "visual_diversity": 1.25,
+        "narrative_similarity": 1.0,
+        "psychological_consistency": 0.75,
+        "strength_explanation": "This cluster is strong because: High semantic cohesion across ad copy & visual descriptions. Consistent storytelling pattern (100% share identical stage flow). Identical Call-To-Action strategy ('Shop Now'). Unified creative framework ('Problem → Solution')."
+      },
+      "number_of_ads": 4,
+      "frequency_percentage": 100.0,
+      "cluster_confidence": 0.5782,
+      "brands": [
+        "plix"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "2988074534731532",
+          "brand": "plix",
+          "similarity_to_centroid": 0.917,
+          "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Pain Point",
+            "dominant_psychology": [
+              "Transformation",
+              "Convenience",
+              "Relief",
+              "Trust"
+            ],
+            "dominant_emotion": "Relief",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1593449608624161",
+          "brand": "plix",
+          "similarity_to_centroid": 0.8927,
+          "recipe_hash": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Before → After",
+            "dominant_hook": "Transformation",
+            "dominant_psychology": [
+              "Transformation",
+              "Aspiration",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Desire",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1784822755751123",
+          "brand": "plix",
+          "similarity_to_centroid": 0.8844,
+          "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Question",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Transformation",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Trust",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "2988074534731532",
+          "brand": "plix",
+          "similarity_to_centroid": 0.917,
+          "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Pain Point",
+            "dominant_psychology": [
+              "Transformation",
+              "Convenience",
+              "Relief",
+              "Trust"
+            ],
+            "dominant_emotion": "Relief",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1593449608624161",
+          "brand": "plix",
+          "similarity_to_centroid": 0.8927,
+          "recipe_hash": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Before → After",
+            "dominant_hook": "Transformation",
+            "dominant_psychology": [
+              "Transformation",
+              "Aspiration",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Desire",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1784822755751123",
+          "brand": "plix",
+          "similarity_to_centroid": 0.8844,
+          "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Question",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Transformation",
+              "Social Proof"
+            ],
+            "dominant_emotion": "Trust",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2547574469005891",
+          "brand": "plix",
+          "similarity_to_centroid": 0.8727,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Convenience",
+              "FOMO",
+              "Value"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Problem → Solution",
+      "dominant_hook": "Transformation",
+      "dominant_visual_style": [
+        "Product Close-up",
+        "Lifestyle",
+        "Talking Head"
+      ],
+      "dominant_psychology": [
+        "Transformation",
+        "Convenience",
+        "Social Proof"
+      ],
+      "dominant_emotion": "Desire",
+      "dominant_cta": "Shop Now",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW": 1,
+        "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW": 1,
+        "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+        "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1
+      },
+      "dominant_features": [
+        "Transformation",
+        "Before After",
+        "Product Demonstration",
+        "Desire"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Transformation",
+        "dominant_psychology": [
+          "Transformation",
+          "Convenience",
+          "Social Proof"
+        ],
+        "dominant_emotion": "Desire",
+        "dominant_cta": "Shop Now",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.04194234684109688,
+        0.055386416614055634,
+        0.01928546652197838,
+        -0.0012611825950443745,
+        0.0773199126124382,
+        0.02030576765537262,
+        0.10045412182807922,
+        0.05613771826028824,
+        0.005521501414477825,
+        -0.07032167166471481,
+        0.06977050006389618,
+        0.03754081204533577,
+        -0.007228296250104904,
+        -0.029482997953891754,
+        0.05600208416581154,
+        0.00810916256159544,
+        0.00740000419318676,
+        0.03978421539068222,
+        -0.004124970640987158,
+        0.038040973246097565,
+        -0.008106676861643791,
+        0.023270942270755768,
+        0.010187031701207161,
+        0.05465687811374664,
+        -0.07503632456064224,
+        -0.029977116733789444,
+        -0.028956755995750427,
+        -0.011605875566601753,
+        -0.0038799152243882418,
+        -0.03785570710897446,
+        0.06625121086835861,
+        0.05728289857506752,
+        0.0636189803481102,
+        -0.058095771819353104,
+        0.004706962034106255,
+        0.018426399677991867,
+        -0.004857686348259449,
+        -0.0030168143566697836,
+        -0.04450559988617897,
+        0.03918776661157608,
+        -0.021516909822821617,
+        -0.09239459782838821,
+        -0.09159186482429504,
+        -0.024745438247919083,
+        0.02325643226504326,
+        -0.05686332285404205,
+        0.0193925891071558,
+        0.051151663064956665,
+        0.022726982831954956,
+        0.03005063347518444,
+        -0.09691475331783295,
+        -0.08885089308023453,
+        -0.016471553593873978,
+        -0.10977862775325775,
+        -0.02493148110806942,
+        0.04330775514245033,
+        0.015105781145393848,
+        0.0029381453059613705,
+        0.032865971326828,
+        0.020927123725414276,
+        0.05760827660560608,
+        -0.05024116486310959,
+        -0.044048406183719635,
+        0.08664755523204803,
+        0.04242997616529465,
+        -0.01803268864750862,
+        -0.04316996783018112,
+        -0.004289574921131134,
+        -0.0803799256682396,
+        -0.02028096839785576,
+        0.00822749175131321,
+        -0.03029344044625759,
+        -0.016698278486728668,
+        0.014052895829081535,
+        0.014667350798845291,
+        0.020040174946188927,
+        -0.0014885284472256899,
+        -0.06264874339103699,
+        0.061084892600774765,
+        0.020156409591436386,
+        0.07466407865285873,
+        -0.05456148833036423,
+        -0.043769001960754395,
+        0.024854518473148346,
+        -0.01272528525441885,
+        -0.0023619611747562885,
+        0.0009365458972752094,
+        -0.07174588739871979,
+        -0.010708177462220192,
+        0.003525280626490712,
+        -0.07084375619888306,
+        -0.0024773923214524984,
+        -0.048458121716976166,
+        -0.0044358400627970695,
+        -0.043618544936180115,
+        -0.05904620140790939,
+        -0.09086336195468903,
+        -0.03541002422571182,
+        0.004975453484803438,
+        0.07639220356941223,
+        -0.037784405052661896,
+        0.017268171533942223,
+        0.06333598494529724,
+        -0.06507286429405212,
+        -0.015891440212726593,
+        -0.12201039493083954,
+        -0.04679127037525177,
+        0.03814113140106201,
+        0.028626831248402596,
+        0.07340573519468307,
+        -0.026028789579868317,
+        -0.04502856731414795,
+        0.004910466261208057,
+        -0.02694167196750641,
+        0.06009553000330925,
+        0.019934488460421562,
+        -0.043746646493673325,
+        -0.03279472142457962,
+        0.053771261125802994,
+        -0.02411070093512535,
+        0.06933023780584335,
+        0.05861885845661163,
+        0.005425484851002693,
+        -0.019581958651542664,
+        -0.007343968376517296,
+        -0.008521676063537598,
+        0.03810594603419304,
+        -2.519216820597622e-33,
+        -0.011309755966067314,
+        0.08069268614053726,
+        0.0641210749745369,
+        0.06831827759742737,
+        0.031215161085128784,
+        0.013430554419755936,
+        -0.03971795365214348,
+        -0.0652725026011467,
+        -0.04573764652013779,
+        0.04333579167723656,
+        0.027912568300962448,
+        0.05899070203304291,
+        -0.040463775396347046,
+        0.13011115789413452,
+        -0.004404294304549694,
+        -0.007995551452040672,
+        -0.06173563003540039,
+        -0.007141498848795891,
+        0.04938385263085365,
+        0.006688299588859081,
+        -0.027419626712799072,
+        0.027070485055446625,
+        -0.0810326635837555,
+        -0.021102288737893105,
+        -0.06713417172431946,
+        -0.015522793866693974,
+        0.024159125983715057,
+        -0.012408582493662834,
+        0.0009518151637166739,
+        0.02401985228061676,
+        -0.037436872720718384,
+        0.017877966165542603,
+        -0.0424327626824379,
+        -0.11397477984428406,
+        -0.022945057600736618,
+        -0.0031596876215189695,
+        0.01421982329338789,
+        -0.11567871272563934,
+        0.015658140182495117,
+        0.024255989119410515,
+        -0.05251031741499901,
+        -0.0027011618949472904,
+        -0.010662228800356388,
+        0.0800996869802475,
+        0.023758871480822563,
+        0.1339673399925232,
+        -0.006776232272386551,
+        0.024886826053261757,
+        -0.05501185730099678,
+        0.08819104731082916,
+        -0.01666572317481041,
+        0.02203015610575676,
+        0.022763676941394806,
+        0.019200267270207405,
+        -0.04435783252120018,
+        -0.06051173061132431,
+        -0.06059437245130539,
+        -0.06261745095252991,
+        0.030560050159692764,
+        -0.05167444050312042,
+        0.07710383832454681,
+        -0.003545030253008008,
+        -0.04642282426357269,
+        -0.03938702493906021,
+        -0.07164780795574188,
+        -0.007742146495729685,
+        0.0789465382695198,
+        -0.05714702233672142,
+        -0.016484156250953674,
+        0.052454784512519836,
+        -0.0414232574403286,
+        0.04224154353141785,
+        -0.009523221291601658,
+        -0.02571186050772667,
+        -0.03650335967540741,
+        -0.014354333281517029,
+        -0.037507928907871246,
+        0.014994627796113491,
+        0.06415946781635284,
+        -0.012972313910722733,
+        0.05389302223920822,
+        0.003795990254729986,
+        0.03674006462097168,
+        -0.0002905202563852072,
+        0.0899311825633049,
+        -0.008827704936265945,
+        -0.041353315114974976,
+        -0.08972018212080002,
+        -0.06488913297653198,
+        0.044917747378349304,
+        0.016990678384900093,
+        0.032122962176799774,
+        -0.015578542836010456,
+        0.12180601805448532,
+        0.005538621451705694,
+        -1.5266735177191863e-34,
+        -0.018905717879533768,
+        0.012358151376247406,
+        0.0035262429155409336,
+        0.08991516381502151,
+        0.026492416858673096,
+        -0.0014043629635125399,
+        -0.02406792901456356,
+        0.009454707615077496,
+        0.04798474535346031,
+        0.05688600614666939,
+        -0.03394700959324837,
+        -0.03410551697015762,
+        0.020724797621369362,
+        0.01736714504659176,
+        0.03356253728270531,
+        -0.009106894955039024,
+        0.053916167467832565,
+        -0.007897593080997467,
+        -0.0345446914434433,
+        -0.0356292687356472,
+        0.07342614233493805,
+        0.08333411067724228,
+        -0.04317215457558632,
+        -0.0003120376786682755,
+        -0.09256533533334732,
+        -0.002649707719683647,
+        0.05035155266523361,
+        0.01431188452988863,
+        0.03879760205745697,
+        -0.01298332866281271,
+        0.006849145051091909,
+        -0.07320719957351685,
+        -0.0028393417596817017,
+        0.030266081914305687,
+        -0.01194295845925808,
+        0.08433763682842255,
+        0.021919628605246544,
+        -0.05379753187298775,
+        0.006589469965547323,
+        0.044495780020952225,
+        -0.021275009959936142,
+        -0.08312152326107025,
+        -0.019630491733551025,
+        -0.016078777611255646,
+        -0.02575651928782463,
+        -0.01526839192956686,
+        0.06426588445901871,
+        -0.08292919397354126,
+        0.014929722063243389,
+        0.03920629248023033,
+        -0.004312147852033377,
+        0.05073817819356918,
+        0.021018894389271736,
+        -0.016921013593673706,
+        -0.08806367218494415,
+        -0.027664344757795334,
+        -0.04939771816134453,
+        -0.03300626203417778,
+        -0.046231526881456375,
+        0.046218305826187134,
+        0.008560910820960999,
+        0.028848696500062943,
+        -0.040258489549160004,
+        -0.04096001759171486,
+        -0.009448900818824768,
+        -0.025759238749742508,
+        0.04019875079393387,
+        -0.03049875795841217,
+        -0.035857051610946655,
+        -0.0007870225235819817,
+        0.04218738526105881,
+        0.017650285735726357,
+        -0.055004432797431946,
+        -0.045824483036994934,
+        -0.06513898819684982,
+        -0.04636962339282036,
+        -0.004814594984054565,
+        -0.007652610074728727,
+        -0.02966347709298134,
+        -0.008517609909176826,
+        -0.03661038726568222,
+        -0.048755113035440445,
+        0.07378358393907547,
+        0.03572060167789459,
+        0.029022224247455597,
+        0.03104172646999359,
+        -0.06863250583410263,
+        0.039806801825761795,
+        -0.07022276520729065,
+        0.0587935745716095,
+        -0.018243737518787384,
+        0.0625600814819336,
+        -0.10867553949356079,
+        0.06073733791708946,
+        -0.01384070236235857,
+        -4.4794219888899534e-08,
+        0.002271811943501234,
+        -0.01388496719300747,
+        0.05176712945103645,
+        0.01249275915324688,
+        0.07687947154045105,
+        0.03932817652821541,
+        0.003570642787963152,
+        -0.04710260033607483,
+        -0.007175917737185955,
+        0.022447003051638603,
+        -0.006796481087803841,
+        0.08706381171941757,
+        -0.022411800920963287,
+        0.06720704585313797,
+        -0.0014978870749473572,
+        0.0063785370439291,
+        -0.020103303715586662,
+        0.009260153397917747,
+        -0.02736196108162403,
+        -0.0009170667035505176,
+        -0.0028406986966729164,
+        0.05257716029882431,
+        0.04844082519412041,
+        -0.05434724688529968,
+        -0.06476195901632309,
+        -0.005244579631835222,
+        0.006667835172265768,
+        0.05132187157869339,
+        0.018710386008024216,
+        -0.00551160704344511,
+        -0.011712251231074333,
+        0.045140814036130905,
+        -0.0369928739964962,
+        -0.004647243767976761,
+        -0.053419873118400574,
+        -0.049419619143009186,
+        0.0051292534917593,
+        0.0052233729511499405,
+        0.010906780138611794,
+        -0.04569612070918083,
+        -0.0484052449464798,
+        -0.010398361831903458,
+        0.03264237567782402,
+        0.04080315679311752,
+        -0.047098349779844284,
+        0.03297029808163643,
+        0.030810590833425522,
+        -0.04286976903676987,
+        -0.03402604162693024,
+        0.078708216547966,
+        -0.06446731090545654,
+        -0.04401528462767601,
+        0.03475131466984749,
+        0.05180814862251282,
+        0.018750887364149094,
+        -0.020766396075487137,
+        -0.024040985852479935,
+        0.037987858057022095,
+        0.019604457542300224,
+        0.07245279103517532,
+        0.04736806079745293,
+        0.0062560588121414185,
+        0.023974372074007988,
+        0.00809023343026638
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 0.7268,
+        "min_cosine_similarity": 0.6098,
+        "max_cosine_similarity": 0.8624,
+        "recipe_hash_consistency": 0.25,
+        "taxonomy_consistency": 0.5625,
+        "embedding_cohesion": 0.7268,
+        "hdbscan_mean_probability": 1.0
+      }
+    },
+    {
+      "cluster_id": "incomplete",
+      "strategy_name": "Analysis Incomplete",
+      "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+      "copy_strategy": "No strategy available.",
+      "when_to_use": "",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Awareness",
+      "marketing_report": null,
+      "quality_metrics": null,
+      "number_of_ads": 1,
+      "frequency_percentage": 20.0,
+      "cluster_confidence": 0.0,
+      "brands": [
+        "plix"
+      ],
+      "is_noise_cluster": true,
+      "representative_ads": [
+        {
+          "ad_id": "1014625831449218",
+          "brand": "plix",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\plix\\ads\\1014625831449218\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "1014625831449218",
+          "brand": "plix",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\plix\\ads\\1014625831449218\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "dominant_framework": "",
+      "dominant_hook": "",
+      "dominant_visual_style": [],
+      "dominant_psychology": [],
+      "dominant_emotion": "",
+      "dominant_cta": "",
+      "common_recipe_flow": [],
+      "recipe_hashes": {},
+      "dominant_features": [],
+      "creative_recipe": {},
+      "centroid": null,
+      "similarity_statistics": null
+    }
+  ],
+  "brand_insights": {
+    "plix": {
+      "brand": "plix",
+      "total_ads": 4,
+      "creative_strategies": [
+        {
+          "name": "Problem → Solution Transformation Conversion Strategy",
+          "ads": 3,
+          "percentage": 75.0
+        },
+        {
+          "name": "Analysis Incomplete",
+          "ads": 1,
+          "percentage": 25.0
+        }
+      ],
+      "top_frameworks": [
+        "Problem → Solution",
+        "Before → After"
+      ],
+      "top_hooks": [
+        "Transformation",
+        "Question",
+        "Offer",
+        "Pain Point"
+      ],
+      "top_psychology": [
+        "Transformation",
+        "Convenience",
+        "Social Proof",
+        "Trust",
+        "Aspiration"
+      ],
+      "top_emotions": [
+        "Desire",
+        "Trust",
+        "Excitement",
+        "Relief"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Lifestyle",
+        "Talking Head",
+        "UGC",
+        "Animation"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "Problem → Solution Transformation Conversion Strategy",
+      "brand_similarity_score": 0.7268,
+      "dominant_hooks": [
+        "Transformation",
+        "Question",
+        "Offer",
+        "Pain Point"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution",
+        "Before → After"
+      ],
+      "dominant_psychology": [
+        "Transformation",
+        "Convenience",
+        "Social Proof",
+        "Trust",
+        "Aspiration"
+      ],
+      "dominant_emotions": [
+        "Desire",
+        "Trust",
+        "Excitement",
+        "Relief"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    }
+  },
+  "multi_brand_insights": {
+    "total_ads": 4,
+    "brands": [
+      "plix"
+    ],
+    "creative_strategy_distribution": [
+      {
+        "name": "Problem → Solution Transformation Conversion Strategy",
+        "ads": 4,
+        "percentage": 100.0
+      },
+      {
+        "name": "Analysis Incomplete",
+        "ads": 1,
+        "percentage": 25.0
+      }
+    ],
+    "shared_strategies": [],
+    "unique_brand_strategies": {
+      "plix": [
+        "Problem → Solution Transformation Conversion Strategy",
+        "Analysis Incomplete"
+      ]
+    },
+    "dominant_psychology": [
+      "Transformation",
+      "Convenience",
+      "Social Proof",
+      "Trust",
+      "Aspiration"
+    ],
+    "dominant_hooks": [
+      "Transformation",
+      "Question",
+      "Offer",
+      "Pain Point"
+    ],
+    "dominant_frameworks": [
+      "Problem → Solution",
+      "Before → After"
+    ],
+    "dominant_cta": [
+      "Shop Now"
+    ],
+    "dominant_recipe": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+    "cross_brand_similarity": 0.7268,
+    "creative_overlap_matrix": {
+      "plix": {
+        "plix": 0.7268
+      }
+    }
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Problem-Solution Ads",
+    "executive_summary": "The dataset reveals that the most effective ads follow a structured narrative that transforms a relatable problem into a desirable solution. By leveraging emotional resonance, trust-building elements, and clear calls to action, these ads drive strong conversion outcomes.",
+    "dominant_strategy": "Problem → Solution Transformation",
+    "recommended_recipe": {
+      "hook": "Transformation",
+      "framework": "Before → After",
+      "visual_style": "Lifestyle",
+      "psychology": [
+        "Transformation",
+        "Convenience",
+        "Social Proof",
+        "Trust",
+        "Aspiration"
+      ],
+      "emotion": "Desire",
+      "cta": "Shop Now"
+    },
+    "recommended_hooks": [
+      "Transformation",
+      "Question",
+      "Offer",
+      "Pain Point"
+    ],
+    "recommended_frameworks": [
+      "Problem → Solution",
+      "Before → After"
+    ],
+    "recommended_psychology": [
+      "Transformation",
+      "Convenience",
+      "Social Proof",
+      "Trust",
+      "Aspiration"
+    ],
+    "recommended_visual_style": [
+      "Product Close-up",
+      "Lifestyle",
+      "Talking Head"
+    ],
+    "recommended_cta": "Shop Now",
+    "creative_guidelines": [
+      "Start with a relatable problem or pain point to immediately capture attention.",
+      "Showcase a clear and compelling transformation that the product enables.",
+      "Incorporate social proof, such as testimonials or user-generated content, to build trust.",
+      "Use visuals that highlight the product in real-life scenarios or lifestyle contexts.",
+      "Focus on creating a sense of aspiration and desire for the solution being offered.",
+      "End with a strong, action-oriented call to action, such as 'Shop Now.'"
+    ],
+    "copy_this_strategy": "Begin by identifying a common problem your target audience faces. Use a hook that highlights this problem or hints at the transformation your product offers. Structure the ad using a Before → After framework, showing the audience how their life improves with your solution. Use lifestyle visuals to make the transformation relatable and aspirational. Reinforce trust with social proof and end with a clear 'Shop Now' call to action to drive conversions.",
+    "avoid_patterns": [
+      "Overly complex narratives that dilute the core message.",
+      "Lack of a clear transformation or solution in the ad.",
+      "Visuals that do not showcase the product or its use in context.",
+      "Weak or unclear calls to action."
+    ],
+    "marketing_recommendations": [
+      "Focus on identifying and addressing a specific pain point your audience experiences.",
+      "Leverage transformation-based storytelling to create emotional resonance.",
+      "Incorporate social proof elements, such as testimonials or reviews, to build trust.",
+      "Use lifestyle visuals to make the product feel relevant and aspirational.",
+      "Ensure your call to action is clear, direct, and action-oriented to drive conversions."
+    ]
+  },
+  "executive_summary": "The analysis reveals a highly concentrated creative strategy landscape, with all ads employing the Problem → Solution Transformation Conversion Strategy, underscoring its dominance and effectiveness in driving audience engagement. Psychological triggers such as Transformation, Convenience, Social Proof, Trust, and Aspiration consistently align with this approach, suggesting a deliberate focus on addressing consumer pain points while projecting aspirational outcomes. The prevalence of hooks like Transformation, Question, Offer, and Pain Point further reinforces the strategy’s ability to captivate attention and guide decision-making. Frameworks such as Problem → Solution and Before → After exhibit strong thematic cohesion, indicating a streamlined narrative structure across executions. Despite the absence of shared cross-brand strategies, the high cross-brand similarity score (0.727) highlights a converging creative ethos, signaling potential saturation and the need for differentiation in future campaigns.",
+  "similarity_graph": {
+    "1593449608624161": [
+      {
+        "ad_id": "2547574469005891",
+        "brand": "plix",
+        "similarity_score": 0.7984,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2988074534731532",
+        "brand": "plix",
+        "similarity_score": 0.7037,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1784822755751123",
+        "brand": "plix",
+        "similarity_score": 0.6822,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1784822755751123": [
+      {
+        "ad_id": "2988074534731532",
+        "brand": "plix",
+        "similarity_score": 0.8624,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1593449608624161",
+        "brand": "plix",
+        "similarity_score": 0.6822,
+        "recipe_hash": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2547574469005891",
+        "brand": "plix",
+        "similarity_score": 0.6098,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "2547574469005891": [
+      {
+        "ad_id": "1593449608624161",
+        "brand": "plix",
+        "similarity_score": 0.7984,
+        "recipe_hash": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2988074534731532",
+        "brand": "plix",
+        "similarity_score": 0.7046,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1784822755751123",
+        "brand": "plix",
+        "similarity_score": 0.6098,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "2988074534731532": [
+      {
+        "ad_id": "1784822755751123",
+        "brand": "plix",
+        "similarity_score": 0.8624,
+        "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2547574469005891",
+        "brand": "plix",
+        "similarity_score": 0.7046,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1593449608624161",
+        "brand": "plix",
+        "similarity_score": 0.7037,
+        "recipe_hash": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ]
+  },
+  "dashboard": {
+    "analysis_id": "d1ec3bbd-ed0b-4efd-a27e-e98c19e31e0d",
+    "generated_at": "2026-07-25T17:03:23.262593+00:00",
+    "overview": {
+      "total_ads": 5,
+      "brands_analyzed": [
+        "plix"
+      ],
+      "total_strategies_discovered": 1,
+      "top_strategy": "Problem → Solution Transformation Conversion Strategy",
+      "top_strategy_percentage": 100.0,
+      "cross_brand_similarity": 0.7268,
+      "noise_ads": 1,
+      "ads_with_embeddings": 4
+    },
+    "strategy_distribution": [
+      {
+        "name": "Problem → Solution Transformation Conversion Strategy",
+        "ads": 4,
+        "percentage": 100.0
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "cluster_0",
+        "strategy_name": "Problem → Solution Transformation Conversion Strategy",
+        "strategy_description": "This strategy effectively drives conversions by presenting a relatable problem, showcasing a clear and desirable transformation through the product, and reinforcing trust with social proof and convenience. The ads leverage emotional resonance and a structured narrative to guide viewers toward immediate action.",
+        "copy_strategy": "• All ads open with a relatable problem to capture attention.\n• Each ad highlights a clear transformation enabled by the product.\n• The solution is presented as convenient, accessible, and easy to implement.\n• Social proof or visual evidence is used to build trust and credibility.\n• All ads conclude with a strong, direct call-to-action ('Shop Now').",
+        "when_to_use": "Start with a strong hook that highlights a relatable problem or pain point.\nClearly demonstrate the transformation your product enables, using before-and-after visuals or storytelling.\nIncorporate social proof, such as testimonials, reviews, or visual evidence, to build trust.\nEmphasize the convenience and ease of using your product to reduce perceived barriers.\nEnd with a direct and compelling call-to-action, such as 'Shop Now,' to drive immediate conversions.",
+        "when_not_to_use": "",
+        "ideal_business_types": [],
+        "marketing_goal": "Conversion",
+        "marketing_report": {
+          "strategy_name": "Problem → Solution Transformation Conversion Strategy",
+          "executive_summary": "This strategy effectively drives conversions by presenting a relatable problem, showcasing a clear and desirable transformation through the product, and reinforcing trust with social proof and convenience. The ads leverage emotional resonance and a structured narrative to guide viewers toward immediate action.",
+          "why_grouped_together": "• All ads open with a relatable problem to capture attention.\n• Each ad highlights a clear transformation enabled by the product.\n• The solution is presented as convenient, accessible, and easy to implement.\n• Social proof or visual evidence is used to build trust and credibility.\n• All ads conclude with a strong, direct call-to-action ('Shop Now').",
+          "visual_pattern": "The ads use a mix of product close-ups to emphasize features, lifestyle shots to show real-world application, and talking head segments to build relatability and trust. Editing is clean and focused, with transitions that highlight the transformation from problem to solution.",
+          "storytelling_pattern": "The narrative follows a consistent flow: HOOK → PROBLEM → SOLUTION → PROOF → BENEFIT → CTA. The hook grabs attention by addressing a common pain point, followed by a clear presentation of the solution and its benefits, supported by proof and ending with a direct call to action.",
+          "psychology": "The ads tap into the desire for transformation and improvement, leveraging convenience to reduce friction in decision-making. Social proof builds trust and credibility, while the emotional appeal of solving a relatable problem creates urgency to act.",
+          "marketing_goal": "Conversion",
+          "how_to_replicate": [
+            "Start with a strong hook that highlights a relatable problem or pain point.",
+            "Clearly demonstrate the transformation your product enables, using before-and-after visuals or storytelling.",
+            "Incorporate social proof, such as testimonials, reviews, or visual evidence, to build trust.",
+            "Emphasize the convenience and ease of using your product to reduce perceived barriers.",
+            "End with a direct and compelling call-to-action, such as 'Shop Now,' to drive immediate conversions."
+          ]
+        },
+        "quality_metrics": {
+          "internal_cohesion": 0.7268,
+          "cross_cluster_separation": 1.0,
+          "dominant_brand_percentage": 1.0,
+          "recipe_diversity": 1.0,
+          "visual_diversity": 1.25,
+          "narrative_similarity": 1.0,
+          "psychological_consistency": 0.75,
+          "strength_explanation": "This cluster is strong because: High semantic cohesion across ad copy & visual descriptions. Consistent storytelling pattern (100% share identical stage flow). Identical Call-To-Action strategy ('Shop Now'). Unified creative framework ('Problem → Solution')."
+        },
+        "number_of_ads": 4,
+        "frequency_percentage": 100.0,
+        "cluster_confidence": 0.5782,
+        "brands": [
+          "plix"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "2988074534731532",
+            "brand": "plix",
+            "similarity_to_centroid": 0.917,
+            "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Pain Point",
+              "dominant_psychology": [
+                "Transformation",
+                "Convenience",
+                "Relief",
+                "Trust"
+              ],
+              "dominant_emotion": "Relief",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1593449608624161",
+            "brand": "plix",
+            "similarity_to_centroid": 0.8927,
+            "recipe_hash": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Before → After",
+              "dominant_hook": "Transformation",
+              "dominant_psychology": [
+                "Transformation",
+                "Aspiration",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Desire",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1784822755751123",
+            "brand": "plix",
+            "similarity_to_centroid": 0.8844,
+            "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Question",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Transformation",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Trust",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "2988074534731532",
+            "brand": "plix",
+            "similarity_to_centroid": 0.917,
+            "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Pain Point",
+              "dominant_psychology": [
+                "Transformation",
+                "Convenience",
+                "Relief",
+                "Trust"
+              ],
+              "dominant_emotion": "Relief",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1593449608624161",
+            "brand": "plix",
+            "similarity_to_centroid": 0.8927,
+            "recipe_hash": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Before → After",
+              "dominant_hook": "Transformation",
+              "dominant_psychology": [
+                "Transformation",
+                "Aspiration",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Desire",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1784822755751123",
+            "brand": "plix",
+            "similarity_to_centroid": 0.8844,
+            "recipe_hash": "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Question",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Transformation",
+                "Social Proof"
+              ],
+              "dominant_emotion": "Trust",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2547574469005891",
+            "brand": "plix",
+            "similarity_to_centroid": 0.8727,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Convenience",
+                "FOMO",
+                "Value"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Transformation",
+        "dominant_visual_style": [
+          "Product Close-up",
+          "Lifestyle",
+          "Talking Head"
+        ],
+        "dominant_psychology": [
+          "Transformation",
+          "Convenience",
+          "Social Proof"
+        ],
+        "dominant_emotion": "Desire",
+        "dominant_cta": "Shop Now",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW": 1,
+          "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW": 1,
+          "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+          "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1
+        },
+        "dominant_features": [
+          "Transformation",
+          "Before After",
+          "Product Demonstration",
+          "Desire"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Problem → Solution",
+          "dominant_hook": "Transformation",
+          "dominant_psychology": [
+            "Transformation",
+            "Convenience",
+            "Social Proof"
+          ],
+          "dominant_emotion": "Desire",
+          "dominant_cta": "Shop Now",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.04194234684109688,
+          0.055386416614055634,
+          0.01928546652197838,
+          -0.0012611825950443745,
+          0.0773199126124382,
+          0.02030576765537262,
+          0.10045412182807922,
+          0.05613771826028824,
+          0.005521501414477825,
+          -0.07032167166471481,
+          0.06977050006389618,
+          0.03754081204533577,
+          -0.007228296250104904,
+          -0.029482997953891754,
+          0.05600208416581154,
+          0.00810916256159544,
+          0.00740000419318676,
+          0.03978421539068222,
+          -0.004124970640987158,
+          0.038040973246097565,
+          -0.008106676861643791,
+          0.023270942270755768,
+          0.010187031701207161,
+          0.05465687811374664,
+          -0.07503632456064224,
+          -0.029977116733789444,
+          -0.028956755995750427,
+          -0.011605875566601753,
+          -0.0038799152243882418,
+          -0.03785570710897446,
+          0.06625121086835861,
+          0.05728289857506752,
+          0.0636189803481102,
+          -0.058095771819353104,
+          0.004706962034106255,
+          0.018426399677991867,
+          -0.004857686348259449,
+          -0.0030168143566697836,
+          -0.04450559988617897,
+          0.03918776661157608,
+          -0.021516909822821617,
+          -0.09239459782838821,
+          -0.09159186482429504,
+          -0.024745438247919083,
+          0.02325643226504326,
+          -0.05686332285404205,
+          0.0193925891071558,
+          0.051151663064956665,
+          0.022726982831954956,
+          0.03005063347518444,
+          -0.09691475331783295,
+          -0.08885089308023453,
+          -0.016471553593873978,
+          -0.10977862775325775,
+          -0.02493148110806942,
+          0.04330775514245033,
+          0.015105781145393848,
+          0.0029381453059613705,
+          0.032865971326828,
+          0.020927123725414276,
+          0.05760827660560608,
+          -0.05024116486310959,
+          -0.044048406183719635,
+          0.08664755523204803,
+          0.04242997616529465,
+          -0.01803268864750862,
+          -0.04316996783018112,
+          -0.004289574921131134,
+          -0.0803799256682396,
+          -0.02028096839785576,
+          0.00822749175131321,
+          -0.03029344044625759,
+          -0.016698278486728668,
+          0.014052895829081535,
+          0.014667350798845291,
+          0.020040174946188927,
+          -0.0014885284472256899,
+          -0.06264874339103699,
+          0.061084892600774765,
+          0.020156409591436386,
+          0.07466407865285873,
+          -0.05456148833036423,
+          -0.043769001960754395,
+          0.024854518473148346,
+          -0.01272528525441885,
+          -0.0023619611747562885,
+          0.0009365458972752094,
+          -0.07174588739871979,
+          -0.010708177462220192,
+          0.003525280626490712,
+          -0.07084375619888306,
+          -0.0024773923214524984,
+          -0.048458121716976166,
+          -0.0044358400627970695,
+          -0.043618544936180115,
+          -0.05904620140790939,
+          -0.09086336195468903,
+          -0.03541002422571182,
+          0.004975453484803438,
+          0.07639220356941223,
+          -0.037784405052661896,
+          0.017268171533942223,
+          0.06333598494529724,
+          -0.06507286429405212,
+          -0.015891440212726593,
+          -0.12201039493083954,
+          -0.04679127037525177,
+          0.03814113140106201,
+          0.028626831248402596,
+          0.07340573519468307,
+          -0.026028789579868317,
+          -0.04502856731414795,
+          0.004910466261208057,
+          -0.02694167196750641,
+          0.06009553000330925,
+          0.019934488460421562,
+          -0.043746646493673325,
+          -0.03279472142457962,
+          0.053771261125802994,
+          -0.02411070093512535,
+          0.06933023780584335,
+          0.05861885845661163,
+          0.005425484851002693,
+          -0.019581958651542664,
+          -0.007343968376517296,
+          -0.008521676063537598,
+          0.03810594603419304,
+          -2.519216820597622e-33,
+          -0.011309755966067314,
+          0.08069268614053726,
+          0.0641210749745369,
+          0.06831827759742737,
+          0.031215161085128784,
+          0.013430554419755936,
+          -0.03971795365214348,
+          -0.0652725026011467,
+          -0.04573764652013779,
+          0.04333579167723656,
+          0.027912568300962448,
+          0.05899070203304291,
+          -0.040463775396347046,
+          0.13011115789413452,
+          -0.004404294304549694,
+          -0.007995551452040672,
+          -0.06173563003540039,
+          -0.007141498848795891,
+          0.04938385263085365,
+          0.006688299588859081,
+          -0.027419626712799072,
+          0.027070485055446625,
+          -0.0810326635837555,
+          -0.021102288737893105,
+          -0.06713417172431946,
+          -0.015522793866693974,
+          0.024159125983715057,
+          -0.012408582493662834,
+          0.0009518151637166739,
+          0.02401985228061676,
+          -0.037436872720718384,
+          0.017877966165542603,
+          -0.0424327626824379,
+          -0.11397477984428406,
+          -0.022945057600736618,
+          -0.0031596876215189695,
+          0.01421982329338789,
+          -0.11567871272563934,
+          0.015658140182495117,
+          0.024255989119410515,
+          -0.05251031741499901,
+          -0.0027011618949472904,
+          -0.010662228800356388,
+          0.0800996869802475,
+          0.023758871480822563,
+          0.1339673399925232,
+          -0.006776232272386551,
+          0.024886826053261757,
+          -0.05501185730099678,
+          0.08819104731082916,
+          -0.01666572317481041,
+          0.02203015610575676,
+          0.022763676941394806,
+          0.019200267270207405,
+          -0.04435783252120018,
+          -0.06051173061132431,
+          -0.06059437245130539,
+          -0.06261745095252991,
+          0.030560050159692764,
+          -0.05167444050312042,
+          0.07710383832454681,
+          -0.003545030253008008,
+          -0.04642282426357269,
+          -0.03938702493906021,
+          -0.07164780795574188,
+          -0.007742146495729685,
+          0.0789465382695198,
+          -0.05714702233672142,
+          -0.016484156250953674,
+          0.052454784512519836,
+          -0.0414232574403286,
+          0.04224154353141785,
+          -0.009523221291601658,
+          -0.02571186050772667,
+          -0.03650335967540741,
+          -0.014354333281517029,
+          -0.037507928907871246,
+          0.014994627796113491,
+          0.06415946781635284,
+          -0.012972313910722733,
+          0.05389302223920822,
+          0.003795990254729986,
+          0.03674006462097168,
+          -0.0002905202563852072,
+          0.0899311825633049,
+          -0.008827704936265945,
+          -0.041353315114974976,
+          -0.08972018212080002,
+          -0.06488913297653198,
+          0.044917747378349304,
+          0.016990678384900093,
+          0.032122962176799774,
+          -0.015578542836010456,
+          0.12180601805448532,
+          0.005538621451705694,
+          -1.5266735177191863e-34,
+          -0.018905717879533768,
+          0.012358151376247406,
+          0.0035262429155409336,
+          0.08991516381502151,
+          0.026492416858673096,
+          -0.0014043629635125399,
+          -0.02406792901456356,
+          0.009454707615077496,
+          0.04798474535346031,
+          0.05688600614666939,
+          -0.03394700959324837,
+          -0.03410551697015762,
+          0.020724797621369362,
+          0.01736714504659176,
+          0.03356253728270531,
+          -0.009106894955039024,
+          0.053916167467832565,
+          -0.007897593080997467,
+          -0.0345446914434433,
+          -0.0356292687356472,
+          0.07342614233493805,
+          0.08333411067724228,
+          -0.04317215457558632,
+          -0.0003120376786682755,
+          -0.09256533533334732,
+          -0.002649707719683647,
+          0.05035155266523361,
+          0.01431188452988863,
+          0.03879760205745697,
+          -0.01298332866281271,
+          0.006849145051091909,
+          -0.07320719957351685,
+          -0.0028393417596817017,
+          0.030266081914305687,
+          -0.01194295845925808,
+          0.08433763682842255,
+          0.021919628605246544,
+          -0.05379753187298775,
+          0.006589469965547323,
+          0.044495780020952225,
+          -0.021275009959936142,
+          -0.08312152326107025,
+          -0.019630491733551025,
+          -0.016078777611255646,
+          -0.02575651928782463,
+          -0.01526839192956686,
+          0.06426588445901871,
+          -0.08292919397354126,
+          0.014929722063243389,
+          0.03920629248023033,
+          -0.004312147852033377,
+          0.05073817819356918,
+          0.021018894389271736,
+          -0.016921013593673706,
+          -0.08806367218494415,
+          -0.027664344757795334,
+          -0.04939771816134453,
+          -0.03300626203417778,
+          -0.046231526881456375,
+          0.046218305826187134,
+          0.008560910820960999,
+          0.028848696500062943,
+          -0.040258489549160004,
+          -0.04096001759171486,
+          -0.009448900818824768,
+          -0.025759238749742508,
+          0.04019875079393387,
+          -0.03049875795841217,
+          -0.035857051610946655,
+          -0.0007870225235819817,
+          0.04218738526105881,
+          0.017650285735726357,
+          -0.055004432797431946,
+          -0.045824483036994934,
+          -0.06513898819684982,
+          -0.04636962339282036,
+          -0.004814594984054565,
+          -0.007652610074728727,
+          -0.02966347709298134,
+          -0.008517609909176826,
+          -0.03661038726568222,
+          -0.048755113035440445,
+          0.07378358393907547,
+          0.03572060167789459,
+          0.029022224247455597,
+          0.03104172646999359,
+          -0.06863250583410263,
+          0.039806801825761795,
+          -0.07022276520729065,
+          0.0587935745716095,
+          -0.018243737518787384,
+          0.0625600814819336,
+          -0.10867553949356079,
+          0.06073733791708946,
+          -0.01384070236235857,
+          -4.4794219888899534e-08,
+          0.002271811943501234,
+          -0.01388496719300747,
+          0.05176712945103645,
+          0.01249275915324688,
+          0.07687947154045105,
+          0.03932817652821541,
+          0.003570642787963152,
+          -0.04710260033607483,
+          -0.007175917737185955,
+          0.022447003051638603,
+          -0.006796481087803841,
+          0.08706381171941757,
+          -0.022411800920963287,
+          0.06720704585313797,
+          -0.0014978870749473572,
+          0.0063785370439291,
+          -0.020103303715586662,
+          0.009260153397917747,
+          -0.02736196108162403,
+          -0.0009170667035505176,
+          -0.0028406986966729164,
+          0.05257716029882431,
+          0.04844082519412041,
+          -0.05434724688529968,
+          -0.06476195901632309,
+          -0.005244579631835222,
+          0.006667835172265768,
+          0.05132187157869339,
+          0.018710386008024216,
+          -0.00551160704344511,
+          -0.011712251231074333,
+          0.045140814036130905,
+          -0.0369928739964962,
+          -0.004647243767976761,
+          -0.053419873118400574,
+          -0.049419619143009186,
+          0.0051292534917593,
+          0.0052233729511499405,
+          0.010906780138611794,
+          -0.04569612070918083,
+          -0.0484052449464798,
+          -0.010398361831903458,
+          0.03264237567782402,
+          0.04080315679311752,
+          -0.047098349779844284,
+          0.03297029808163643,
+          0.030810590833425522,
+          -0.04286976903676987,
+          -0.03402604162693024,
+          0.078708216547966,
+          -0.06446731090545654,
+          -0.04401528462767601,
+          0.03475131466984749,
+          0.05180814862251282,
+          0.018750887364149094,
+          -0.020766396075487137,
+          -0.024040985852479935,
+          0.037987858057022095,
+          0.019604457542300224,
+          0.07245279103517532,
+          0.04736806079745293,
+          0.0062560588121414185,
+          0.023974372074007988,
+          0.00809023343026638
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 0.7268,
+          "min_cosine_similarity": 0.6098,
+          "max_cosine_similarity": 0.8624,
+          "recipe_hash_consistency": 0.25,
+          "taxonomy_consistency": 0.5625,
+          "embedding_cohesion": 0.7268,
+          "hdbscan_mean_probability": 1.0
+        }
+      }
+    ],
+    "top_hooks": [
+      "Transformation"
+    ],
+    "top_frameworks": [
+      "Problem → Solution"
+    ],
+    "top_psychology": [
+      "Transformation",
+      "Convenience",
+      "Social Proof"
+    ],
+    "top_cta": [
+      "Shop Now"
+    ],
+    "top_emotions": [
+      "Desire"
+    ],
+    "top_visual_styles": [
+      "Product Close-up",
+      "Lifestyle",
+      "Talking Head"
+    ],
+    "brand_comparison": {
+      "plix": {
+        "brand": "plix",
+        "total_ads": 4,
+        "creative_strategies": [
+          {
+            "name": "Problem → Solution Transformation Conversion Strategy",
+            "ads": 3,
+            "percentage": 75.0
+          },
+          {
+            "name": "Analysis Incomplete",
+            "ads": 1,
+            "percentage": 25.0
+          }
+        ],
+        "top_frameworks": [
+          "Problem → Solution",
+          "Before → After"
+        ],
+        "top_hooks": [
+          "Transformation",
+          "Question",
+          "Offer",
+          "Pain Point"
+        ],
+        "top_psychology": [
+          "Transformation",
+          "Convenience",
+          "Social Proof",
+          "Trust",
+          "Aspiration"
+        ],
+        "top_emotions": [
+          "Desire",
+          "Trust",
+          "Excitement",
+          "Relief"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Lifestyle",
+          "Talking Head",
+          "UGC",
+          "Animation"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "HOOK_QUESTION|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+          "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "Problem → Solution Transformation Conversion Strategy",
+        "brand_similarity_score": 0.7268,
+        "dominant_hooks": [
+          "Transformation",
+          "Question",
+          "Offer",
+          "Pain Point"
+        ],
+        "dominant_frameworks": [
+          "Problem → Solution",
+          "Before → After"
+        ],
+        "dominant_psychology": [
+          "Transformation",
+          "Convenience",
+          "Social Proof",
+          "Trust",
+          "Aspiration"
+        ],
+        "dominant_emotions": [
+          "Desire",
+          "Trust",
+          "Excitement",
+          "Relief"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      }
+    },
+    "cross_brand_analysis": {
+      "total_ads": 4,
+      "brands": [
+        "plix"
+      ],
+      "creative_strategy_distribution": [
+        {
+          "name": "Problem → Solution Transformation Conversion Strategy",
+          "ads": 4,
+          "percentage": 100.0
+        },
+        {
+          "name": "Analysis Incomplete",
+          "ads": 1,
+          "percentage": 25.0
+        }
+      ],
+      "shared_strategies": [],
+      "unique_brand_strategies": {
+        "plix": [
+          "Problem → Solution Transformation Conversion Strategy",
+          "Analysis Incomplete"
+        ]
+      },
+      "dominant_psychology": [
+        "Transformation",
+        "Convenience",
+        "Social Proof",
+        "Trust",
+        "Aspiration"
+      ],
+      "dominant_hooks": [
+        "Transformation",
+        "Question",
+        "Offer",
+        "Pain Point"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution",
+        "Before → After"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ],
+      "dominant_recipe": "HOOK_TRANSFORMATION|FRAMEWORK_BEFORE_AFTER|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|EMOTION_DESIRE|PROOF_BEFORE_AFTER|CTA_SHOP_NOW",
+      "cross_brand_similarity": 0.7268,
+      "creative_overlap_matrix": {
+        "plix": {
+          "plix": 0.7268
+        }
+      }
+    },
+    "representative_ads": [
+      {
+        "ad_id": "2988074534731532",
+        "brand": "plix",
+        "strategy_name": "Problem → Solution Transformation Conversion Strategy",
+        "similarity_to_centroid": 0.917,
+        "thumbnail": "",
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_CLOSEUP|TALKING_HEAD|PRODUCT_HERO|PSYCHOLOGY_TRANSFORMATION|CONVENIENCE|RELIEF|TRUST|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "cluster_id": "cluster_0"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Problem-Solution Ads",
+      "executive_summary": "The dataset reveals that the most effective ads follow a structured narrative that transforms a relatable problem into a desirable solution. By leveraging emotional resonance, trust-building elements, and clear calls to action, these ads drive strong conversion outcomes.",
+      "dominant_strategy": "Problem → Solution Transformation",
+      "recommended_recipe": {
+        "hook": "Transformation",
+        "framework": "Before → After",
+        "visual_style": "Lifestyle",
+        "psychology": [
+          "Transformation",
+          "Convenience",
+          "Social Proof",
+          "Trust",
+          "Aspiration"
+        ],
+        "emotion": "Desire",
+        "cta": "Shop Now"
+      },
+      "recommended_hooks": [
+        "Transformation",
+        "Question",
+        "Offer",
+        "Pain Point"
+      ],
+      "recommended_frameworks": [
+        "Problem → Solution",
+        "Before → After"
+      ],
+      "recommended_psychology": [
+        "Transformation",
+        "Convenience",
+        "Social Proof",
+        "Trust",
+        "Aspiration"
+      ],
+      "recommended_visual_style": [
+        "Product Close-up",
+        "Lifestyle",
+        "Talking Head"
+      ],
+      "recommended_cta": "Shop Now",
+      "creative_guidelines": [
+        "Start with a relatable problem or pain point to immediately capture attention.",
+        "Showcase a clear and compelling transformation that the product enables.",
+        "Incorporate social proof, such as testimonials or user-generated content, to build trust.",
+        "Use visuals that highlight the product in real-life scenarios or lifestyle contexts.",
+        "Focus on creating a sense of aspiration and desire for the solution being offered.",
+        "End with a strong, action-oriented call to action, such as 'Shop Now.'"
+      ],
+      "copy_this_strategy": "Begin by identifying a common problem your target audience faces. Use a hook that highlights this problem or hints at the transformation your product offers. Structure the ad using a Before → After framework, showing the audience how their life improves with your solution. Use lifestyle visuals to make the transformation relatable and aspirational. Reinforce trust with social proof and end with a clear 'Shop Now' call to action to drive conversions.",
+      "avoid_patterns": [
+        "Overly complex narratives that dilute the core message.",
+        "Lack of a clear transformation or solution in the ad.",
+        "Visuals that do not showcase the product or its use in context.",
+        "Weak or unclear calls to action."
+      ],
+      "marketing_recommendations": [
+        "Focus on identifying and addressing a specific pain point your audience experiences.",
+        "Leverage transformation-based storytelling to create emotional resonance.",
+        "Incorporate social proof elements, such as testimonials or reviews, to build trust.",
+        "Use lifestyle visuals to make the product feel relevant and aspirational.",
+        "Ensure your call to action is clear, direct, and action-oriented to drive conversions."
+      ]
+    },
+    "executive_summary": "The analysis reveals a highly concentrated creative strategy landscape, with all ads employing the Problem → Solution Transformation Conversion Strategy, underscoring its dominance and effectiveness in driving audience engagement. Psychological triggers such as Transformation, Convenience, Social Proof, Trust, and Aspiration consistently align with this approach, suggesting a deliberate focus on addressing consumer pain points while projecting aspirational outcomes. The prevalence of hooks like Transformation, Question, Offer, and Pain Point further reinforces the strategy’s ability to captivate attention and guide decision-making. Frameworks such as Problem → Solution and Before → After exhibit strong thematic cohesion, indicating a streamlined narrative structure across executions. Despite the absence of shared cross-brand strategies, the high cross-brand similarity score (0.727) highlights a converging creative ethos, signaling potential saturation and the need for differentiation in future campaigns."
+  },
+  "created_at": "2026-07-25T17:02:47.548074+00:00",
+  "completed_at": "2026-07-25T17:03:23.263110+00:00",
+  "error": null
+}

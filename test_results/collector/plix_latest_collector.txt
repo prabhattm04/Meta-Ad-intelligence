@@ -1,0 +1,30 @@
+=== COLLECTOR AGENT TEST OUTPUT ===
+Title: Collector Inspection — plix
+Brand: plix
+Saved At: 2026-07-25T17:23:22.065717+00:00
+==================================================
+
+
+===========================================================================
+  INSPECTING EXTRACTED ADS FOR BRAND: 'plix' (slug: plix)
+===========================================================================
+[REPORT] SUMMARY REPORT:
+   - Total Ads Collected : 5
+   - Images Downloaded   : 6
+   - Videos Downloaded   : 5
+   - Duration            : 175.3 seconds
+   - Collection Date     : 2026-07-25T16:35:51.713513+00:00
+---------------------------------------------------------------------------
+
+[ADS] EXTRACTED ADS LIST (5 total):
+Ad ID              | Type     | Status | Media Files     | Copy Preview
+---------------------------------------------------------------------------
+1014625831449218   | carousel | Active | 6 img, 0 vid    | Monsoon Splash Sale is here...
+1593449608624161   | video    | Active | 0 img, 1 vid    | Lovly hairs ka raaz…..😍 @my...
+1784822755751123   | video    | Active | 0 img, 1 vid    | Plix Free Hair Quiz! Reveal...
+2547574469005891   | video    | Active | 0 img, 2 vid    | (no text copy)
+2988074534731532   | video    | Active | 0 img, 1 vid    | Comment “ Kit “ for the lin...
+---------------------------------------------------------------------------
+[TIP] Inspect details of a specific ad with:
+   python test_collector.py --inspect --brand "plix" --ad-id 1014625831449218
+===========================================================================

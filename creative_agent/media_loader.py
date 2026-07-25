@@ -66,9 +66,11 @@ def load(ad_folder: Path) -> Dict[str, Any]:
     if not media_type:
         media_type = "video" if local_videos else ("image" if local_images else "unknown")
 
+    target_brand = meta.get("search_brand") or meta.get("brand_slug") or (ad_folder.parent.parent.name if ad_folder.parent and ad_folder.parent.parent else "Unknown")
+
     manifest: Dict[str, Any] = {
         "ad_id":           meta.get("ad_id", ad_folder.name),
-        "brand":           meta.get("page_name", "Unknown"),
+        "brand":           target_brand,
         "page_name":       meta.get("page_name", "Unknown"),
         "media_type":      media_type,
         "local_images":    local_images,

@@ -1,0 +1,4623 @@
+{
+  "analysis_id": "fa9b5258-d9bb-4875-b91d-eaf4f12d3593",
+  "status": "completed",
+  "brands_analyzed": [
+    "samsung"
+  ],
+  "total_ads": 13,
+  "ads_embedded": 13,
+  "ads_skipped": 0,
+  "clusters": [
+    {
+      "cluster_id": "cluster_0",
+      "strategy_name": "Excite and Solve",
+      "strategy_description": "This reusable marketing framework leverages a feature reveal and demonstration to excite audiences while addressing their needs. By showcasing innovation and convenience, it builds confidence and aligns with the consumer's identity, driving engagement and action.",
+      "copy_strategy": "Start with a compelling hook that teases the product's standout feature. Immediately highlight a relatable problem your audience faces, then present your product as the solution through a clear demonstration. Use proof points like statistics or testimonials to build trust, emphasize the benefits, and end with a strong call-to-action like 'Shop Now' to drive conversions.",
+      "when_to_use": "This strategy excels when launching a new product, promoting a unique feature, or targeting consumers who value innovation and convenience. It works well for campaigns focused on driving conversions or showcasing product superiority in competitive markets.",
+      "when_not_to_use": "Avoid using this approach for products or services that lack clear differentiation or innovation, as the strategy relies heavily on showcasing standout features. It may also be less effective for campaigns focused solely on long-term brand building.",
+      "ideal_business_types": [
+        "consumer electronics",
+        "home appliances",
+        "personal care products",
+        "fitness equipment",
+        "tech gadgets"
+      ],
+      "marketing_goal": "Conversion",
+      "number_of_ads": 11,
+      "frequency_percentage": 84.6,
+      "cluster_confidence": 0.5755,
+      "brands": [
+        "Ackermans",
+        "Back Market",
+        "Rezoni",
+        "Samsung",
+        "Shopee",
+        "Studio Luxco"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "801522032212185",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9795,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Innovation",
+              "Curiosity"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1386615955388344",
+          "brand": "Ackermans",
+          "similarity_to_centroid": 0.9774,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Convenience",
+              "Status",
+              "Achievement"
+            ],
+            "dominant_emotion": "Desire",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2886834131678977",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9676,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Innovation"
+            ],
+            "dominant_emotion": "Trust",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "801522032212185",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9795,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Innovation",
+              "Curiosity"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1386615955388344",
+          "brand": "Ackermans",
+          "similarity_to_centroid": 0.9774,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Convenience",
+              "Status",
+              "Achievement"
+            ],
+            "dominant_emotion": "Desire",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2886834131678977",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9676,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Innovation"
+            ],
+            "dominant_emotion": "Trust",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1380088743611820",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9624,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Identity",
+              "Status",
+              "Aspiration"
+            ],
+            "dominant_emotion": "Inspiration",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1259377542831835",
+          "brand": "Shopee",
+          "similarity_to_centroid": 0.9616,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Product Showcase",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Convenience",
+              "Save Money",
+              "Urgency"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Download",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1083087300289055",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9613,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Convenience",
+              "Innovation",
+              "Identity"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2372156193300275",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9584,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Curiosity",
+              "Innovation",
+              "Convenience"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Watch More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "867539832390652",
+          "brand": "Rezoni",
+          "similarity_to_centroid": 0.9564,
+          "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Pain Point",
+            "dominant_psychology": [
+              "Convenience",
+              "Status",
+              "Trust",
+              "Relief"
+            ],
+            "dominant_emotion": "Relief",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1176487517475714",
+          "brand": "Studio Luxco",
+          "similarity_to_centroid": 0.9564,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Curiosity",
+              "Novelty"
+            ],
+            "dominant_emotion": "Curiosity",
+            "dominant_cta": "Visit Instagram profile",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2488012481627548",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9545,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Convenience",
+              "Identity",
+              "Aspiration"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "10037136853032294",
+          "brand": "Back Market",
+          "similarity_to_centroid": 0.9365,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Comparison",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Identity",
+              "Relief"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Feature Demonstration",
+      "dominant_hook": "Feature Reveal",
+      "dominant_visual_style": [
+        "Product Close-up",
+        "Studio",
+        "Lifestyle"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Identity",
+        "Innovation"
+      ],
+      "dominant_emotion": "Excitement",
+      "dominant_cta": "Shop Now",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM": 1,
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE": 1,
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+        "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW": 1
+      },
+      "dominant_features": [
+        "Comparison",
+        "Product Showcase",
+        "Statistics",
+        "Save Money"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Feature Demonstration",
+        "dominant_hook": "Feature Reveal",
+        "dominant_psychology": [
+          "Convenience",
+          "Identity",
+          "Innovation"
+        ],
+        "dominant_emotion": "Excitement",
+        "dominant_cta": "Shop Now",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.06643039733171463,
+        -0.012621399015188217,
+        0.011890736408531666,
+        -0.013746242970228195,
+        0.061753954738378525,
+        0.056950055062770844,
+        0.019407548010349274,
+        0.055831216275691986,
+        -0.047698795795440674,
+        -0.024247275665402412,
+        -0.0006529436795972288,
+        -0.043490294367074966,
+        -0.03264810889959335,
+        0.005498307291418314,
+        0.09614715725183487,
+        0.008438963443040848,
+        0.07272357493638992,
+        -0.0007959187496453524,
+        0.03468737378716469,
+        -0.02616291120648384,
+        -0.003975257743149996,
+        -0.025628255680203438,
+        0.03603699430823326,
+        0.11292126029729843,
+        -0.08054354041814804,
+        -0.007445366587489843,
+        -0.01606133207678795,
+        -0.01529399398714304,
+        0.016042476519942284,
+        -0.05860140547156334,
+        -0.009603212587535381,
+        0.14820212125778198,
+        0.03492509573698044,
+        -0.056521832942962646,
+        0.04120218753814697,
+        0.06145182624459267,
+        0.05322042480111122,
+        -0.029972732067108154,
+        -0.06926564127206802,
+        -0.04727316275238991,
+        -0.06560404598712921,
+        -0.09136781096458435,
+        -0.04828472062945366,
+        -0.035659100860357285,
+        0.12104804813861847,
+        -0.08810993283987045,
+        -0.0047495439648628235,
+        -0.039654508233070374,
+        0.0003434758691582829,
+        0.06073887646198273,
+        -0.04798088222742081,
+        -0.08835542947053909,
+        -0.07589957118034363,
+        -0.031172556802630424,
+        0.007941855117678642,
+        -0.04355067387223244,
+        0.02291831560432911,
+        -0.04809272661805153,
+        0.02417549304664135,
+        0.014044690877199173,
+        0.0008738241740502417,
+        -0.05643102899193764,
+        -0.05833456292748451,
+        0.0870230495929718,
+        0.02099526673555374,
+        -0.0383993498980999,
+        -0.058631833642721176,
+        0.0671829953789711,
+        0.016358695924282074,
+        -0.06166562810540199,
+        -0.0516357459127903,
+        -0.019768286496400833,
+        0.02878510393202305,
+        -0.009667938575148582,
+        0.016477450728416443,
+        0.0235395859926939,
+        0.02801516093313694,
+        -0.03436305746436119,
+        0.04013283550739288,
+        -0.007076726760715246,
+        0.017119072377681732,
+        0.007615328300744295,
+        -0.021885737776756287,
+        0.021278174594044685,
+        -0.003543890081346035,
+        0.009525331668555737,
+        -0.03817441314458847,
+        -0.06519029289484024,
+        -0.017768584191799164,
+        0.009866929613053799,
+        -0.06666242331266403,
+        -0.011012501083314419,
+        0.06685379147529602,
+        0.00981472060084343,
+        -0.052704691886901855,
+        -0.03637140616774559,
+        -0.04942088946700096,
+        -0.11339408904314041,
+        0.020228132605552673,
+        0.047400664538145065,
+        -0.07715621590614319,
+        -0.008645723573863506,
+        0.04329025372862816,
+        -0.0380503386259079,
+        -0.007948340848088264,
+        -0.01089203730225563,
+        -0.01414366066455841,
+        0.00806574709713459,
+        0.05625729262828827,
+        0.04618902504444122,
+        -0.0775243267416954,
+        -0.014408617280423641,
+        0.05264365300536156,
+        -0.06960368156433105,
+        0.08043835312128067,
+        0.016746534034609795,
+        -0.05064792558550835,
+        0.009294960647821426,
+        0.0820918083190918,
+        0.013609872199594975,
+        0.013315275311470032,
+        0.018694818019866943,
+        0.08144822716712952,
+        -0.027642948552966118,
+        -0.010709041729569435,
+        0.020869730040431023,
+        -0.024776387959718704,
+        4.559335571920681e-33,
+        0.033940400928258896,
+        0.040218956768512726,
+        0.014659088104963303,
+        0.12315454334020615,
+        0.04654431343078613,
+        -0.010029090568423271,
+        0.018757477402687073,
+        -0.009805352427065372,
+        -0.07186795026063919,
+        0.043098799884319305,
+        0.04070308431982994,
+        0.10988923907279968,
+        -0.056352805346250534,
+        0.15375283360481262,
+        0.058413635939359665,
+        -0.08494998514652252,
+        -0.0546845905482769,
+        0.0026122250128537416,
+        0.03161831200122833,
+        -0.03615681827068329,
+        -0.04618185758590698,
+        -0.03399185091257095,
+        0.02777077630162239,
+        0.03245854750275612,
+        0.08119084686040878,
+        0.033106427639722824,
+        0.05041620507836342,
+        0.017494671046733856,
+        -0.041374143213033676,
+        0.018842166289687157,
+        -0.03466029092669487,
+        -0.01754312589764595,
+        0.0575147308409214,
+        -0.03092147782444954,
+        -0.027336297556757927,
+        -0.06128181144595146,
+        -0.013329606503248215,
+        -0.16684436798095703,
+        0.031379200518131256,
+        0.052914515137672424,
+        -0.0863393247127533,
+        0.010259452275931835,
+        -0.005415729247033596,
+        0.028061367571353912,
+        0.0013896276941522956,
+        0.022885644808411598,
+        0.013798287138342857,
+        -0.016284633427858353,
+        0.04259251058101654,
+        0.07525728642940521,
+        -0.04150867462158203,
+        0.013314693234860897,
+        0.025996895506978035,
+        -0.04721886292099953,
+        -0.044441498816013336,
+        -0.08805081248283386,
+        -0.036257918924093246,
+        -0.07566961646080017,
+        0.0008662158506922424,
+        -0.03609509766101837,
+        -0.012313858605921268,
+        0.04343762621283531,
+        -0.023751504719257355,
+        -0.04488202929496765,
+        -0.11753255873918533,
+        0.02113424614071846,
+        0.016886139288544655,
+        -0.07795117050409317,
+        0.0484929196536541,
+        0.030637485906481743,
+        -0.07455141097307205,
+        0.017758585512638092,
+        0.00473002577200532,
+        -0.04536360874772072,
+        0.08192841708660126,
+        -0.09366204589605331,
+        -0.042581114917993546,
+        -0.03747671842575073,
+        0.04157416895031929,
+        0.024930136278271675,
+        0.017415737733244896,
+        -0.029371080920100212,
+        0.028086919337511063,
+        0.013070613145828247,
+        0.0008967932080850005,
+        -0.014797869138419628,
+        0.04541810601949692,
+        -0.0965106263756752,
+        -0.044123027473688126,
+        -0.032169416546821594,
+        -0.03750980272889137,
+        0.029747040942311287,
+        0.07409323006868362,
+        0.07553257048130035,
+        0.0629163458943367,
+        -4.521136780964757e-33,
+        -0.0030929839704185724,
+        -0.01578214205801487,
+        -0.015140632167458534,
+        0.010388094931840897,
+        0.11714589595794678,
+        -0.019947737455368042,
+        -0.0256215687841177,
+        -0.11243657767772675,
+        0.07853980362415314,
+        0.05348256975412369,
+        -0.04638984426856041,
+        -0.00891707744449377,
+        -0.04757867753505707,
+        0.025670506060123444,
+        0.00997950043529272,
+        -0.02188059873878956,
+        0.03946290165185928,
+        -0.07070168107748032,
+        0.01007122453302145,
+        -0.0006342797423712909,
+        0.01929837092757225,
+        0.05337062105536461,
+        -0.07693980634212494,
+        -0.03394363820552826,
+        -0.032380685210227966,
+        -0.03080202266573906,
+        -0.04315333440899849,
+        -0.010000189766287804,
+        0.05158992111682892,
+        -0.013741551898419857,
+        0.03311815485358238,
+        -0.05691058933734894,
+        -0.0060422662645578384,
+        0.05015045776963234,
+        -0.009498036466538906,
+        0.013993874192237854,
+        0.062058672308921814,
+        -0.038513995707035065,
+        -0.02132178656756878,
+        0.0044449707493186,
+        0.10441682487726212,
+        -0.09695501625537872,
+        0.0002691597619559616,
+        0.034421034157276154,
+        -0.07732410728931427,
+        0.023822415620088577,
+        -0.013780518434941769,
+        -0.03655204549431801,
+        0.013966941274702549,
+        0.013305635191500187,
+        -0.01312312576919794,
+        -0.0028256333898752928,
+        -0.021791698411107063,
+        -0.05466119199991226,
+        -0.06357428431510925,
+        9.08350630197674e-05,
+        0.03541703149676323,
+        -0.08777443319559097,
+        -0.030860085040330887,
+        0.06645692139863968,
+        0.07367896288633347,
+        0.05285651981830597,
+        0.024097351357340813,
+        -0.023828458040952682,
+        0.02090892195701599,
+        -0.03399106115102768,
+        0.0020151010248810053,
+        0.026039302349090576,
+        -0.09882401674985886,
+        -0.002389593981206417,
+        -0.04124384745955467,
+        0.006166421342641115,
+        -0.054391827434301376,
+        -0.01927899941802025,
+        -0.02781090699136257,
+        -0.004554881248623133,
+        -0.06997359544038773,
+        -0.026587797328829765,
+        0.0063009303994476795,
+        -0.051637306809425354,
+        -0.026888994500041008,
+        -0.06152787432074547,
+        0.06921115517616272,
+        -0.011517063714563847,
+        0.04883000627160072,
+        0.11172904819250107,
+        -0.0027667502872645855,
+        0.059807684272527695,
+        0.006803490221500397,
+        0.07103324681520462,
+        -0.021560177206993103,
+        0.03194146230816841,
+        -0.013754423707723618,
+        0.09299355000257492,
+        0.042791273444890976,
+        -3.4507152690821385e-08,
+        -0.017268357798457146,
+        -0.02961982972919941,
+        -0.015260156244039536,
+        -0.00236047082580626,
+        0.006308138370513916,
+        0.022395269945263863,
+        -0.02476891689002514,
+        0.014841773547232151,
+        0.031982745975255966,
+        0.01194592472165823,
+        0.022336633875966072,
+        0.1170465275645256,
+        -0.08438081294298172,
+        0.09013411402702332,
+        0.04236842691898346,
+        0.02928813546895981,
+        -0.025337912142276764,
+        0.06279212236404419,
+        -0.032473158091306686,
+        -0.012483381666243076,
+        0.0730796828866005,
+        0.09634684771299362,
+        -0.018694669008255005,
+        -0.07826505601406097,
+        -0.06849310547113419,
+        -0.02053498476743698,
+        0.021294154226779938,
+        0.11618366092443466,
+        0.039625152945518494,
+        0.03185028210282326,
+        0.029715629294514656,
+        0.00017384410602971911,
+        -0.024296171963214874,
+        0.012696117162704468,
+        0.05643044412136078,
+        -0.006997765973210335,
+        0.045256637036800385,
+        0.013708081096410751,
+        -0.025402963161468506,
+        0.059109460562467575,
+        0.00809165183454752,
+        0.03799862042069435,
+        -0.018210140988230705,
+        0.016285598278045654,
+        -0.02870696596801281,
+        0.08196032792329788,
+        -0.057385895401239395,
+        -0.05877222865819931,
+        -0.024415679275989532,
+        0.026389168575406075,
+        -0.05318332090973854,
+        -0.025146503001451492,
+        -0.04008578509092331,
+        0.032573066651821136,
+        0.06202614679932594,
+        0.022820336744189262,
+        0.0341743640601635,
+        -0.014886945486068726,
+        0.05626223236322403,
+        -0.010043296031653881,
+        0.05209711566567421,
+        -0.01837526075541973,
+        0.04801854118704796,
+        0.0022725819144397974
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 0.916,
+        "min_cosine_similarity": 0.8404,
+        "max_cosine_similarity": 0.9833,
+        "recipe_hash_consistency": 0.0909,
+        "taxonomy_consistency": 0.4091,
+        "embedding_cohesion": 0.916,
+        "hdbscan_mean_probability": 1.0
+      }
+    },
+    {
+      "cluster_id": "noise",
+      "strategy_name": "Uncategorized",
+      "strategy_description": "Advertisements that did not fit into a distinct creative strategy cluster.",
+      "copy_strategy": "",
+      "when_to_use": "",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "",
+      "number_of_ads": 2,
+      "frequency_percentage": 15.4,
+      "cluster_confidence": 0.6006,
+      "brands": [
+        "Samsung",
+        "Themepack You Like"
+      ],
+      "is_noise_cluster": true,
+      "representative_ads": [
+        {
+          "ad_id": "1093019936311495",
+          "brand": "Themepack You Like",
+          "similarity_to_centroid": 0.9686,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Novelty",
+              "Identity"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Download",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1572710767104487",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9686,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Belonging",
+              "Aspiration",
+              "Joy"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "1093019936311495",
+          "brand": "Themepack You Like",
+          "similarity_to_centroid": 0.9686,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+          "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Novelty",
+              "Identity"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Download",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1572710767104487",
+          "brand": "Samsung",
+          "similarity_to_centroid": 0.9686,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Belonging",
+              "Aspiration",
+              "Joy"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Feature Demonstration",
+      "dominant_hook": "Feature Reveal",
+      "dominant_visual_style": [
+        "Animation",
+        "Screen Recording",
+        "Lifestyle"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Novelty",
+        "Identity"
+      ],
+      "dominant_emotion": "Excitement",
+      "dominant_cta": "Download",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1
+      },
+      "dominant_features": [
+        "Feature Demonstration",
+        "Convenience",
+        "Excitement",
+        "Feature Reveal"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Feature Demonstration",
+        "dominant_hook": "Feature Reveal",
+        "dominant_psychology": [
+          "Convenience",
+          "Novelty",
+          "Identity"
+        ],
+        "dominant_emotion": "Excitement",
+        "dominant_cta": "Download",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.05197121575474739,
+        -0.020475231111049652,
+        0.007179815787822008,
+        -0.00766696035861969,
+        0.06749318540096283,
+        0.06971689313650131,
+        0.032941415905952454,
+        0.052771635353565216,
+        -0.0757082849740982,
+        -0.024014368653297424,
+        0.007261119782924652,
+        -0.06803269684314728,
+        -0.031056853011250496,
+        0.00585224200040102,
+        0.09323733299970627,
+        -0.011024324223399162,
+        0.05610356479883194,
+        0.021090619266033173,
+        0.03863894194364548,
+        -0.03895900398492813,
+        -0.0073165204375982285,
+        -0.025090975686907768,
+        0.04322712868452072,
+        0.1278470754623413,
+        -0.0618266835808754,
+        -0.0028792861849069595,
+        -0.006854377221316099,
+        -0.022070785984396935,
+        0.027045775204896927,
+        -0.05191933736205101,
+        -0.022097602486610413,
+        0.14286795258522034,
+        0.04632043093442917,
+        -0.04739969223737717,
+        0.029020631685853004,
+        0.06323172897100449,
+        0.036820925772190094,
+        -0.04054313153028488,
+        -0.06612556427717209,
+        -0.05657181888818741,
+        -0.07323390245437622,
+        -0.09141519665718079,
+        -0.028808504343032837,
+        -0.03831053525209427,
+        0.09708833694458008,
+        -0.0694231390953064,
+        -0.01454533077776432,
+        -0.02919096127152443,
+        0.01104169711470604,
+        0.05793122202157974,
+        -0.04738185554742813,
+        -0.07575023174285889,
+        -0.07889614999294281,
+        -0.051331423223018646,
+        0.0199595894664526,
+        -0.03556676208972931,
+        0.02867942303419113,
+        -0.028766725212335587,
+        0.014022689312696457,
+        0.02433456853032112,
+        0.015668727457523346,
+        -0.061464518308639526,
+        -0.05848643183708191,
+        0.09564777463674545,
+        0.02755604311823845,
+        -0.021369555965065956,
+        -0.06236851215362549,
+        0.06285633146762848,
+        0.026207977905869484,
+        -0.05918612703680992,
+        -0.06902989000082016,
+        -0.03585100546479225,
+        0.01342858374118805,
+        0.016194961965084076,
+        0.034410588443279266,
+        0.026765132322907448,
+        0.023851994425058365,
+        -0.0068404413759708405,
+        0.014557814225554466,
+        -0.018534477800130844,
+        0.009367643855512142,
+        -0.012791457585990429,
+        -0.0036561426240950823,
+        0.014377277344465256,
+        -0.00036229356192052364,
+        0.012558866292238235,
+        -0.038843411952257156,
+        -0.047599680721759796,
+        -0.03782970830798149,
+        0.03787331283092499,
+        -0.08177037537097931,
+        0.008215324953198433,
+        0.06116659939289093,
+        -0.006091575138270855,
+        -0.05476309731602669,
+        -0.030712824314832687,
+        -0.06150079518556595,
+        -0.10978944599628448,
+        0.015007846057415009,
+        0.03298782557249069,
+        -0.07730831205844879,
+        0.011587844230234623,
+        0.05360116809606552,
+        -0.02687149867415428,
+        -0.030031519010663033,
+        -0.03038179501891136,
+        -0.016150984913110733,
+        -0.011514384299516678,
+        0.0774969607591629,
+        0.034178122878074646,
+        -0.06614890694618225,
+        -0.01577223278582096,
+        0.06845690310001373,
+        -0.07162874191999435,
+        0.09284263849258423,
+        -0.010220173746347427,
+        -0.06934227049350739,
+        -0.007623990066349506,
+        0.08014088869094849,
+        0.027174141258001328,
+        0.030331458896398544,
+        -4.460359923541546e-05,
+        0.09216582775115967,
+        -0.02331477589905262,
+        0.004616177175194025,
+        0.009381778538227081,
+        -0.041793301701545715,
+        4.5090438828306726e-33,
+        0.046079106628894806,
+        0.05350026488304138,
+        0.02108229696750641,
+        0.12914814054965973,
+        0.048886220902204514,
+        -0.010954641737043858,
+        0.017503324896097183,
+        -0.011834782548248768,
+        -0.08021866530179977,
+        0.0653650164604187,
+        0.012916549108922482,
+        0.11520417034626007,
+        -0.06311213970184326,
+        0.1563919186592102,
+        0.052014321088790894,
+        -0.07512649893760681,
+        -0.04902297258377075,
+        0.0019246404990553856,
+        0.021203264594078064,
+        -0.02238321304321289,
+        -0.04459232836961746,
+        -0.014389836229383945,
+        0.02265392616391182,
+        0.032122671604156494,
+        0.06697092950344086,
+        0.016839779913425446,
+        0.055711857974529266,
+        0.007790087256580591,
+        -0.045837949961423874,
+        0.018658146262168884,
+        -0.046940580010414124,
+        -0.03298308700323105,
+        0.026340816169977188,
+        -0.03396495431661606,
+        -0.006403306499123573,
+        -0.0795673131942749,
+        0.02632862515747547,
+        -0.1700141727924347,
+        0.019335277378559113,
+        0.0651882067322731,
+        -0.07577213644981384,
+        -0.0005570835783146322,
+        -0.0002338937483727932,
+        0.038691446185112,
+        0.005345149431377649,
+        0.030444499105215073,
+        0.03587567061185837,
+        -0.02368367463350296,
+        0.04481108859181404,
+        0.0739332064986229,
+        -0.0358220711350441,
+        0.005512135569006205,
+        0.051891110837459564,
+        -0.07054929435253143,
+        -0.04259656369686127,
+        -0.06782989948987961,
+        -0.044801779091358185,
+        -0.06422675400972366,
+        -0.012172766029834747,
+        -0.02944035455584526,
+        -0.014288434758782387,
+        0.0501972958445549,
+        -0.02332126721739769,
+        -0.04821774363517761,
+        -0.1093495637178421,
+        0.02803731895983219,
+        0.024943657219409943,
+        -0.09509842097759247,
+        0.04148033261299133,
+        0.02236127480864525,
+        -0.06446756422519684,
+        0.00967430043965578,
+        -0.005339011549949646,
+        -0.05258975178003311,
+        0.08402879536151886,
+        -0.09492731839418411,
+        -0.0492081418633461,
+        -0.04451420158147812,
+        0.020152777433395386,
+        -0.005026221740990877,
+        0.007610783912241459,
+        -0.047798626124858856,
+        0.034985944628715515,
+        0.0250919908285141,
+        0.014927015639841557,
+        -0.02008591592311859,
+        0.04946126416325569,
+        -0.11022154986858368,
+        -0.037376586347818375,
+        -0.009032332338392735,
+        -0.04026903212070465,
+        0.028208963572978973,
+        0.08413650095462799,
+        0.09205560386180878,
+        0.07777291536331177,
+        -4.4670541225933466e-33,
+        -0.008671555668115616,
+        0.003346288576722145,
+        -0.03956781327724457,
+        -0.007999032735824585,
+        0.10174816846847534,
+        0.0033035222440958023,
+        0.011548947542905807,
+        -0.10323764383792877,
+        0.05657792463898659,
+        0.03985660523176193,
+        -0.038004957139492035,
+        -0.012674045749008656,
+        -0.056232795119285583,
+        0.014549526385962963,
+        -0.024240903556346893,
+        -0.023529307916760445,
+        0.050843559205532074,
+        -0.054345790296792984,
+        -0.013449260964989662,
+        0.0002147243358194828,
+        -0.0008053705096244812,
+        0.06246519088745117,
+        -0.0740048959851265,
+        -0.023884037509560585,
+        -0.038375213742256165,
+        -0.022943802177906036,
+        -0.00047853472642600536,
+        0.024000978097319603,
+        0.049113549292087555,
+        0.0013032016577199101,
+        0.0418705940246582,
+        -0.05080074444413185,
+        0.0008710655383765697,
+        0.02800510823726654,
+        -0.004144282545894384,
+        0.014977814629673958,
+        0.07060754299163818,
+        -0.03806620091199875,
+        -0.04329925775527954,
+        0.004724173340946436,
+        0.09160903841257095,
+        -0.08449148386716843,
+        0.005783753003925085,
+        0.021271761506795883,
+        -0.06440234184265137,
+        0.008501986041665077,
+        -0.02779732272028923,
+        -0.032642122358083725,
+        -0.0029653608798980713,
+        0.021338066086173058,
+        0.011695065535604954,
+        -0.022838711738586426,
+        -0.0142040541395545,
+        -0.06643150746822357,
+        -0.06576791405677795,
+        -0.018785258755087852,
+        0.030823659151792526,
+        -0.08544006198644638,
+        -0.03407294675707817,
+        0.0684797614812851,
+        0.04477529227733612,
+        0.045962557196617126,
+        0.027440108358860016,
+        -0.022316332906484604,
+        0.016467172652482986,
+        -0.04499416798353195,
+        -0.00883560162037611,
+        0.01083264872431755,
+        -0.10806258767843246,
+        0.002612797077745199,
+        -0.03342720866203308,
+        -0.008453301154077053,
+        -0.05140266567468643,
+        -0.0013086849357932806,
+        -0.03941883146762848,
+        -0.0068059805780649185,
+        -0.07228642702102661,
+        -0.019965054467320442,
+        0.007035892456769943,
+        -0.05361190438270569,
+        -0.02615531161427498,
+        -0.06319645047187805,
+        0.06460276246070862,
+        0.004736855626106262,
+        0.035135917365550995,
+        0.10783607512712479,
+        0.007846757769584656,
+        0.08405065536499023,
+        -0.00517452834174037,
+        0.07154573500156403,
+        -0.005328764207661152,
+        0.04397965222597122,
+        -0.04240649938583374,
+        0.1043972447514534,
+        0.04800933226943016,
+        -3.325632746964402e-08,
+        -0.043110236525535583,
+        -0.015353675000369549,
+        0.008764717727899551,
+        -0.015109794214367867,
+        0.008087036199867725,
+        0.05011719837784767,
+        0.010700961574912071,
+        -0.008058248087763786,
+        0.026135781779885292,
+        -0.02183457463979721,
+        0.004913691431283951,
+        0.1127309799194336,
+        -0.059874527156353,
+        0.09602877497673035,
+        0.0596250481903553,
+        0.027241211384534836,
+        -0.007831860333681107,
+        0.06950248777866364,
+        -0.045933157205581665,
+        -0.008454421535134315,
+        0.06032882630825043,
+        0.0771031305193901,
+        -0.020992152392864227,
+        -0.10383620858192444,
+        -0.07062658667564392,
+        -0.03560563921928406,
+        0.029097069054841995,
+        0.10846195369958878,
+        0.05961106717586517,
+        0.030661052092909813,
+        0.006372182630002499,
+        -0.008467881940305233,
+        -0.012513894587755203,
+        0.01409483328461647,
+        0.058679431676864624,
+        -0.005676578264683485,
+        0.026209168136119843,
+        -0.0009690865408629179,
+        -0.0040487381629645824,
+        0.050566166639328,
+        -0.0008806318510323763,
+        0.0477861724793911,
+        -0.0039258962497115135,
+        0.02115619368851185,
+        -0.04100678116083145,
+        0.07744930684566498,
+        -0.035839054733514786,
+        -0.05152856558561325,
+        -0.01601073145866394,
+        0.03765885904431343,
+        -0.052062638103961945,
+        -0.0233811903744936,
+        -0.051847733557224274,
+        0.04684998840093613,
+        0.07787710428237915,
+        0.02476254664361477,
+        0.034839361906051636,
+        0.01963791996240616,
+        0.05861407145857811,
+        0.0188685841858387,
+        0.0558183491230011,
+        0.009890039451420307,
+        0.03106963448226452,
+        -0.012019266374409199
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 0.8765,
+        "min_cosine_similarity": 0.8765,
+        "max_cosine_similarity": 0.8765,
+        "recipe_hash_consistency": 0.5,
+        "taxonomy_consistency": 0.5,
+        "embedding_cohesion": 0.8765,
+        "hdbscan_mean_probability": 0.0
+      }
+    }
+  ],
+  "brand_insights": {
+    "Back Market": {
+      "brand": "Back Market",
+      "total_ads": 1,
+      "creative_strategies": [],
+      "top_frameworks": [
+        "Comparison"
+      ],
+      "top_hooks": [
+        "Offer"
+      ],
+      "top_psychology": [
+        "Identity",
+        "Relief"
+      ],
+      "top_emotions": [
+        "Confidence"
+      ],
+      "top_visual_styles": [
+        "Studio",
+        "Product Close-up"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Comparison"
+      ],
+      "dominant_psychology": [
+        "Identity",
+        "Relief"
+      ],
+      "dominant_emotions": [
+        "Confidence"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    },
+    "Samsung": {
+      "brand": "Samsung",
+      "total_ads": 7,
+      "creative_strategies": [
+        {
+          "name": "Excite and Solve",
+          "ads": 2,
+          "percentage": 28.6
+        },
+        {
+          "name": "Uncategorized",
+          "ads": 1,
+          "percentage": 14.3
+        }
+      ],
+      "top_frameworks": [
+        "Feature Demonstration",
+        "Lifestyle → Product"
+      ],
+      "top_hooks": [
+        "Lifestyle Situation",
+        "Feature Reveal"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Innovation",
+        "Identity",
+        "Aspiration",
+        "Curiosity"
+      ],
+      "top_emotions": [
+        "Excitement",
+        "Inspiration",
+        "Joy",
+        "Trust"
+      ],
+      "top_visual_styles": [
+        "Lifestyle",
+        "Product Close-up",
+        "Cinematic",
+        "Studio",
+        "POV"
+      ],
+      "top_cta": [
+        "Learn More",
+        "Shop Now",
+        "Watch More"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+      ],
+      "recommended_strategy": "Excite and Solve",
+      "brand_similarity_score": 0.9225,
+      "dominant_hooks": [
+        "Lifestyle Situation",
+        "Feature Reveal"
+      ],
+      "dominant_frameworks": [
+        "Feature Demonstration",
+        "Lifestyle → Product"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Innovation",
+        "Identity",
+        "Aspiration",
+        "Curiosity"
+      ],
+      "dominant_emotions": [
+        "Excitement",
+        "Inspiration",
+        "Joy",
+        "Trust"
+      ],
+      "dominant_cta": [
+        "Learn More",
+        "Shop Now",
+        "Watch More"
+      ]
+    },
+    "Themepack You Like": {
+      "brand": "Themepack You Like",
+      "total_ads": 1,
+      "creative_strategies": [
+        {
+          "name": "Uncategorized",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "top_frameworks": [
+        "Feature Demonstration"
+      ],
+      "top_hooks": [
+        "Feature Reveal"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Novelty",
+        "Identity"
+      ],
+      "top_emotions": [
+        "Excitement"
+      ],
+      "top_visual_styles": [
+        "Screen Recording",
+        "Animation"
+      ],
+      "top_cta": [
+        "Download"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD"
+      ],
+      "recommended_strategy": "Uncategorized",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Feature Reveal"
+      ],
+      "dominant_frameworks": [
+        "Feature Demonstration"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Novelty",
+        "Identity"
+      ],
+      "dominant_emotions": [
+        "Excitement"
+      ],
+      "dominant_cta": [
+        "Download"
+      ]
+    },
+    "Studio Luxco": {
+      "brand": "Studio Luxco",
+      "total_ads": 1,
+      "creative_strategies": [],
+      "top_frameworks": [
+        "Feature Demonstration"
+      ],
+      "top_hooks": [
+        "Feature Reveal"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Curiosity",
+        "Novelty"
+      ],
+      "top_emotions": [
+        "Curiosity"
+      ],
+      "top_visual_styles": [
+        "Lifestyle",
+        "Product Close-up"
+      ],
+      "top_cta": [
+        "Visit Instagram profile"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM"
+      ],
+      "recommended_strategy": "",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Feature Reveal"
+      ],
+      "dominant_frameworks": [
+        "Feature Demonstration"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Curiosity",
+        "Novelty"
+      ],
+      "dominant_emotions": [
+        "Curiosity"
+      ],
+      "dominant_cta": [
+        "Visit Instagram profile"
+      ]
+    },
+    "Shopee": {
+      "brand": "Shopee",
+      "total_ads": 1,
+      "creative_strategies": [],
+      "top_frameworks": [
+        "Product Showcase"
+      ],
+      "top_hooks": [
+        "Offer"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Save Money",
+        "Urgency"
+      ],
+      "top_emotions": [
+        "Excitement"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Studio"
+      ],
+      "top_cta": [
+        "Download"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD"
+      ],
+      "recommended_strategy": "",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Product Showcase"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Save Money",
+        "Urgency"
+      ],
+      "dominant_emotions": [
+        "Excitement"
+      ],
+      "dominant_cta": [
+        "Download"
+      ]
+    },
+    "Ackermans": {
+      "brand": "Ackermans",
+      "total_ads": 1,
+      "creative_strategies": [
+        {
+          "name": "Excite and Solve",
+          "ads": 1,
+          "percentage": 100.0
+        }
+      ],
+      "top_frameworks": [
+        "Product Showcase"
+      ],
+      "top_hooks": [
+        "Offer"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Status",
+        "Achievement"
+      ],
+      "top_emotions": [
+        "Desire"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Studio"
+      ],
+      "top_cta": [
+        "Learn More"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE"
+      ],
+      "recommended_strategy": "Excite and Solve",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Product Showcase"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Status",
+        "Achievement"
+      ],
+      "dominant_emotions": [
+        "Desire"
+      ],
+      "dominant_cta": [
+        "Learn More"
+      ]
+    },
+    "Rezoni": {
+      "brand": "Rezoni",
+      "total_ads": 1,
+      "creative_strategies": [],
+      "top_frameworks": [
+        "Problem → Solution"
+      ],
+      "top_hooks": [
+        "Pain Point"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Status",
+        "Trust",
+        "Relief"
+      ],
+      "top_emotions": [
+        "Relief"
+      ],
+      "top_visual_styles": [
+        "Product Close-up",
+        "Studio",
+        "Text Overlay"
+      ],
+      "top_cta": [
+        "Shop Now"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "",
+      "brand_similarity_score": 1.0,
+      "dominant_hooks": [
+        "Pain Point"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Status",
+        "Trust",
+        "Relief"
+      ],
+      "dominant_emotions": [
+        "Relief"
+      ],
+      "dominant_cta": [
+        "Shop Now"
+      ]
+    }
+  },
+  "multi_brand_insights": {
+    "total_ads": 13,
+    "brands": [
+      "Ackermans",
+      "Back Market",
+      "Rezoni",
+      "Samsung",
+      "Shopee",
+      "Studio Luxco",
+      "Themepack You Like"
+    ],
+    "creative_strategy_distribution": [
+      {
+        "name": "Excite and Solve",
+        "ads": 11,
+        "percentage": 84.6
+      },
+      {
+        "name": "Uncategorized",
+        "ads": 2,
+        "percentage": 15.4
+      }
+    ],
+    "shared_strategies": [
+      {
+        "strategy_name": "Excite and Solve",
+        "brands": [
+          "Ackermans",
+          "Back Market",
+          "Rezoni",
+          "Samsung",
+          "Shopee",
+          "Studio Luxco"
+        ],
+        "total_ads": 11
+      },
+      {
+        "strategy_name": "Uncategorized",
+        "brands": [
+          "Samsung",
+          "Themepack You Like"
+        ],
+        "total_ads": 2
+      }
+    ],
+    "unique_brand_strategies": {
+      "Ackermans": [],
+      "Back Market": [],
+      "Rezoni": [],
+      "Samsung": [],
+      "Shopee": [],
+      "Studio Luxco": [],
+      "Themepack You Like": []
+    },
+    "dominant_psychology": [
+      "Convenience",
+      "Identity",
+      "Innovation",
+      "Curiosity",
+      "Status"
+    ],
+    "dominant_hooks": [
+      "Feature Reveal",
+      "Lifestyle Situation",
+      "Offer",
+      "Pain Point"
+    ],
+    "dominant_frameworks": [
+      "Feature Demonstration",
+      "Lifestyle → Product",
+      "Product Showcase",
+      "Comparison",
+      "Problem → Solution"
+    ],
+    "dominant_cta": [
+      "Learn More",
+      "Shop Now",
+      "Download",
+      "Visit Instagram profile",
+      "Watch More"
+    ],
+    "dominant_recipe": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+    "cross_brand_similarity": 0.9094,
+    "creative_overlap_matrix": {
+      "Ackermans": {
+        "Ackermans": 1.0,
+        "Back Market": 0.9051,
+        "Rezoni": 0.9273,
+        "Samsung": 0.929,
+        "Shopee": 0.9434,
+        "Studio Luxco": 0.9299,
+        "Themepack You Like": 0.895
+      },
+      "Back Market": {
+        "Ackermans": 0.9051,
+        "Back Market": 1.0,
+        "Rezoni": 0.9481,
+        "Samsung": 0.8737,
+        "Shopee": 0.9374,
+        "Studio Luxco": 0.8404,
+        "Themepack You Like": 0.8775
+      },
+      "Rezoni": {
+        "Ackermans": 0.9273,
+        "Back Market": 0.9481,
+        "Rezoni": 1.0,
+        "Samsung": 0.896,
+        "Shopee": 0.9571,
+        "Studio Luxco": 0.8737,
+        "Themepack You Like": 0.8978
+      },
+      "Samsung": {
+        "Ackermans": 0.929,
+        "Back Market": 0.8737,
+        "Rezoni": 0.896,
+        "Samsung": 0.9225,
+        "Shopee": 0.9013,
+        "Studio Luxco": 0.925,
+        "Themepack You Like": 0.8916
+      },
+      "Shopee": {
+        "Ackermans": 0.9434,
+        "Back Market": 0.9374,
+        "Rezoni": 0.9571,
+        "Samsung": 0.9013,
+        "Shopee": 1.0,
+        "Studio Luxco": 0.887,
+        "Themepack You Like": 0.9271
+      },
+      "Studio Luxco": {
+        "Ackermans": 0.9299,
+        "Back Market": 0.8404,
+        "Rezoni": 0.8737,
+        "Samsung": 0.925,
+        "Shopee": 0.887,
+        "Studio Luxco": 1.0,
+        "Themepack You Like": 0.8941
+      },
+      "Themepack You Like": {
+        "Ackermans": 0.895,
+        "Back Market": 0.8775,
+        "Rezoni": 0.8978,
+        "Samsung": 0.8916,
+        "Shopee": 0.9271,
+        "Studio Luxco": 0.8941,
+        "Themepack You Like": 1.0
+      }
+    }
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Excite and Solve",
+    "executive_summary": "The dataset reveals that the most effective advertising patterns focus on exciting audiences with innovation while solving their needs. By leveraging psychological triggers like convenience and identity, marketers can drive engagement and action through confidence-building strategies.",
+    "dominant_strategy": "Excite and Solve",
+    "recommended_recipe": {
+      "hook": "Offer",
+      "framework": "Comparison",
+      "visual_style": "Studio",
+      "psychology": [
+        "Identity",
+        "Convenience",
+        "Innovation"
+      ],
+      "emotion": "Confidence",
+      "cta": "Shop Now"
+    },
+    "recommended_hooks": [
+      "Feature Reveal",
+      "Lifestyle Situation",
+      "Offer",
+      "Pain Point"
+    ],
+    "recommended_frameworks": [
+      "Feature Demonstration",
+      "Lifestyle → Product",
+      "Product Showcase",
+      "Comparison",
+      "Problem → Solution"
+    ],
+    "recommended_psychology": [
+      "Convenience",
+      "Identity",
+      "Innovation",
+      "Curiosity",
+      "Status"
+    ],
+    "recommended_visual_style": [
+      "Lifestyle",
+      "Product Close-up",
+      "Studio",
+      "Animation",
+      "Screen Recording"
+    ],
+    "recommended_cta": "Shop Now",
+    "creative_guidelines": [
+      "Start with a compelling hook that highlights an offer or solves a pain point.",
+      "Use a comparison framework to demonstrate the superiority of the product or solution.",
+      "Focus on visual styles that emphasize the product in a clean, studio setting or relatable lifestyle context.",
+      "Leverage psychological triggers like convenience and identity to align the product with the audience’s needs and aspirations.",
+      "Build confidence by showcasing innovation and providing proof through statistics or testimonials.",
+      "End with a strong, action-oriented CTA like 'Shop Now' to drive conversions."
+    ],
+    "copy_this_strategy": "Begin with an offer or feature reveal that immediately grabs attention. Use a comparison framework to highlight how the product solves a problem better than alternatives. Pair this with a studio-style visual that showcases the product in detail. Incorporate psychological triggers like convenience and identity to resonate with the audience. Build confidence by emphasizing innovation and backing claims with proof. Conclude with a clear and direct CTA such as 'Shop Now' to prompt immediate action.",
+    "avoid_patterns": [
+      "Overly abstract or vague hooks that fail to connect with the audience.",
+      "Frameworks that lack a clear problem-solution narrative.",
+      "Visual styles that are cluttered or fail to highlight the product effectively.",
+      "CTAs that are passive or lack urgency."
+    ],
+    "marketing_recommendations": [
+      "Prioritize hooks that directly address audience pain points or offer a compelling benefit.",
+      "Use comparison frameworks to differentiate your product and highlight its unique advantages.",
+      "Invest in clean, professional visuals that showcase the product in a relatable or aspirational context.",
+      "Leverage psychological triggers like convenience and identity to create emotional resonance with your audience.",
+      "Ensure your CTA is action-oriented and clearly directs the audience toward the desired next step."
+    ]
+  },
+  "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning.",
+  "similarity_graph": {
+    "10037136853032294": [
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.9487,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.9481,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.9374,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9051,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.8784,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.8775,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.8731,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.868,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.8592,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "Samsung",
+        "similarity_score": 0.8463,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1083087300289055": [
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.9833,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9536,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.9499,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.9334,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9321,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "Samsung",
+        "similarity_score": 0.9284,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.902,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.8858,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.8845,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.8797,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1093019936311495": [
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.9271,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.9226,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9197,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.9109,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9065,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.895,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.8941,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "Back Market",
+        "similarity_score": 0.8775,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "Samsung",
+        "similarity_score": 0.8765,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1176487517475714": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9554,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.9334,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.932,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9317,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.9295,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "Samsung",
+        "similarity_score": 0.8951,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.8941,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.887,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1259377542831835": [
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.9628,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.9571,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9434,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "Back Market",
+        "similarity_score": 0.9374,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.9271,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9173,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9138,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.8913,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.887,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.8858,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1380088743611820": [
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.9833,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9417,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.9345,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9312,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "Samsung",
+        "similarity_score": 0.9306,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.9295,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.8953,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.8949,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.894,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.8913,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1386615955388344": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.968,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.9434,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.9402,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.9321,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.9312,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.9294,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.9273,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9265,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "Back Market",
+        "similarity_score": 0.9051,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "1572710767104487": [
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.9306,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.9284,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.923,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9161,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.8996,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.8951,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.8765,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.8759,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.8685,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.8674,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "2372156193300275": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9455,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.9356,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.9317,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9265,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.9197,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.9173,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "Samsung",
+        "similarity_score": 0.9161,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.9125,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.902,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.8989,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "2488012481627548": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9714,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.9499,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.9345,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.932,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9294,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1572710767104487",
+        "brand": "Samsung",
+        "similarity_score": 0.923,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9125,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.9109,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.8823,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.8698,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      }
+    ],
+    "2886834131678977": [
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.9628,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.9572,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "Back Market",
+        "similarity_score": 0.9487,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9402,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9356,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.9226,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.8949,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.8823,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "801522032212185": [
+      {
+        "ad_id": "2488012481627548",
+        "brand": "Samsung",
+        "similarity_score": 0.9714,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.968,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.9554,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.9536,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.9455,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.9417,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.9299,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.9138,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.9065,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "867539832390652",
+        "brand": "Rezoni",
+        "similarity_score": 0.9028,
+        "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "867539832390652": [
+      {
+        "ad_id": "2886834131678977",
+        "brand": "Samsung",
+        "similarity_score": 0.9572,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1259377542831835",
+        "brand": "Shopee",
+        "similarity_score": 0.9571,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "10037136853032294",
+        "brand": "Back Market",
+        "similarity_score": 0.9481,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1386615955388344",
+        "brand": "Ackermans",
+        "similarity_score": 0.9273,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "similarity_score": 0.9028,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2372156193300275",
+        "brand": "Samsung",
+        "similarity_score": 0.8989,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1093019936311495",
+        "brand": "Themepack You Like",
+        "similarity_score": 0.8978,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1093019936311495\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1380088743611820",
+        "brand": "Samsung",
+        "similarity_score": 0.8953,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1083087300289055",
+        "brand": "Samsung",
+        "similarity_score": 0.8845,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1176487517475714",
+        "brand": "Studio Luxco",
+        "similarity_score": 0.8737,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ]
+  },
+  "dashboard": {
+    "analysis_id": "fa9b5258-d9bb-4875-b91d-eaf4f12d3593",
+    "generated_at": "2026-07-20T19:20:53.123683+00:00",
+    "overview": {
+      "total_ads": 13,
+      "brands_analyzed": [
+        "samsung"
+      ],
+      "total_strategies_discovered": 1,
+      "top_strategy": "Excite and Solve",
+      "top_strategy_percentage": 84.6,
+      "cross_brand_similarity": 0.9094,
+      "noise_ads": 2,
+      "ads_with_embeddings": 13
+    },
+    "strategy_distribution": [
+      {
+        "name": "Excite and Solve",
+        "ads": 11,
+        "percentage": 84.6
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "cluster_0",
+        "strategy_name": "Excite and Solve",
+        "strategy_description": "This reusable marketing framework leverages a feature reveal and demonstration to excite audiences while addressing their needs. By showcasing innovation and convenience, it builds confidence and aligns with the consumer's identity, driving engagement and action.",
+        "copy_strategy": "Start with a compelling hook that teases the product's standout feature. Immediately highlight a relatable problem your audience faces, then present your product as the solution through a clear demonstration. Use proof points like statistics or testimonials to build trust, emphasize the benefits, and end with a strong call-to-action like 'Shop Now' to drive conversions.",
+        "when_to_use": "This strategy excels when launching a new product, promoting a unique feature, or targeting consumers who value innovation and convenience. It works well for campaigns focused on driving conversions or showcasing product superiority in competitive markets.",
+        "when_not_to_use": "Avoid using this approach for products or services that lack clear differentiation or innovation, as the strategy relies heavily on showcasing standout features. It may also be less effective for campaigns focused solely on long-term brand building.",
+        "ideal_business_types": [
+          "consumer electronics",
+          "home appliances",
+          "personal care products",
+          "fitness equipment",
+          "tech gadgets"
+        ],
+        "marketing_goal": "Conversion",
+        "number_of_ads": 11,
+        "frequency_percentage": 84.6,
+        "cluster_confidence": 0.5755,
+        "brands": [
+          "Ackermans",
+          "Back Market",
+          "Rezoni",
+          "Samsung",
+          "Shopee",
+          "Studio Luxco"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "801522032212185",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9795,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Innovation",
+                "Curiosity"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1386615955388344",
+            "brand": "Ackermans",
+            "similarity_to_centroid": 0.9774,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+            "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Convenience",
+                "Status",
+                "Achievement"
+              ],
+              "dominant_emotion": "Desire",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2886834131678977",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9676,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Innovation"
+              ],
+              "dominant_emotion": "Trust",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "801522032212185",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9795,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Innovation",
+                "Curiosity"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1386615955388344",
+            "brand": "Ackermans",
+            "similarity_to_centroid": 0.9774,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+            "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1386615955388344\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Convenience",
+                "Status",
+                "Achievement"
+              ],
+              "dominant_emotion": "Desire",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2886834131678977",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9676,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\Samsung\\ads\\2886834131678977\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Innovation"
+              ],
+              "dominant_emotion": "Trust",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1380088743611820",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9624,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Lifestyle → Product",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Identity",
+                "Status",
+                "Aspiration"
+              ],
+              "dominant_emotion": "Inspiration",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1259377542831835",
+            "brand": "Shopee",
+            "similarity_to_centroid": 0.9616,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+            "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\1259377542831835\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Product Showcase",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Convenience",
+                "Save Money",
+                "Urgency"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Download",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1083087300289055",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9613,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Lifestyle → Product",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Convenience",
+                "Innovation",
+                "Identity"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2372156193300275",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9584,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Curiosity",
+                "Innovation",
+                "Convenience"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Watch More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "867539832390652",
+            "brand": "Rezoni",
+            "similarity_to_centroid": 0.9564,
+            "recipe_hash": "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Pain Point",
+              "dominant_psychology": [
+                "Convenience",
+                "Status",
+                "Trust",
+                "Relief"
+              ],
+              "dominant_emotion": "Relief",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1176487517475714",
+            "brand": "Studio Luxco",
+            "similarity_to_centroid": 0.9564,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Curiosity",
+                "Novelty"
+              ],
+              "dominant_emotion": "Curiosity",
+              "dominant_cta": "Visit Instagram profile",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2488012481627548",
+            "brand": "Samsung",
+            "similarity_to_centroid": 0.9545,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Convenience",
+                "Identity",
+                "Aspiration"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "10037136853032294",
+            "brand": "Back Market",
+            "similarity_to_centroid": 0.9365,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+            "thumbnail": "d:\\BCT-Meta ads\\collector_agent\\storage\\brands\\samsung\\ads\\10037136853032294\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Comparison",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Identity",
+                "Relief"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Feature Demonstration",
+        "dominant_hook": "Feature Reveal",
+        "dominant_visual_style": [
+          "Product Close-up",
+          "Studio",
+          "Lifestyle"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Identity",
+          "Innovation"
+        ],
+        "dominant_emotion": "Excitement",
+        "dominant_cta": "Shop Now",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW": 1,
+          "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM": 1,
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD": 1,
+          "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE": 1,
+          "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE": 1,
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_TRUST|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+          "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW": 1
+        },
+        "dominant_features": [
+          "Comparison",
+          "Product Showcase",
+          "Statistics",
+          "Save Money"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Feature Demonstration",
+          "dominant_hook": "Feature Reveal",
+          "dominant_psychology": [
+            "Convenience",
+            "Identity",
+            "Innovation"
+          ],
+          "dominant_emotion": "Excitement",
+          "dominant_cta": "Shop Now",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.06643039733171463,
+          -0.012621399015188217,
+          0.011890736408531666,
+          -0.013746242970228195,
+          0.061753954738378525,
+          0.056950055062770844,
+          0.019407548010349274,
+          0.055831216275691986,
+          -0.047698795795440674,
+          -0.024247275665402412,
+          -0.0006529436795972288,
+          -0.043490294367074966,
+          -0.03264810889959335,
+          0.005498307291418314,
+          0.09614715725183487,
+          0.008438963443040848,
+          0.07272357493638992,
+          -0.0007959187496453524,
+          0.03468737378716469,
+          -0.02616291120648384,
+          -0.003975257743149996,
+          -0.025628255680203438,
+          0.03603699430823326,
+          0.11292126029729843,
+          -0.08054354041814804,
+          -0.007445366587489843,
+          -0.01606133207678795,
+          -0.01529399398714304,
+          0.016042476519942284,
+          -0.05860140547156334,
+          -0.009603212587535381,
+          0.14820212125778198,
+          0.03492509573698044,
+          -0.056521832942962646,
+          0.04120218753814697,
+          0.06145182624459267,
+          0.05322042480111122,
+          -0.029972732067108154,
+          -0.06926564127206802,
+          -0.04727316275238991,
+          -0.06560404598712921,
+          -0.09136781096458435,
+          -0.04828472062945366,
+          -0.035659100860357285,
+          0.12104804813861847,
+          -0.08810993283987045,
+          -0.0047495439648628235,
+          -0.039654508233070374,
+          0.0003434758691582829,
+          0.06073887646198273,
+          -0.04798088222742081,
+          -0.08835542947053909,
+          -0.07589957118034363,
+          -0.031172556802630424,
+          0.007941855117678642,
+          -0.04355067387223244,
+          0.02291831560432911,
+          -0.04809272661805153,
+          0.02417549304664135,
+          0.014044690877199173,
+          0.0008738241740502417,
+          -0.05643102899193764,
+          -0.05833456292748451,
+          0.0870230495929718,
+          0.02099526673555374,
+          -0.0383993498980999,
+          -0.058631833642721176,
+          0.0671829953789711,
+          0.016358695924282074,
+          -0.06166562810540199,
+          -0.0516357459127903,
+          -0.019768286496400833,
+          0.02878510393202305,
+          -0.009667938575148582,
+          0.016477450728416443,
+          0.0235395859926939,
+          0.02801516093313694,
+          -0.03436305746436119,
+          0.04013283550739288,
+          -0.007076726760715246,
+          0.017119072377681732,
+          0.007615328300744295,
+          -0.021885737776756287,
+          0.021278174594044685,
+          -0.003543890081346035,
+          0.009525331668555737,
+          -0.03817441314458847,
+          -0.06519029289484024,
+          -0.017768584191799164,
+          0.009866929613053799,
+          -0.06666242331266403,
+          -0.011012501083314419,
+          0.06685379147529602,
+          0.00981472060084343,
+          -0.052704691886901855,
+          -0.03637140616774559,
+          -0.04942088946700096,
+          -0.11339408904314041,
+          0.020228132605552673,
+          0.047400664538145065,
+          -0.07715621590614319,
+          -0.008645723573863506,
+          0.04329025372862816,
+          -0.0380503386259079,
+          -0.007948340848088264,
+          -0.01089203730225563,
+          -0.01414366066455841,
+          0.00806574709713459,
+          0.05625729262828827,
+          0.04618902504444122,
+          -0.0775243267416954,
+          -0.014408617280423641,
+          0.05264365300536156,
+          -0.06960368156433105,
+          0.08043835312128067,
+          0.016746534034609795,
+          -0.05064792558550835,
+          0.009294960647821426,
+          0.0820918083190918,
+          0.013609872199594975,
+          0.013315275311470032,
+          0.018694818019866943,
+          0.08144822716712952,
+          -0.027642948552966118,
+          -0.010709041729569435,
+          0.020869730040431023,
+          -0.024776387959718704,
+          4.559335571920681e-33,
+          0.033940400928258896,
+          0.040218956768512726,
+          0.014659088104963303,
+          0.12315454334020615,
+          0.04654431343078613,
+          -0.010029090568423271,
+          0.018757477402687073,
+          -0.009805352427065372,
+          -0.07186795026063919,
+          0.043098799884319305,
+          0.04070308431982994,
+          0.10988923907279968,
+          -0.056352805346250534,
+          0.15375283360481262,
+          0.058413635939359665,
+          -0.08494998514652252,
+          -0.0546845905482769,
+          0.0026122250128537416,
+          0.03161831200122833,
+          -0.03615681827068329,
+          -0.04618185758590698,
+          -0.03399185091257095,
+          0.02777077630162239,
+          0.03245854750275612,
+          0.08119084686040878,
+          0.033106427639722824,
+          0.05041620507836342,
+          0.017494671046733856,
+          -0.041374143213033676,
+          0.018842166289687157,
+          -0.03466029092669487,
+          -0.01754312589764595,
+          0.0575147308409214,
+          -0.03092147782444954,
+          -0.027336297556757927,
+          -0.06128181144595146,
+          -0.013329606503248215,
+          -0.16684436798095703,
+          0.031379200518131256,
+          0.052914515137672424,
+          -0.0863393247127533,
+          0.010259452275931835,
+          -0.005415729247033596,
+          0.028061367571353912,
+          0.0013896276941522956,
+          0.022885644808411598,
+          0.013798287138342857,
+          -0.016284633427858353,
+          0.04259251058101654,
+          0.07525728642940521,
+          -0.04150867462158203,
+          0.013314693234860897,
+          0.025996895506978035,
+          -0.04721886292099953,
+          -0.044441498816013336,
+          -0.08805081248283386,
+          -0.036257918924093246,
+          -0.07566961646080017,
+          0.0008662158506922424,
+          -0.03609509766101837,
+          -0.012313858605921268,
+          0.04343762621283531,
+          -0.023751504719257355,
+          -0.04488202929496765,
+          -0.11753255873918533,
+          0.02113424614071846,
+          0.016886139288544655,
+          -0.07795117050409317,
+          0.0484929196536541,
+          0.030637485906481743,
+          -0.07455141097307205,
+          0.017758585512638092,
+          0.00473002577200532,
+          -0.04536360874772072,
+          0.08192841708660126,
+          -0.09366204589605331,
+          -0.042581114917993546,
+          -0.03747671842575073,
+          0.04157416895031929,
+          0.024930136278271675,
+          0.017415737733244896,
+          -0.029371080920100212,
+          0.028086919337511063,
+          0.013070613145828247,
+          0.0008967932080850005,
+          -0.014797869138419628,
+          0.04541810601949692,
+          -0.0965106263756752,
+          -0.044123027473688126,
+          -0.032169416546821594,
+          -0.03750980272889137,
+          0.029747040942311287,
+          0.07409323006868362,
+          0.07553257048130035,
+          0.0629163458943367,
+          -4.521136780964757e-33,
+          -0.0030929839704185724,
+          -0.01578214205801487,
+          -0.015140632167458534,
+          0.010388094931840897,
+          0.11714589595794678,
+          -0.019947737455368042,
+          -0.0256215687841177,
+          -0.11243657767772675,
+          0.07853980362415314,
+          0.05348256975412369,
+          -0.04638984426856041,
+          -0.00891707744449377,
+          -0.04757867753505707,
+          0.025670506060123444,
+          0.00997950043529272,
+          -0.02188059873878956,
+          0.03946290165185928,
+          -0.07070168107748032,
+          0.01007122453302145,
+          -0.0006342797423712909,
+          0.01929837092757225,
+          0.05337062105536461,
+          -0.07693980634212494,
+          -0.03394363820552826,
+          -0.032380685210227966,
+          -0.03080202266573906,
+          -0.04315333440899849,
+          -0.010000189766287804,
+          0.05158992111682892,
+          -0.013741551898419857,
+          0.03311815485358238,
+          -0.05691058933734894,
+          -0.0060422662645578384,
+          0.05015045776963234,
+          -0.009498036466538906,
+          0.013993874192237854,
+          0.062058672308921814,
+          -0.038513995707035065,
+          -0.02132178656756878,
+          0.0044449707493186,
+          0.10441682487726212,
+          -0.09695501625537872,
+          0.0002691597619559616,
+          0.034421034157276154,
+          -0.07732410728931427,
+          0.023822415620088577,
+          -0.013780518434941769,
+          -0.03655204549431801,
+          0.013966941274702549,
+          0.013305635191500187,
+          -0.01312312576919794,
+          -0.0028256333898752928,
+          -0.021791698411107063,
+          -0.05466119199991226,
+          -0.06357428431510925,
+          9.08350630197674e-05,
+          0.03541703149676323,
+          -0.08777443319559097,
+          -0.030860085040330887,
+          0.06645692139863968,
+          0.07367896288633347,
+          0.05285651981830597,
+          0.024097351357340813,
+          -0.023828458040952682,
+          0.02090892195701599,
+          -0.03399106115102768,
+          0.0020151010248810053,
+          0.026039302349090576,
+          -0.09882401674985886,
+          -0.002389593981206417,
+          -0.04124384745955467,
+          0.006166421342641115,
+          -0.054391827434301376,
+          -0.01927899941802025,
+          -0.02781090699136257,
+          -0.004554881248623133,
+          -0.06997359544038773,
+          -0.026587797328829765,
+          0.0063009303994476795,
+          -0.051637306809425354,
+          -0.026888994500041008,
+          -0.06152787432074547,
+          0.06921115517616272,
+          -0.011517063714563847,
+          0.04883000627160072,
+          0.11172904819250107,
+          -0.0027667502872645855,
+          0.059807684272527695,
+          0.006803490221500397,
+          0.07103324681520462,
+          -0.021560177206993103,
+          0.03194146230816841,
+          -0.013754423707723618,
+          0.09299355000257492,
+          0.042791273444890976,
+          -3.4507152690821385e-08,
+          -0.017268357798457146,
+          -0.02961982972919941,
+          -0.015260156244039536,
+          -0.00236047082580626,
+          0.006308138370513916,
+          0.022395269945263863,
+          -0.02476891689002514,
+          0.014841773547232151,
+          0.031982745975255966,
+          0.01194592472165823,
+          0.022336633875966072,
+          0.1170465275645256,
+          -0.08438081294298172,
+          0.09013411402702332,
+          0.04236842691898346,
+          0.02928813546895981,
+          -0.025337912142276764,
+          0.06279212236404419,
+          -0.032473158091306686,
+          -0.012483381666243076,
+          0.0730796828866005,
+          0.09634684771299362,
+          -0.018694669008255005,
+          -0.07826505601406097,
+          -0.06849310547113419,
+          -0.02053498476743698,
+          0.021294154226779938,
+          0.11618366092443466,
+          0.039625152945518494,
+          0.03185028210282326,
+          0.029715629294514656,
+          0.00017384410602971911,
+          -0.024296171963214874,
+          0.012696117162704468,
+          0.05643044412136078,
+          -0.006997765973210335,
+          0.045256637036800385,
+          0.013708081096410751,
+          -0.025402963161468506,
+          0.059109460562467575,
+          0.00809165183454752,
+          0.03799862042069435,
+          -0.018210140988230705,
+          0.016285598278045654,
+          -0.02870696596801281,
+          0.08196032792329788,
+          -0.057385895401239395,
+          -0.05877222865819931,
+          -0.024415679275989532,
+          0.026389168575406075,
+          -0.05318332090973854,
+          -0.025146503001451492,
+          -0.04008578509092331,
+          0.032573066651821136,
+          0.06202614679932594,
+          0.022820336744189262,
+          0.0341743640601635,
+          -0.014886945486068726,
+          0.05626223236322403,
+          -0.010043296031653881,
+          0.05209711566567421,
+          -0.01837526075541973,
+          0.04801854118704796,
+          0.0022725819144397974
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 0.916,
+          "min_cosine_similarity": 0.8404,
+          "max_cosine_similarity": 0.9833,
+          "recipe_hash_consistency": 0.0909,
+          "taxonomy_consistency": 0.4091,
+          "embedding_cohesion": 0.916,
+          "hdbscan_mean_probability": 1.0
+        }
+      }
+    ],
+    "top_hooks": [
+      "Feature Reveal"
+    ],
+    "top_frameworks": [
+      "Feature Demonstration"
+    ],
+    "top_psychology": [
+      "Convenience",
+      "Identity",
+      "Innovation",
+      "Novelty"
+    ],
+    "top_cta": [
+      "Shop Now",
+      "Download"
+    ],
+    "top_emotions": [
+      "Excitement"
+    ],
+    "top_visual_styles": [
+      "Lifestyle",
+      "Product Close-up",
+      "Studio",
+      "Animation",
+      "Screen Recording"
+    ],
+    "brand_comparison": {
+      "Back Market": {
+        "brand": "Back Market",
+        "total_ads": 1,
+        "creative_strategies": [],
+        "top_frameworks": [
+          "Comparison"
+        ],
+        "top_hooks": [
+          "Offer"
+        ],
+        "top_psychology": [
+          "Identity",
+          "Relief"
+        ],
+        "top_emotions": [
+          "Confidence"
+        ],
+        "top_visual_styles": [
+          "Studio",
+          "Product Close-up"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Offer"
+        ],
+        "dominant_frameworks": [
+          "Comparison"
+        ],
+        "dominant_psychology": [
+          "Identity",
+          "Relief"
+        ],
+        "dominant_emotions": [
+          "Confidence"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      },
+      "Samsung": {
+        "brand": "Samsung",
+        "total_ads": 7,
+        "creative_strategies": [
+          {
+            "name": "Excite and Solve",
+            "ads": 2,
+            "percentage": 28.6
+          },
+          {
+            "name": "Uncategorized",
+            "ads": 1,
+            "percentage": 14.3
+          }
+        ],
+        "top_frameworks": [
+          "Feature Demonstration",
+          "Lifestyle → Product"
+        ],
+        "top_hooks": [
+          "Lifestyle Situation",
+          "Feature Reveal"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Innovation",
+          "Identity",
+          "Aspiration",
+          "Curiosity"
+        ],
+        "top_emotions": [
+          "Excitement",
+          "Inspiration",
+          "Joy",
+          "Trust"
+        ],
+        "top_visual_styles": [
+          "Lifestyle",
+          "Product Close-up",
+          "Cinematic",
+          "Studio",
+          "POV"
+        ],
+        "top_cta": [
+          "Learn More",
+          "Shop Now",
+          "Watch More"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_ANIMATION|PRODUCT_FEATURE_DEMO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_WATCH_MORE",
+          "HOOK_LIFESTYLE|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_DEMONSTRATION|CTA_LEARN_MORE"
+        ],
+        "recommended_strategy": "Excite and Solve",
+        "brand_similarity_score": 0.9225,
+        "dominant_hooks": [
+          "Lifestyle Situation",
+          "Feature Reveal"
+        ],
+        "dominant_frameworks": [
+          "Feature Demonstration",
+          "Lifestyle → Product"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Innovation",
+          "Identity",
+          "Aspiration",
+          "Curiosity"
+        ],
+        "dominant_emotions": [
+          "Excitement",
+          "Inspiration",
+          "Joy",
+          "Trust"
+        ],
+        "dominant_cta": [
+          "Learn More",
+          "Shop Now",
+          "Watch More"
+        ]
+      },
+      "Themepack You Like": {
+        "brand": "Themepack You Like",
+        "total_ads": 1,
+        "creative_strategies": [
+          {
+            "name": "Uncategorized",
+            "ads": 1,
+            "percentage": 100.0
+          }
+        ],
+        "top_frameworks": [
+          "Feature Demonstration"
+        ],
+        "top_hooks": [
+          "Feature Reveal"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Novelty",
+          "Identity"
+        ],
+        "top_emotions": [
+          "Excitement"
+        ],
+        "top_visual_styles": [
+          "Screen Recording",
+          "Animation"
+        ],
+        "top_cta": [
+          "Download"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_SCREEN_RECORDING|PRODUCT_DEMO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD"
+        ],
+        "recommended_strategy": "Uncategorized",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Feature Reveal"
+        ],
+        "dominant_frameworks": [
+          "Feature Demonstration"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Novelty",
+          "Identity"
+        ],
+        "dominant_emotions": [
+          "Excitement"
+        ],
+        "dominant_cta": [
+          "Download"
+        ]
+      },
+      "Studio Luxco": {
+        "brand": "Studio Luxco",
+        "total_ads": 1,
+        "creative_strategies": [],
+        "top_frameworks": [
+          "Feature Demonstration"
+        ],
+        "top_hooks": [
+          "Feature Reveal"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Curiosity",
+          "Novelty"
+        ],
+        "top_emotions": [
+          "Curiosity"
+        ],
+        "top_visual_styles": [
+          "Lifestyle",
+          "Product Close-up"
+        ],
+        "top_cta": [
+          "Visit Instagram profile"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CURIOSITY|PROOF_FEATURE_WALKTHROUGH|CTA_VISIT_INSTAGRAM"
+        ],
+        "recommended_strategy": "",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Feature Reveal"
+        ],
+        "dominant_frameworks": [
+          "Feature Demonstration"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Curiosity",
+          "Novelty"
+        ],
+        "dominant_emotions": [
+          "Curiosity"
+        ],
+        "dominant_cta": [
+          "Visit Instagram profile"
+        ]
+      },
+      "Shopee": {
+        "brand": "Shopee",
+        "total_ads": 1,
+        "creative_strategies": [],
+        "top_frameworks": [
+          "Product Showcase"
+        ],
+        "top_hooks": [
+          "Offer"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Save Money",
+          "Urgency"
+        ],
+        "top_emotions": [
+          "Excitement"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Studio"
+        ],
+        "top_cta": [
+          "Download"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSE_UP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD"
+        ],
+        "recommended_strategy": "",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Offer"
+        ],
+        "dominant_frameworks": [
+          "Product Showcase"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Save Money",
+          "Urgency"
+        ],
+        "dominant_emotions": [
+          "Excitement"
+        ],
+        "dominant_cta": [
+          "Download"
+        ]
+      },
+      "Ackermans": {
+        "brand": "Ackermans",
+        "total_ads": 1,
+        "creative_strategies": [
+          {
+            "name": "Excite and Solve",
+            "ads": 1,
+            "percentage": 100.0
+          }
+        ],
+        "top_frameworks": [
+          "Product Showcase"
+        ],
+        "top_hooks": [
+          "Offer"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Status",
+          "Achievement"
+        ],
+        "top_emotions": [
+          "Desire"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Studio"
+        ],
+        "top_cta": [
+          "Learn More"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_OFFER|FRAMEWORK_PRODUCT_SHOWCASE|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_DESIRE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE"
+        ],
+        "recommended_strategy": "Excite and Solve",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Offer"
+        ],
+        "dominant_frameworks": [
+          "Product Showcase"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Status",
+          "Achievement"
+        ],
+        "dominant_emotions": [
+          "Desire"
+        ],
+        "dominant_cta": [
+          "Learn More"
+        ]
+      },
+      "Rezoni": {
+        "brand": "Rezoni",
+        "total_ads": 1,
+        "creative_strategies": [],
+        "top_frameworks": [
+          "Problem → Solution"
+        ],
+        "top_hooks": [
+          "Pain Point"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Status",
+          "Trust",
+          "Relief"
+        ],
+        "top_emotions": [
+          "Relief"
+        ],
+        "top_visual_styles": [
+          "Product Close-up",
+          "Studio",
+          "Text Overlay"
+        ],
+        "top_cta": [
+          "Shop Now"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_PAIN_POINT|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_PRODUCT_CLOSEUP|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_DEMONSTRATION|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "",
+        "brand_similarity_score": 1.0,
+        "dominant_hooks": [
+          "Pain Point"
+        ],
+        "dominant_frameworks": [
+          "Problem → Solution"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Status",
+          "Trust",
+          "Relief"
+        ],
+        "dominant_emotions": [
+          "Relief"
+        ],
+        "dominant_cta": [
+          "Shop Now"
+        ]
+      }
+    },
+    "cross_brand_analysis": {
+      "total_ads": 13,
+      "brands": [
+        "Ackermans",
+        "Back Market",
+        "Rezoni",
+        "Samsung",
+        "Shopee",
+        "Studio Luxco",
+        "Themepack You Like"
+      ],
+      "creative_strategy_distribution": [
+        {
+          "name": "Excite and Solve",
+          "ads": 11,
+          "percentage": 84.6
+        },
+        {
+          "name": "Uncategorized",
+          "ads": 2,
+          "percentage": 15.4
+        }
+      ],
+      "shared_strategies": [
+        {
+          "strategy_name": "Excite and Solve",
+          "brands": [
+            "Ackermans",
+            "Back Market",
+            "Rezoni",
+            "Samsung",
+            "Shopee",
+            "Studio Luxco"
+          ],
+          "total_ads": 11
+        },
+        {
+          "strategy_name": "Uncategorized",
+          "brands": [
+            "Samsung",
+            "Themepack You Like"
+          ],
+          "total_ads": 2
+        }
+      ],
+      "unique_brand_strategies": {
+        "Ackermans": [],
+        "Back Market": [],
+        "Rezoni": [],
+        "Samsung": [],
+        "Shopee": [],
+        "Studio Luxco": [],
+        "Themepack You Like": []
+      },
+      "dominant_psychology": [
+        "Convenience",
+        "Identity",
+        "Innovation",
+        "Curiosity",
+        "Status"
+      ],
+      "dominant_hooks": [
+        "Feature Reveal",
+        "Lifestyle Situation",
+        "Offer",
+        "Pain Point"
+      ],
+      "dominant_frameworks": [
+        "Feature Demonstration",
+        "Lifestyle → Product",
+        "Product Showcase",
+        "Comparison",
+        "Problem → Solution"
+      ],
+      "dominant_cta": [
+        "Learn More",
+        "Shop Now",
+        "Download",
+        "Visit Instagram profile",
+        "Watch More"
+      ],
+      "dominant_recipe": "HOOK_OFFER|FRAMEWORK_COMPARISON|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_IDENTITY|EMOTION_CONFIDENCE|PROOF_STATISTICS|CTA_SHOP_NOW",
+      "cross_brand_similarity": 0.9094,
+      "creative_overlap_matrix": {
+        "Ackermans": {
+          "Ackermans": 1.0,
+          "Back Market": 0.9051,
+          "Rezoni": 0.9273,
+          "Samsung": 0.929,
+          "Shopee": 0.9434,
+          "Studio Luxco": 0.9299,
+          "Themepack You Like": 0.895
+        },
+        "Back Market": {
+          "Ackermans": 0.9051,
+          "Back Market": 1.0,
+          "Rezoni": 0.9481,
+          "Samsung": 0.8737,
+          "Shopee": 0.9374,
+          "Studio Luxco": 0.8404,
+          "Themepack You Like": 0.8775
+        },
+        "Rezoni": {
+          "Ackermans": 0.9273,
+          "Back Market": 0.9481,
+          "Rezoni": 1.0,
+          "Samsung": 0.896,
+          "Shopee": 0.9571,
+          "Studio Luxco": 0.8737,
+          "Themepack You Like": 0.8978
+        },
+        "Samsung": {
+          "Ackermans": 0.929,
+          "Back Market": 0.8737,
+          "Rezoni": 0.896,
+          "Samsung": 0.9225,
+          "Shopee": 0.9013,
+          "Studio Luxco": 0.925,
+          "Themepack You Like": 0.8916
+        },
+        "Shopee": {
+          "Ackermans": 0.9434,
+          "Back Market": 0.9374,
+          "Rezoni": 0.9571,
+          "Samsung": 0.9013,
+          "Shopee": 1.0,
+          "Studio Luxco": 0.887,
+          "Themepack You Like": 0.9271
+        },
+        "Studio Luxco": {
+          "Ackermans": 0.9299,
+          "Back Market": 0.8404,
+          "Rezoni": 0.8737,
+          "Samsung": 0.925,
+          "Shopee": 0.887,
+          "Studio Luxco": 1.0,
+          "Themepack You Like": 0.8941
+        },
+        "Themepack You Like": {
+          "Ackermans": 0.895,
+          "Back Market": 0.8775,
+          "Rezoni": 0.8978,
+          "Samsung": 0.8916,
+          "Shopee": 0.9271,
+          "Studio Luxco": 0.8941,
+          "Themepack You Like": 1.0
+        }
+      }
+    },
+    "representative_ads": [
+      {
+        "ad_id": "801522032212185",
+        "brand": "Samsung",
+        "strategy_name": "Excite and Solve",
+        "similarity_to_centroid": 0.9795,
+        "thumbnail": "",
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "cluster_id": "cluster_0"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Excite and Solve",
+      "executive_summary": "The dataset reveals that the most effective advertising patterns focus on exciting audiences with innovation while solving their needs. By leveraging psychological triggers like convenience and identity, marketers can drive engagement and action through confidence-building strategies.",
+      "dominant_strategy": "Excite and Solve",
+      "recommended_recipe": {
+        "hook": "Offer",
+        "framework": "Comparison",
+        "visual_style": "Studio",
+        "psychology": [
+          "Identity",
+          "Convenience",
+          "Innovation"
+        ],
+        "emotion": "Confidence",
+        "cta": "Shop Now"
+      },
+      "recommended_hooks": [
+        "Feature Reveal",
+        "Lifestyle Situation",
+        "Offer",
+        "Pain Point"
+      ],
+      "recommended_frameworks": [
+        "Feature Demonstration",
+        "Lifestyle → Product",
+        "Product Showcase",
+        "Comparison",
+        "Problem → Solution"
+      ],
+      "recommended_psychology": [
+        "Convenience",
+        "Identity",
+        "Innovation",
+        "Curiosity",
+        "Status"
+      ],
+      "recommended_visual_style": [
+        "Lifestyle",
+        "Product Close-up",
+        "Studio",
+        "Animation",
+        "Screen Recording"
+      ],
+      "recommended_cta": "Shop Now",
+      "creative_guidelines": [
+        "Start with a compelling hook that highlights an offer or solves a pain point.",
+        "Use a comparison framework to demonstrate the superiority of the product or solution.",
+        "Focus on visual styles that emphasize the product in a clean, studio setting or relatable lifestyle context.",
+        "Leverage psychological triggers like convenience and identity to align the product with the audience’s needs and aspirations.",
+        "Build confidence by showcasing innovation and providing proof through statistics or testimonials.",
+        "End with a strong, action-oriented CTA like 'Shop Now' to drive conversions."
+      ],
+      "copy_this_strategy": "Begin with an offer or feature reveal that immediately grabs attention. Use a comparison framework to highlight how the product solves a problem better than alternatives. Pair this with a studio-style visual that showcases the product in detail. Incorporate psychological triggers like convenience and identity to resonate with the audience. Build confidence by emphasizing innovation and backing claims with proof. Conclude with a clear and direct CTA such as 'Shop Now' to prompt immediate action.",
+      "avoid_patterns": [
+        "Overly abstract or vague hooks that fail to connect with the audience.",
+        "Frameworks that lack a clear problem-solution narrative.",
+        "Visual styles that are cluttered or fail to highlight the product effectively.",
+        "CTAs that are passive or lack urgency."
+      ],
+      "marketing_recommendations": [
+        "Prioritize hooks that directly address audience pain points or offer a compelling benefit.",
+        "Use comparison frameworks to differentiate your product and highlight its unique advantages.",
+        "Invest in clean, professional visuals that showcase the product in a relatable or aspirational context.",
+        "Leverage psychological triggers like convenience and identity to create emotional resonance with your audience.",
+        "Ensure your CTA is action-oriented and clearly directs the audience toward the desired next step."
+      ]
+    },
+    "executive_summary": "The analysis identified multiple recurring creative strategies across the selected brands. Lifestyle integration and problem-solution frameworks appear most frequently. Convenience, identity, and transformation are the dominant psychological triggers. Brands consistently use soft Learn More CTAs with MOFU-stage content positioning."
+  },
+  "created_at": "2026-07-20T19:19:12.430813+00:00",
+  "completed_at": "2026-07-20T19:20:53.123683+00:00",
+  "error": null
+}

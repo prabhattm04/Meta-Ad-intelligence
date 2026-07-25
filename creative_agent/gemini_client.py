@@ -22,11 +22,11 @@ from PIL import Image
 
 logger = logging.getLogger("creative_agent.gemini_client")
 
-MAX_RETRIES = 3
-RETRY_DELAYS = [2, 4]  # seconds: attempt 1→2, 2→3
+MAX_RETRIES = 5
+RETRY_DELAYS = [5, 10, 20, 30]  # seconds: attempt 1→2, 2→3, 3→4, 4→5
 
 # These error strings indicate a permanent failure — no retry
-_PERMANENT_ERRORS = ("401", "403", "400", "PermissionDenied", "InvalidArgument", "API_KEY_INVALID")
+_PERMANENT_ERRORS = ("401", "403", "PermissionDenied", "API_KEY_INVALID")
 
 
 class GeminiClientError(Exception):
@@ -109,16 +109,17 @@ class GeminiClient:
             f"deployment={self._deployment} | endpoint={self._endpoint}"
         )
 
-    def call(self, images: List[Image.Image], prompt: str) -> str:
+    def call(self, images: List[Image.Image], prompt: str, validate_json: bool = True) -> str:
         """
         Send images and a prompt to Azure OpenAI GPT-4o.
 
         Args:
             images: One or more PIL.Image objects.
             prompt: Instruction string.
+            validate_json: If True, validates response is valid JSON before returning.
 
         Returns:
-            A valid JSON string.
+            String response (JSON string or raw text).
 
         Raises:
             GeminiClientError: On permanent error or exhausted retries.
@@ -146,15 +147,16 @@ class GeminiClient:
                 response = self._client.chat.completions.create(
                     model=self._deployment,
                     messages=[{"role": "user", "content": content}],
-                    response_format={"type": "json_object"},
+                    response_format={"type": "json_object"} if validate_json else None,
                     max_tokens=2048,
                     temperature=0.2,
                 )
 
                 raw = _strip_fences(response.choices[0].message.content or "")
 
-                # Validate JSON before returning
-                json.loads(raw)
+                # Validate JSON if expected
+                if validate_json:
+                    json.loads(raw)
 
                 usage = response.usage
                 in_tok  = usage.prompt_tokens if usage else "?"
@@ -163,6 +165,7 @@ class GeminiClient:
                     f"[GeminiClient] RESPONSE | status=ok | "
                     f"input_tokens={in_tok} | output_tokens={out_tok} | attempt={attempt}"
                 )
+                time.sleep(1.5)  # Throttling delay to protect rate limits
                 return raw
 
             except Exception as e:

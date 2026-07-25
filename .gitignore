@@ -3,6 +3,26 @@
 .env.local
 .env.*.local
 
+# Storage & Scraped Media (Images, Videos, Ads)
+storage/
+collector_agent/storage/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Logs & Temporary Test Files
+logs/
+collector_agent/logs/
+creative_agent/logs/
+*.log
+
+# Intelligence Engine Binary Vectors
+intelligence_engine/data/vectors/
+*.faiss
+*.pkl
+
 # Python
 __pycache__/
 *.py[cod]
@@ -23,3 +43,6 @@ build/
 # System
 .DS_Store
 Thumbs.db
+scratch_test_api_err.py
+
+

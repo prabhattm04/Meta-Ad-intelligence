@@ -1,0 +1,2076 @@
+{
+  "analysis_id": "012447a1-05ee-4762-abc7-49fcf2de3c99",
+  "status": "completed",
+  "brands_analyzed": [
+    "nothing"
+  ],
+  "total_ads": 5,
+  "ads_embedded": 5,
+  "ads_skipped": 0,
+  "skipped_reasons": {},
+  "clusters": [
+    {
+      "cluster_id": "cluster_0",
+      "strategy_name": "Feature Demonstration Curiosity Awareness Strategy",
+      "strategy_description": "This strategy effectively combines curiosity-driven hooks with feature demonstrations to inspire and engage audiences. By addressing specific problems and showcasing solutions through relatable visuals and emotional resonance, it builds trust and drives further exploration of the product or service.",
+      "copy_strategy": "• All ads open with a curiosity-driven hook to capture attention immediately.\n• Each ad demonstrates product features in a visually engaging and clear manner.\n• The ads focus on solving a specific problem or addressing a relatable pain point.\n• They use emotional triggers like inspiration, trust, and relief to connect with viewers.\n• The call-to-action consistently encourages further exploration, such as 'Watch More' or 'Learn More.'",
+      "when_to_use": "Start with a curiosity-driven hook that teases a unique feature or benefit without revealing too much upfront.\nClearly demonstrate the product's key features in action, using close-ups or animations to emphasize usability and value.\nIdentify a specific problem your target audience faces and position your product as the solution in a relatable context.\nIncorporate proof elements such as expert endorsements, testimonials, or visual evidence to build trust and credibility.\nEnd with a clear and compelling call-to-action that encourages further exploration, such as 'Watch More' or 'Learn More.'",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Consideration",
+      "marketing_report": {
+        "strategy_name": "Feature Demonstration Curiosity Awareness Strategy",
+        "executive_summary": "This strategy effectively combines curiosity-driven hooks with feature demonstrations to inspire and engage audiences. By addressing specific problems and showcasing solutions through relatable visuals and emotional resonance, it builds trust and drives further exploration of the product or service.",
+        "why_grouped_together": "• All ads open with a curiosity-driven hook to capture attention immediately.\n• Each ad demonstrates product features in a visually engaging and clear manner.\n• The ads focus on solving a specific problem or addressing a relatable pain point.\n• They use emotional triggers like inspiration, trust, and relief to connect with viewers.\n• The call-to-action consistently encourages further exploration, such as 'Watch More' or 'Learn More.'",
+        "visual_pattern": "The ads use a mix of studio shots, close-ups of the product, and lifestyle visuals to create a polished yet relatable aesthetic. Editing emphasizes clarity and flow, often using smooth transitions, zoom-ins, or animations to highlight key features. The visuals are clean and focused, ensuring the product remains the centerpiece.",
+        "storytelling_pattern": "The narrative follows a structured flow: HOOK → PROBLEM → SOLUTION → PROOF → BENEFIT → CTA. This ensures the audience is first intrigued, then presented with a relatable issue, followed by a clear solution, validated by proof, and finally motivated by tangible benefits to take action.",
+        "psychology": "The ads leverage curiosity to draw viewers in, trust to establish credibility, and relief to position the product as a solution to a problem. Inspiration is used to create an emotional connection, while convenience is highlighted to appeal to the audience's desire for simplicity and ease.",
+        "marketing_goal": "Consideration",
+        "how_to_replicate": [
+          "Start with a curiosity-driven hook that teases a unique feature or benefit without revealing too much upfront.",
+          "Clearly demonstrate the product's key features in action, using close-ups or animations to emphasize usability and value.",
+          "Identify a specific problem your target audience faces and position your product as the solution in a relatable context.",
+          "Incorporate proof elements such as expert endorsements, testimonials, or visual evidence to build trust and credibility.",
+          "End with a clear and compelling call-to-action that encourages further exploration, such as 'Watch More' or 'Learn More.'"
+        ]
+      },
+      "quality_metrics": {
+        "internal_cohesion": 0.717,
+        "cross_cluster_separation": 1.0,
+        "dominant_brand_percentage": 1.0,
+        "recipe_diversity": 1.0,
+        "visual_diversity": 1.6,
+        "narrative_similarity": 1.0,
+        "psychological_consistency": 0.4,
+        "strength_explanation": "This cluster is strong because: High semantic cohesion across ad copy & visual descriptions. Consistent storytelling pattern (100% share identical stage flow). Identical Call-To-Action strategy ('Watch More'). Unified creative framework ('Feature Demonstration'). Psychological motivators differ slightly across member ads."
+      },
+      "number_of_ads": 5,
+      "frequency_percentage": 100.0,
+      "cluster_confidence": 0.5168,
+      "brands": [
+        "nothing"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "1546118047021775",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.9008,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Relief"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1724043642064846",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.8791,
+          "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Humor",
+            "dominant_psychology": [
+              "Convenience",
+              "Humor",
+              "Relief"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2112830612874193",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.877,
+          "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Curiosity",
+            "dominant_psychology": [
+              "Curiosity",
+              "Achievement",
+              "Novelty"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Download",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "1546118047021775",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.9008,
+          "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Feature Reveal",
+            "dominant_psychology": [
+              "Convenience",
+              "Trust",
+              "Relief"
+            ],
+            "dominant_emotion": "Confidence",
+            "dominant_cta": "Learn More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1724043642064846",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.8791,
+          "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Humor",
+            "dominant_psychology": [
+              "Convenience",
+              "Humor",
+              "Relief"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "2112830612874193",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.877,
+          "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Feature Demonstration",
+            "dominant_hook": "Curiosity",
+            "dominant_psychology": [
+              "Curiosity",
+              "Achievement",
+              "Novelty"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Download",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "629251157856827",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.8722,
+          "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Educational",
+            "dominant_hook": "Curiosity",
+            "dominant_psychology": [
+              "Trust",
+              "Authority",
+              "Curiosity"
+            ],
+            "dominant_emotion": "Trust",
+            "dominant_cta": "Watch More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1229488578260955",
+          "brand": "nothing",
+          "similarity_to_centroid": 0.8686,
+          "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Emotional Journey",
+            "dominant_hook": "Bold Statement",
+            "dominant_psychology": [
+              "Inspiration",
+              "Aspiration",
+              "Identity"
+            ],
+            "dominant_emotion": "Inspiration",
+            "dominant_cta": "Watch More",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Feature Demonstration",
+      "dominant_hook": "Curiosity",
+      "dominant_visual_style": [
+        "Studio",
+        "Product Close-up",
+        "Lifestyle"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Trust",
+        "Relief"
+      ],
+      "dominant_emotion": "Inspiration",
+      "dominant_cta": "Watch More",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE": 1,
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+        "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW": 1,
+        "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD": 1,
+        "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE": 1
+      },
+      "dominant_features": [
+        "Emotional Journey",
+        "Bold Statement",
+        "Inspiration",
+        "No Product Visible"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Feature Demonstration",
+        "dominant_hook": "Curiosity",
+        "dominant_psychology": [
+          "Convenience",
+          "Trust",
+          "Relief"
+        ],
+        "dominant_emotion": "Inspiration",
+        "dominant_cta": "Watch More",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.026162898167967796,
+        0.024605242535471916,
+        -0.013622747734189034,
+        -0.004866818897426128,
+        0.0940941721200943,
+        0.0054403506219387054,
+        0.12108670175075531,
+        0.041466400027275085,
+        0.042311906814575195,
+        -0.053388893604278564,
+        0.004564288537949324,
+        0.00902806967496872,
+        -0.01872878149151802,
+        -0.03906283527612686,
+        0.0514172799885273,
+        -0.001773605472408235,
+        0.04442507401108742,
+        -0.019928595051169395,
+        0.006151183508336544,
+        0.015371586196124554,
+        0.016444774344563484,
+        0.01941954903304577,
+        0.023440197110176086,
+        0.037100501358509064,
+        -0.08327897638082504,
+        -0.04759189113974571,
+        -0.010549919679760933,
+        0.0418289490044117,
+        0.009437051601707935,
+        -0.02159116603434086,
+        0.037038519978523254,
+        0.025868818163871765,
+        0.10289247334003448,
+        -0.03842554986476898,
+        -0.005322136916220188,
+        0.019371792674064636,
+        -0.017961006611585617,
+        -0.003703176509588957,
+        -0.04099913313984871,
+        0.029606115072965622,
+        -0.019891299307346344,
+        -0.07471121847629547,
+        -0.026596125215291977,
+        -0.009889577515423298,
+        0.007642173208296299,
+        -0.04654017835855484,
+        -0.015081497840583324,
+        0.008286935277283192,
+        0.06210628151893616,
+        0.015517935156822205,
+        -0.10939470678567886,
+        -0.10314333438873291,
+        -0.03469209372997284,
+        -0.1153954267501831,
+        -0.030284995213150978,
+        0.0069418675266206264,
+        -0.007380012422800064,
+        -0.011298579163849354,
+        0.04296290501952171,
+        0.00863354466855526,
+        0.05567830801010132,
+        -0.027764787897467613,
+        -0.010436953976750374,
+        0.08394919335842133,
+        0.03289136290550232,
+        -0.031180743128061295,
+        -0.01084087509661913,
+        0.018166329711675644,
+        -0.05761551111936569,
+        -0.04259885102510452,
+        0.053930141031742096,
+        -0.026424596086144447,
+        -0.015791380777955055,
+        0.020570136606693268,
+        -0.017846954986453056,
+        0.010898543521761894,
+        -0.017397882416844368,
+        -0.03694554418325424,
+        0.03447817265987396,
+        0.011002594605088234,
+        0.06282348930835724,
+        -0.07848004251718521,
+        -0.07354813814163208,
+        0.001423469977453351,
+        -0.007377825677394867,
+        -0.020695650950074196,
+        0.025538116693496704,
+        -0.07870230078697205,
+        0.024202141910791397,
+        0.03269434720277786,
+        -0.09110261499881744,
+        0.019392363727092743,
+        -0.05290461704134941,
+        0.0038876421749591827,
+        -0.0693793073296547,
+        -0.04071330279111862,
+        -0.03991874307394028,
+        -0.07428734004497528,
+        -0.03472902625799179,
+        0.08627171814441681,
+        -0.0059600346721708775,
+        0.04796368628740311,
+        0.05209290236234665,
+        -0.026027867570519447,
+        -0.007674385793507099,
+        -0.07980569452047348,
+        -0.04998776316642761,
+        0.03999161720275879,
+        0.052522532641887665,
+        0.052427686750888824,
+        -0.07078103721141815,
+        -0.022226708009839058,
+        0.006406801752746105,
+        -0.035724736750125885,
+        0.07537593692541122,
+        0.026653772220015526,
+        -0.0620996430516243,
+        -0.016257604584097862,
+        0.057890117168426514,
+        -0.03818671777844429,
+        0.11937415599822998,
+        0.018602898344397545,
+        0.005162976216524839,
+        0.0031689293682575226,
+        0.05336375907063484,
+        -0.036732740700244904,
+        0.009896719828248024,
+        -2.3576537546137374e-33,
+        0.010954992845654488,
+        0.042397983372211456,
+        0.07310526072978973,
+        0.08344253897666931,
+        0.03437412902712822,
+        -0.021857619285583496,
+        -0.04058115556836128,
+        -0.041860535740852356,
+        -0.07496679574251175,
+        0.05409504845738411,
+        0.027855709195137024,
+        0.05374624580144882,
+        -0.00975368358194828,
+        0.14991480112075806,
+        0.005466284696012735,
+        -0.007264265324920416,
+        -0.08016456663608551,
+        -0.01736574061214924,
+        0.029827341437339783,
+        0.02632736600935459,
+        -0.020908236503601074,
+        -0.0005755983293056488,
+        -0.044860150665044785,
+        -0.0015581976622343063,
+        -0.058362267911434174,
+        -0.006554402410984039,
+        0.03328333795070648,
+        -0.00523237232118845,
+        -0.003348636208102107,
+        0.024897092953324318,
+        -0.06207190081477165,
+        0.0012903496390208602,
+        -0.05153771489858627,
+        -0.11142431199550629,
+        0.009547882713377476,
+        -0.018407022580504417,
+        -0.02560477890074253,
+        -0.08545954525470734,
+        0.048496078699827194,
+        0.01705600507557392,
+        -0.023964744061231613,
+        -0.01653878390789032,
+        -0.025665611028671265,
+        0.06053126975893974,
+        -0.011753054335713387,
+        0.1332387626171112,
+        0.02485545538365841,
+        0.001428317278623581,
+        -0.039714086800813675,
+        0.09345457702875137,
+        -0.0005070659099146724,
+        -0.01022349763661623,
+        0.023505132645368576,
+        0.01487102173268795,
+        -0.04308752715587616,
+        -0.03438291326165199,
+        -0.029196133837103844,
+        -0.05178699642419815,
+        -0.007728010416030884,
+        -0.09257449209690094,
+        0.012887020595371723,
+        -0.015402054414153099,
+        -0.019385790452361107,
+        0.0026107269804924726,
+        -0.051661260426044464,
+        0.06326864659786224,
+        0.08117033541202545,
+        -0.05843256041407585,
+        0.024531904608011246,
+        0.03843187913298607,
+        -0.0394626185297966,
+        -0.008047801442444324,
+        0.0018184005748480558,
+        -0.06598831713199615,
+        -0.07047079503536224,
+        0.014693188481032848,
+        -0.036144278943538666,
+        -0.005545285064727068,
+        0.12098969519138336,
+        0.01805567741394043,
+        0.03298812732100487,
+        -0.06976257264614105,
+        0.03346601128578186,
+        0.008017290383577347,
+        0.05725122615695,
+        -0.010511997155845165,
+        -0.011274313554167747,
+        -0.09547252953052521,
+        -0.046364787966012955,
+        0.05321851372718811,
+        -0.014133244752883911,
+        0.031510528177022934,
+        -0.015470141544938087,
+        0.09303555637598038,
+        -0.009987552650272846,
+        3.2816411249262633e-34,
+        -0.016203397884964943,
+        -0.0011479199165478349,
+        -0.03440745919942856,
+        0.042243678122758865,
+        0.014552688226103783,
+        0.009265786036849022,
+        -0.022350948303937912,
+        0.0200347900390625,
+        0.05729668214917183,
+        0.061516255140304565,
+        -0.03619558364152908,
+        -0.01632997766137123,
+        -0.0002234086423413828,
+        0.02713995799422264,
+        0.027259251102805138,
+        -0.025663325563073158,
+        0.0820726752281189,
+        -0.013468104414641857,
+        -0.052698977291584015,
+        -0.014923414215445518,
+        0.06259045749902725,
+        0.04647255316376686,
+        -0.030445057898759842,
+        -0.02604854106903076,
+        -0.023187387734651566,
+        0.0036015876103192568,
+        0.04516956955194473,
+        0.021771341562271118,
+        0.020255830138921738,
+        -0.019757380709052086,
+        0.02313709445297718,
+        -0.062290143221616745,
+        0.0007974602049216628,
+        0.02631637454032898,
+        0.011611679568886757,
+        0.07436686754226685,
+        0.0839950293302536,
+        -0.08092591911554337,
+        -0.01640881411731243,
+        0.02710387483239174,
+        -0.028345322236418724,
+        -0.0521775558590889,
+        -0.03367245942354202,
+        -0.020218610763549805,
+        -0.02347140945494175,
+        0.015566734597086906,
+        0.040575552731752396,
+        -0.03902502730488777,
+        -0.028878461569547653,
+        0.04267632216215134,
+        0.01094080787152052,
+        0.043913621455430984,
+        0.019285112619400024,
+        -0.013026970438659191,
+        -0.06881300359964371,
+        -0.060117412358522415,
+        -0.061045557260513306,
+        0.0077286078594625,
+        0.035073913633823395,
+        0.03120998479425907,
+        0.01946275867521763,
+        0.03949993848800659,
+        -0.06437664479017258,
+        -0.06773048639297485,
+        -0.04102960601449013,
+        -0.019885780289769173,
+        0.04378275200724602,
+        0.0047510238364338875,
+        -0.07372118532657623,
+        0.000468546524643898,
+        0.06445242464542389,
+        0.004667412489652634,
+        -0.05062120407819748,
+        -0.0573604591190815,
+        -0.08624161034822464,
+        -0.016169939190149307,
+        0.0162337739020586,
+        -0.0015656861942261457,
+        -0.026393434032797813,
+        -0.02963489666581154,
+        -0.014617333188652992,
+        -0.028521250933408737,
+        0.062426935881376266,
+        0.017334317788481712,
+        -0.009242698550224304,
+        0.0640592873096466,
+        -0.060323454439640045,
+        0.07850078493356705,
+        -0.06419510394334793,
+        0.0558106005191803,
+        0.020128564909100533,
+        0.04785541445016861,
+        -0.0605715736746788,
+        0.07195434719324112,
+        -0.0015626124804839492,
+        -4.450881974094045e-08,
+        -0.011025854386389256,
+        -0.0013937025796622038,
+        0.026406869292259216,
+        -0.011498312465846539,
+        0.06275059282779694,
+        0.005148653872311115,
+        0.013005887158215046,
+        -0.0513288676738739,
+        -0.0070573328994214535,
+        -0.02402638830244541,
+        0.037446003407239914,
+        0.0472874641418457,
+        -0.03544013947248459,
+        0.07979975640773773,
+        0.005858841352164745,
+        0.01674133911728859,
+        -0.05439965799450874,
+        0.014968265779316425,
+        -0.019133929163217545,
+        0.00695383083075285,
+        0.05041349679231644,
+        0.025088418275117874,
+        0.04503080993890762,
+        -0.07380815595388412,
+        -0.05708581209182739,
+        -0.0029493647161871195,
+        0.008355282247066498,
+        0.010404454544186592,
+        0.029196536168456078,
+        -0.023481348529458046,
+        -0.023136863484978676,
+        0.0428646057844162,
+        -0.04015620797872543,
+        0.019713323563337326,
+        -0.023810207843780518,
+        -0.012224212288856506,
+        -0.013330680318176746,
+        -0.03640492632985115,
+        0.03705156594514847,
+        -0.017103208228945732,
+        -0.04867463931441307,
+        0.001103790826164186,
+        0.04724334925413132,
+        0.03295063599944115,
+        -0.057074058800935745,
+        0.07397770136594772,
+        0.0007258750265464187,
+        -0.043176956474781036,
+        -0.0060793752782046795,
+        0.07545885443687439,
+        -0.08198627829551697,
+        -0.04822477698326111,
+        0.017124604433774948,
+        0.04528944939374924,
+        0.05203400179743767,
+        -0.014739160425961018,
+        -0.04185750335454941,
+        0.045677728950977325,
+        -0.00018694400205276906,
+        0.08488842099905014,
+        0.08004133403301239,
+        0.016508255153894424,
+        -0.019501211121678352,
+        0.011975159868597984
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 0.717,
+        "min_cosine_similarity": 0.676,
+        "max_cosine_similarity": 0.7591,
+        "recipe_hash_consistency": 0.2,
+        "taxonomy_consistency": 0.35,
+        "embedding_cohesion": 0.717,
+        "hdbscan_mean_probability": 1.0
+      }
+    }
+  ],
+  "brand_insights": {
+    "nothing": {
+      "brand": "nothing",
+      "total_ads": 5,
+      "creative_strategies": [
+        {
+          "name": "Feature Demonstration Curiosity Awareness Strategy",
+          "ads": 3,
+          "percentage": 60.0
+        }
+      ],
+      "top_frameworks": [
+        "Feature Demonstration",
+        "Emotional Journey",
+        "Lifestyle → Product",
+        "Educational"
+      ],
+      "top_hooks": [
+        "Curiosity",
+        "Bold Statement",
+        "Feature Reveal",
+        "Humor"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Trust",
+        "Relief",
+        "Curiosity",
+        "Inspiration"
+      ],
+      "top_emotions": [
+        "Inspiration",
+        "Confidence",
+        "Joy",
+        "Excitement",
+        "Trust"
+      ],
+      "top_visual_styles": [
+        "Studio",
+        "Product Close-up",
+        "Lifestyle",
+        "Cinematic",
+        "Animation"
+      ],
+      "top_cta": [
+        "Watch More",
+        "Learn More",
+        "Shop Now",
+        "Download"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+        "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE"
+      ],
+      "recommended_strategy": "Feature Demonstration Curiosity Awareness Strategy",
+      "brand_similarity_score": 0.717,
+      "dominant_hooks": [
+        "Curiosity",
+        "Bold Statement",
+        "Feature Reveal",
+        "Humor"
+      ],
+      "dominant_frameworks": [
+        "Feature Demonstration",
+        "Emotional Journey",
+        "Lifestyle → Product",
+        "Educational"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Trust",
+        "Relief",
+        "Curiosity",
+        "Inspiration"
+      ],
+      "dominant_emotions": [
+        "Inspiration",
+        "Confidence",
+        "Joy",
+        "Excitement",
+        "Trust"
+      ],
+      "dominant_cta": [
+        "Watch More",
+        "Learn More",
+        "Shop Now",
+        "Download"
+      ]
+    }
+  },
+  "multi_brand_insights": {
+    "total_ads": 5,
+    "brands": [
+      "nothing"
+    ],
+    "creative_strategy_distribution": [
+      {
+        "name": "Feature Demonstration Curiosity Awareness Strategy",
+        "ads": 5,
+        "percentage": 100.0
+      }
+    ],
+    "shared_strategies": [],
+    "unique_brand_strategies": {
+      "nothing": [
+        "Feature Demonstration Curiosity Awareness Strategy"
+      ]
+    },
+    "dominant_psychology": [
+      "Convenience",
+      "Trust",
+      "Relief",
+      "Curiosity",
+      "Inspiration"
+    ],
+    "dominant_hooks": [
+      "Curiosity",
+      "Bold Statement",
+      "Feature Reveal",
+      "Humor"
+    ],
+    "dominant_frameworks": [
+      "Feature Demonstration",
+      "Emotional Journey",
+      "Lifestyle → Product",
+      "Educational"
+    ],
+    "dominant_cta": [
+      "Watch More",
+      "Learn More",
+      "Shop Now",
+      "Download"
+    ],
+    "dominant_recipe": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+    "cross_brand_similarity": 0.717,
+    "creative_overlap_matrix": {
+      "nothing": {
+        "nothing": 0.717
+      }
+    }
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Curiosity-Driven Engagement",
+    "executive_summary": "The analysis reveals that the most effective advertising patterns leverage curiosity-driven hooks paired with feature demonstrations and emotional resonance. These strategies build trust, inspire action, and encourage deeper exploration of the product or service.",
+    "dominant_strategy": "Feature Demonstration Curiosity",
+    "recommended_recipe": {
+      "hook": "Bold Statement",
+      "framework": "Emotional Journey",
+      "visual_style": "Lifestyle",
+      "psychology": [
+        "Curiosity",
+        "Inspiration",
+        "Trust",
+        "Convenience",
+        "Relief"
+      ],
+      "emotion": "Inspiration",
+      "cta": "Watch More"
+    },
+    "recommended_hooks": [
+      "Curiosity",
+      "Bold Statement",
+      "Feature Reveal",
+      "Humor"
+    ],
+    "recommended_frameworks": [
+      "Feature Demonstration",
+      "Emotional Journey",
+      "Lifestyle → Product",
+      "Educational"
+    ],
+    "recommended_psychology": [
+      "Curiosity",
+      "Trust",
+      "Relief",
+      "Convenience",
+      "Inspiration"
+    ],
+    "recommended_visual_style": [
+      "Studio",
+      "Product Close-up",
+      "Lifestyle"
+    ],
+    "recommended_cta": "Watch More",
+    "creative_guidelines": [
+      "Start with a bold or curiosity-driven statement to immediately capture attention.",
+      "Showcase the product or service solving a relatable problem to build trust and relevance.",
+      "Incorporate emotional storytelling to inspire and connect with the audience on a deeper level.",
+      "Use lifestyle visuals that reflect the target audience’s aspirations and daily experiences.",
+      "Keep the messaging concise and focused on the most impactful features or benefits.",
+      "End with a clear and compelling call-to-action that encourages further engagement."
+    ],
+    "copy_this_strategy": "Begin with a bold or curiosity-inducing hook to grab attention. Transition into an emotional journey that highlights a relatable problem and demonstrates how the product or service provides a solution. Use lifestyle visuals to create a connection with the audience, and evoke inspiration through storytelling. Conclude with a strong call-to-action, such as 'Watch More,' to drive further exploration.",
+    "avoid_patterns": [
+      "Overly complex or unclear messaging that dilutes the main point.",
+      "Excessive reliance on technical jargon without relatable context.",
+      "Visuals that feel overly staged or disconnected from the audience’s reality.",
+      "Weak or generic calls-to-action that fail to inspire further engagement."
+    ],
+    "marketing_recommendations": [
+      "Focus on creating curiosity-driven hooks that immediately capture attention.",
+      "Leverage emotional storytelling to make your message more memorable and impactful.",
+      "Use lifestyle visuals to align your product or service with the aspirations of your target audience.",
+      "Highlight specific features or benefits that solve a clear problem for your audience.",
+      "Ensure your call-to-action is clear, actionable, and aligned with the overall campaign objective."
+    ]
+  },
+  "executive_summary": "The analysis reveals a highly unified creative landscape, with all ads employing the Feature Demonstration Curiosity Awareness Strategy, underscoring its strategic dominance. This singular focus suggests a deliberate prioritization of showcasing product capabilities while leveraging psychological triggers such as Curiosity, Trust, and Relief to engage audiences. The prevalence of hooks like Bold Statements and Feature Reveals, paired with frameworks such as Emotional Journey and Lifestyle → Product, highlights a concerted effort to balance functional appeal with emotional resonance. Despite the cohesive execution within this cluster, the absence of shared cross-brand strategies and a moderate similarity score of 0.717 indicate limited cross-pollination of creative approaches, suggesting that this strategy is tailored to specific brand narratives rather than industry-wide adoption. This concentrated yet distinct approach positions the strategy as both effective and adaptable, offering a blueprint for brands seeking to differentiate through clarity and emotional connection.",
+  "similarity_graph": {
+    "1229488578260955": [
+      {
+        "ad_id": "1546118047021775",
+        "brand": "nothing",
+        "similarity_score": 0.7467,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1724043642064846",
+        "brand": "nothing",
+        "similarity_score": 0.7142,
+        "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "629251157856827",
+        "brand": "nothing",
+        "similarity_score": 0.683,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2112830612874193",
+        "brand": "nothing",
+        "similarity_score": 0.676,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1546118047021775": [
+      {
+        "ad_id": "1724043642064846",
+        "brand": "nothing",
+        "similarity_score": 0.7591,
+        "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1229488578260955",
+        "brand": "nothing",
+        "similarity_score": 0.7467,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2112830612874193",
+        "brand": "nothing",
+        "similarity_score": 0.7344,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "629251157856827",
+        "brand": "nothing",
+        "similarity_score": 0.7213,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1724043642064846": [
+      {
+        "ad_id": "1546118047021775",
+        "brand": "nothing",
+        "similarity_score": 0.7591,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1229488578260955",
+        "brand": "nothing",
+        "similarity_score": 0.7142,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "2112830612874193",
+        "brand": "nothing",
+        "similarity_score": 0.704,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "629251157856827",
+        "brand": "nothing",
+        "similarity_score": 0.6887,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "2112830612874193": [
+      {
+        "ad_id": "629251157856827",
+        "brand": "nothing",
+        "similarity_score": 0.7426,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1546118047021775",
+        "brand": "nothing",
+        "similarity_score": 0.7344,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1724043642064846",
+        "brand": "nothing",
+        "similarity_score": 0.704,
+        "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1229488578260955",
+        "brand": "nothing",
+        "similarity_score": 0.676,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "629251157856827": [
+      {
+        "ad_id": "2112830612874193",
+        "brand": "nothing",
+        "similarity_score": 0.7426,
+        "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1546118047021775",
+        "brand": "nothing",
+        "similarity_score": 0.7213,
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1724043642064846",
+        "brand": "nothing",
+        "similarity_score": 0.6887,
+        "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1229488578260955",
+        "brand": "nothing",
+        "similarity_score": 0.683,
+        "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ]
+  },
+  "dashboard": {
+    "analysis_id": "012447a1-05ee-4762-abc7-49fcf2de3c99",
+    "generated_at": "2026-07-21T04:44:34.881588+00:00",
+    "overview": {
+      "total_ads": 5,
+      "brands_analyzed": [
+        "nothing"
+      ],
+      "total_strategies_discovered": 1,
+      "top_strategy": "Feature Demonstration Curiosity Awareness Strategy",
+      "top_strategy_percentage": 100.0,
+      "cross_brand_similarity": 0.717,
+      "noise_ads": 0,
+      "ads_with_embeddings": 5
+    },
+    "strategy_distribution": [
+      {
+        "name": "Feature Demonstration Curiosity Awareness Strategy",
+        "ads": 5,
+        "percentage": 100.0
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "cluster_0",
+        "strategy_name": "Feature Demonstration Curiosity Awareness Strategy",
+        "strategy_description": "This strategy effectively combines curiosity-driven hooks with feature demonstrations to inspire and engage audiences. By addressing specific problems and showcasing solutions through relatable visuals and emotional resonance, it builds trust and drives further exploration of the product or service.",
+        "copy_strategy": "• All ads open with a curiosity-driven hook to capture attention immediately.\n• Each ad demonstrates product features in a visually engaging and clear manner.\n• The ads focus on solving a specific problem or addressing a relatable pain point.\n• They use emotional triggers like inspiration, trust, and relief to connect with viewers.\n• The call-to-action consistently encourages further exploration, such as 'Watch More' or 'Learn More.'",
+        "when_to_use": "Start with a curiosity-driven hook that teases a unique feature or benefit without revealing too much upfront.\nClearly demonstrate the product's key features in action, using close-ups or animations to emphasize usability and value.\nIdentify a specific problem your target audience faces and position your product as the solution in a relatable context.\nIncorporate proof elements such as expert endorsements, testimonials, or visual evidence to build trust and credibility.\nEnd with a clear and compelling call-to-action that encourages further exploration, such as 'Watch More' or 'Learn More.'",
+        "when_not_to_use": "",
+        "ideal_business_types": [],
+        "marketing_goal": "Consideration",
+        "marketing_report": {
+          "strategy_name": "Feature Demonstration Curiosity Awareness Strategy",
+          "executive_summary": "This strategy effectively combines curiosity-driven hooks with feature demonstrations to inspire and engage audiences. By addressing specific problems and showcasing solutions through relatable visuals and emotional resonance, it builds trust and drives further exploration of the product or service.",
+          "why_grouped_together": "• All ads open with a curiosity-driven hook to capture attention immediately.\n• Each ad demonstrates product features in a visually engaging and clear manner.\n• The ads focus on solving a specific problem or addressing a relatable pain point.\n• They use emotional triggers like inspiration, trust, and relief to connect with viewers.\n• The call-to-action consistently encourages further exploration, such as 'Watch More' or 'Learn More.'",
+          "visual_pattern": "The ads use a mix of studio shots, close-ups of the product, and lifestyle visuals to create a polished yet relatable aesthetic. Editing emphasizes clarity and flow, often using smooth transitions, zoom-ins, or animations to highlight key features. The visuals are clean and focused, ensuring the product remains the centerpiece.",
+          "storytelling_pattern": "The narrative follows a structured flow: HOOK → PROBLEM → SOLUTION → PROOF → BENEFIT → CTA. This ensures the audience is first intrigued, then presented with a relatable issue, followed by a clear solution, validated by proof, and finally motivated by tangible benefits to take action.",
+          "psychology": "The ads leverage curiosity to draw viewers in, trust to establish credibility, and relief to position the product as a solution to a problem. Inspiration is used to create an emotional connection, while convenience is highlighted to appeal to the audience's desire for simplicity and ease.",
+          "marketing_goal": "Consideration",
+          "how_to_replicate": [
+            "Start with a curiosity-driven hook that teases a unique feature or benefit without revealing too much upfront.",
+            "Clearly demonstrate the product's key features in action, using close-ups or animations to emphasize usability and value.",
+            "Identify a specific problem your target audience faces and position your product as the solution in a relatable context.",
+            "Incorporate proof elements such as expert endorsements, testimonials, or visual evidence to build trust and credibility.",
+            "End with a clear and compelling call-to-action that encourages further exploration, such as 'Watch More' or 'Learn More.'"
+          ]
+        },
+        "quality_metrics": {
+          "internal_cohesion": 0.717,
+          "cross_cluster_separation": 1.0,
+          "dominant_brand_percentage": 1.0,
+          "recipe_diversity": 1.0,
+          "visual_diversity": 1.6,
+          "narrative_similarity": 1.0,
+          "psychological_consistency": 0.4,
+          "strength_explanation": "This cluster is strong because: High semantic cohesion across ad copy & visual descriptions. Consistent storytelling pattern (100% share identical stage flow). Identical Call-To-Action strategy ('Watch More'). Unified creative framework ('Feature Demonstration'). Psychological motivators differ slightly across member ads."
+        },
+        "number_of_ads": 5,
+        "frequency_percentage": 100.0,
+        "cluster_confidence": 0.5168,
+        "brands": [
+          "nothing"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "1546118047021775",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.9008,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Relief"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1724043642064846",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.8791,
+            "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Lifestyle → Product",
+              "dominant_hook": "Humor",
+              "dominant_psychology": [
+                "Convenience",
+                "Humor",
+                "Relief"
+              ],
+              "dominant_emotion": "Joy",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2112830612874193",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.877,
+            "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Curiosity",
+              "dominant_psychology": [
+                "Curiosity",
+                "Achievement",
+                "Novelty"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Download",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "1546118047021775",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.9008,
+            "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Feature Reveal",
+              "dominant_psychology": [
+                "Convenience",
+                "Trust",
+                "Relief"
+              ],
+              "dominant_emotion": "Confidence",
+              "dominant_cta": "Learn More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1724043642064846",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.8791,
+            "recipe_hash": "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\nothing\\ads\\1724043642064846\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Lifestyle → Product",
+              "dominant_hook": "Humor",
+              "dominant_psychology": [
+                "Convenience",
+                "Humor",
+                "Relief"
+              ],
+              "dominant_emotion": "Joy",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "2112830612874193",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.877,
+            "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Feature Demonstration",
+              "dominant_hook": "Curiosity",
+              "dominant_psychology": [
+                "Curiosity",
+                "Achievement",
+                "Novelty"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Download",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "629251157856827",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.8722,
+            "recipe_hash": "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Educational",
+              "dominant_hook": "Curiosity",
+              "dominant_psychology": [
+                "Trust",
+                "Authority",
+                "Curiosity"
+              ],
+              "dominant_emotion": "Trust",
+              "dominant_cta": "Watch More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1229488578260955",
+            "brand": "nothing",
+            "similarity_to_centroid": 0.8686,
+            "recipe_hash": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Emotional Journey",
+              "dominant_hook": "Bold Statement",
+              "dominant_psychology": [
+                "Inspiration",
+                "Aspiration",
+                "Identity"
+              ],
+              "dominant_emotion": "Inspiration",
+              "dominant_cta": "Watch More",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Feature Demonstration",
+        "dominant_hook": "Curiosity",
+        "dominant_visual_style": [
+          "Studio",
+          "Product Close-up",
+          "Lifestyle"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Trust",
+          "Relief"
+        ],
+        "dominant_emotion": "Inspiration",
+        "dominant_cta": "Watch More",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE": 1,
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE": 1,
+          "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW": 1,
+          "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD": 1,
+          "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE": 1
+        },
+        "dominant_features": [
+          "Emotional Journey",
+          "Bold Statement",
+          "Inspiration",
+          "No Product Visible"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Feature Demonstration",
+          "dominant_hook": "Curiosity",
+          "dominant_psychology": [
+            "Convenience",
+            "Trust",
+            "Relief"
+          ],
+          "dominant_emotion": "Inspiration",
+          "dominant_cta": "Watch More",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.026162898167967796,
+          0.024605242535471916,
+          -0.013622747734189034,
+          -0.004866818897426128,
+          0.0940941721200943,
+          0.0054403506219387054,
+          0.12108670175075531,
+          0.041466400027275085,
+          0.042311906814575195,
+          -0.053388893604278564,
+          0.004564288537949324,
+          0.00902806967496872,
+          -0.01872878149151802,
+          -0.03906283527612686,
+          0.0514172799885273,
+          -0.001773605472408235,
+          0.04442507401108742,
+          -0.019928595051169395,
+          0.006151183508336544,
+          0.015371586196124554,
+          0.016444774344563484,
+          0.01941954903304577,
+          0.023440197110176086,
+          0.037100501358509064,
+          -0.08327897638082504,
+          -0.04759189113974571,
+          -0.010549919679760933,
+          0.0418289490044117,
+          0.009437051601707935,
+          -0.02159116603434086,
+          0.037038519978523254,
+          0.025868818163871765,
+          0.10289247334003448,
+          -0.03842554986476898,
+          -0.005322136916220188,
+          0.019371792674064636,
+          -0.017961006611585617,
+          -0.003703176509588957,
+          -0.04099913313984871,
+          0.029606115072965622,
+          -0.019891299307346344,
+          -0.07471121847629547,
+          -0.026596125215291977,
+          -0.009889577515423298,
+          0.007642173208296299,
+          -0.04654017835855484,
+          -0.015081497840583324,
+          0.008286935277283192,
+          0.06210628151893616,
+          0.015517935156822205,
+          -0.10939470678567886,
+          -0.10314333438873291,
+          -0.03469209372997284,
+          -0.1153954267501831,
+          -0.030284995213150978,
+          0.0069418675266206264,
+          -0.007380012422800064,
+          -0.011298579163849354,
+          0.04296290501952171,
+          0.00863354466855526,
+          0.05567830801010132,
+          -0.027764787897467613,
+          -0.010436953976750374,
+          0.08394919335842133,
+          0.03289136290550232,
+          -0.031180743128061295,
+          -0.01084087509661913,
+          0.018166329711675644,
+          -0.05761551111936569,
+          -0.04259885102510452,
+          0.053930141031742096,
+          -0.026424596086144447,
+          -0.015791380777955055,
+          0.020570136606693268,
+          -0.017846954986453056,
+          0.010898543521761894,
+          -0.017397882416844368,
+          -0.03694554418325424,
+          0.03447817265987396,
+          0.011002594605088234,
+          0.06282348930835724,
+          -0.07848004251718521,
+          -0.07354813814163208,
+          0.001423469977453351,
+          -0.007377825677394867,
+          -0.020695650950074196,
+          0.025538116693496704,
+          -0.07870230078697205,
+          0.024202141910791397,
+          0.03269434720277786,
+          -0.09110261499881744,
+          0.019392363727092743,
+          -0.05290461704134941,
+          0.0038876421749591827,
+          -0.0693793073296547,
+          -0.04071330279111862,
+          -0.03991874307394028,
+          -0.07428734004497528,
+          -0.03472902625799179,
+          0.08627171814441681,
+          -0.0059600346721708775,
+          0.04796368628740311,
+          0.05209290236234665,
+          -0.026027867570519447,
+          -0.007674385793507099,
+          -0.07980569452047348,
+          -0.04998776316642761,
+          0.03999161720275879,
+          0.052522532641887665,
+          0.052427686750888824,
+          -0.07078103721141815,
+          -0.022226708009839058,
+          0.006406801752746105,
+          -0.035724736750125885,
+          0.07537593692541122,
+          0.026653772220015526,
+          -0.0620996430516243,
+          -0.016257604584097862,
+          0.057890117168426514,
+          -0.03818671777844429,
+          0.11937415599822998,
+          0.018602898344397545,
+          0.005162976216524839,
+          0.0031689293682575226,
+          0.05336375907063484,
+          -0.036732740700244904,
+          0.009896719828248024,
+          -2.3576537546137374e-33,
+          0.010954992845654488,
+          0.042397983372211456,
+          0.07310526072978973,
+          0.08344253897666931,
+          0.03437412902712822,
+          -0.021857619285583496,
+          -0.04058115556836128,
+          -0.041860535740852356,
+          -0.07496679574251175,
+          0.05409504845738411,
+          0.027855709195137024,
+          0.05374624580144882,
+          -0.00975368358194828,
+          0.14991480112075806,
+          0.005466284696012735,
+          -0.007264265324920416,
+          -0.08016456663608551,
+          -0.01736574061214924,
+          0.029827341437339783,
+          0.02632736600935459,
+          -0.020908236503601074,
+          -0.0005755983293056488,
+          -0.044860150665044785,
+          -0.0015581976622343063,
+          -0.058362267911434174,
+          -0.006554402410984039,
+          0.03328333795070648,
+          -0.00523237232118845,
+          -0.003348636208102107,
+          0.024897092953324318,
+          -0.06207190081477165,
+          0.0012903496390208602,
+          -0.05153771489858627,
+          -0.11142431199550629,
+          0.009547882713377476,
+          -0.018407022580504417,
+          -0.02560477890074253,
+          -0.08545954525470734,
+          0.048496078699827194,
+          0.01705600507557392,
+          -0.023964744061231613,
+          -0.01653878390789032,
+          -0.025665611028671265,
+          0.06053126975893974,
+          -0.011753054335713387,
+          0.1332387626171112,
+          0.02485545538365841,
+          0.001428317278623581,
+          -0.039714086800813675,
+          0.09345457702875137,
+          -0.0005070659099146724,
+          -0.01022349763661623,
+          0.023505132645368576,
+          0.01487102173268795,
+          -0.04308752715587616,
+          -0.03438291326165199,
+          -0.029196133837103844,
+          -0.05178699642419815,
+          -0.007728010416030884,
+          -0.09257449209690094,
+          0.012887020595371723,
+          -0.015402054414153099,
+          -0.019385790452361107,
+          0.0026107269804924726,
+          -0.051661260426044464,
+          0.06326864659786224,
+          0.08117033541202545,
+          -0.05843256041407585,
+          0.024531904608011246,
+          0.03843187913298607,
+          -0.0394626185297966,
+          -0.008047801442444324,
+          0.0018184005748480558,
+          -0.06598831713199615,
+          -0.07047079503536224,
+          0.014693188481032848,
+          -0.036144278943538666,
+          -0.005545285064727068,
+          0.12098969519138336,
+          0.01805567741394043,
+          0.03298812732100487,
+          -0.06976257264614105,
+          0.03346601128578186,
+          0.008017290383577347,
+          0.05725122615695,
+          -0.010511997155845165,
+          -0.011274313554167747,
+          -0.09547252953052521,
+          -0.046364787966012955,
+          0.05321851372718811,
+          -0.014133244752883911,
+          0.031510528177022934,
+          -0.015470141544938087,
+          0.09303555637598038,
+          -0.009987552650272846,
+          3.2816411249262633e-34,
+          -0.016203397884964943,
+          -0.0011479199165478349,
+          -0.03440745919942856,
+          0.042243678122758865,
+          0.014552688226103783,
+          0.009265786036849022,
+          -0.022350948303937912,
+          0.0200347900390625,
+          0.05729668214917183,
+          0.061516255140304565,
+          -0.03619558364152908,
+          -0.01632997766137123,
+          -0.0002234086423413828,
+          0.02713995799422264,
+          0.027259251102805138,
+          -0.025663325563073158,
+          0.0820726752281189,
+          -0.013468104414641857,
+          -0.052698977291584015,
+          -0.014923414215445518,
+          0.06259045749902725,
+          0.04647255316376686,
+          -0.030445057898759842,
+          -0.02604854106903076,
+          -0.023187387734651566,
+          0.0036015876103192568,
+          0.04516956955194473,
+          0.021771341562271118,
+          0.020255830138921738,
+          -0.019757380709052086,
+          0.02313709445297718,
+          -0.062290143221616745,
+          0.0007974602049216628,
+          0.02631637454032898,
+          0.011611679568886757,
+          0.07436686754226685,
+          0.0839950293302536,
+          -0.08092591911554337,
+          -0.01640881411731243,
+          0.02710387483239174,
+          -0.028345322236418724,
+          -0.0521775558590889,
+          -0.03367245942354202,
+          -0.020218610763549805,
+          -0.02347140945494175,
+          0.015566734597086906,
+          0.040575552731752396,
+          -0.03902502730488777,
+          -0.028878461569547653,
+          0.04267632216215134,
+          0.01094080787152052,
+          0.043913621455430984,
+          0.019285112619400024,
+          -0.013026970438659191,
+          -0.06881300359964371,
+          -0.060117412358522415,
+          -0.061045557260513306,
+          0.0077286078594625,
+          0.035073913633823395,
+          0.03120998479425907,
+          0.01946275867521763,
+          0.03949993848800659,
+          -0.06437664479017258,
+          -0.06773048639297485,
+          -0.04102960601449013,
+          -0.019885780289769173,
+          0.04378275200724602,
+          0.0047510238364338875,
+          -0.07372118532657623,
+          0.000468546524643898,
+          0.06445242464542389,
+          0.004667412489652634,
+          -0.05062120407819748,
+          -0.0573604591190815,
+          -0.08624161034822464,
+          -0.016169939190149307,
+          0.0162337739020586,
+          -0.0015656861942261457,
+          -0.026393434032797813,
+          -0.02963489666581154,
+          -0.014617333188652992,
+          -0.028521250933408737,
+          0.062426935881376266,
+          0.017334317788481712,
+          -0.009242698550224304,
+          0.0640592873096466,
+          -0.060323454439640045,
+          0.07850078493356705,
+          -0.06419510394334793,
+          0.0558106005191803,
+          0.020128564909100533,
+          0.04785541445016861,
+          -0.0605715736746788,
+          0.07195434719324112,
+          -0.0015626124804839492,
+          -4.450881974094045e-08,
+          -0.011025854386389256,
+          -0.0013937025796622038,
+          0.026406869292259216,
+          -0.011498312465846539,
+          0.06275059282779694,
+          0.005148653872311115,
+          0.013005887158215046,
+          -0.0513288676738739,
+          -0.0070573328994214535,
+          -0.02402638830244541,
+          0.037446003407239914,
+          0.0472874641418457,
+          -0.03544013947248459,
+          0.07979975640773773,
+          0.005858841352164745,
+          0.01674133911728859,
+          -0.05439965799450874,
+          0.014968265779316425,
+          -0.019133929163217545,
+          0.00695383083075285,
+          0.05041349679231644,
+          0.025088418275117874,
+          0.04503080993890762,
+          -0.07380815595388412,
+          -0.05708581209182739,
+          -0.0029493647161871195,
+          0.008355282247066498,
+          0.010404454544186592,
+          0.029196536168456078,
+          -0.023481348529458046,
+          -0.023136863484978676,
+          0.0428646057844162,
+          -0.04015620797872543,
+          0.019713323563337326,
+          -0.023810207843780518,
+          -0.012224212288856506,
+          -0.013330680318176746,
+          -0.03640492632985115,
+          0.03705156594514847,
+          -0.017103208228945732,
+          -0.04867463931441307,
+          0.001103790826164186,
+          0.04724334925413132,
+          0.03295063599944115,
+          -0.057074058800935745,
+          0.07397770136594772,
+          0.0007258750265464187,
+          -0.043176956474781036,
+          -0.0060793752782046795,
+          0.07545885443687439,
+          -0.08198627829551697,
+          -0.04822477698326111,
+          0.017124604433774948,
+          0.04528944939374924,
+          0.05203400179743767,
+          -0.014739160425961018,
+          -0.04185750335454941,
+          0.045677728950977325,
+          -0.00018694400205276906,
+          0.08488842099905014,
+          0.08004133403301239,
+          0.016508255153894424,
+          -0.019501211121678352,
+          0.011975159868597984
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 0.717,
+          "min_cosine_similarity": 0.676,
+          "max_cosine_similarity": 0.7591,
+          "recipe_hash_consistency": 0.2,
+          "taxonomy_consistency": 0.35,
+          "embedding_cohesion": 0.717,
+          "hdbscan_mean_probability": 1.0
+        }
+      }
+    ],
+    "top_hooks": [
+      "Curiosity"
+    ],
+    "top_frameworks": [
+      "Feature Demonstration"
+    ],
+    "top_psychology": [
+      "Convenience",
+      "Trust",
+      "Relief"
+    ],
+    "top_cta": [
+      "Watch More"
+    ],
+    "top_emotions": [
+      "Inspiration"
+    ],
+    "top_visual_styles": [
+      "Studio",
+      "Product Close-up",
+      "Lifestyle"
+    ],
+    "brand_comparison": {
+      "nothing": {
+        "brand": "nothing",
+        "total_ads": 5,
+        "creative_strategies": [
+          {
+            "name": "Feature Demonstration Curiosity Awareness Strategy",
+            "ads": 3,
+            "percentage": 60.0
+          }
+        ],
+        "top_frameworks": [
+          "Feature Demonstration",
+          "Emotional Journey",
+          "Lifestyle → Product",
+          "Educational"
+        ],
+        "top_hooks": [
+          "Curiosity",
+          "Bold Statement",
+          "Feature Reveal",
+          "Humor"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Trust",
+          "Relief",
+          "Curiosity",
+          "Inspiration"
+        ],
+        "top_emotions": [
+          "Inspiration",
+          "Confidence",
+          "Joy",
+          "Excitement",
+          "Trust"
+        ],
+        "top_visual_styles": [
+          "Studio",
+          "Product Close-up",
+          "Lifestyle",
+          "Cinematic",
+          "Animation"
+        ],
+        "top_cta": [
+          "Watch More",
+          "Learn More",
+          "Shop Now",
+          "Download"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+          "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+          "HOOK_HUMOR|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+          "HOOK_CURIOSITY|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_ANIMATION|PRODUCT_DEMO|PSYCHOLOGY_CURIOSITY|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+          "HOOK_CURIOSITY|FRAMEWORK_EDUCATIONAL|VISUAL_TALKING_HEAD|PRODUCT_NO_PRODUCT|PSYCHOLOGY_TRUST|EMOTION_TRUST|PROOF_EXPERT_ENDORSEMENT|CTA_WATCH_MORE"
+        ],
+        "recommended_strategy": "Feature Demonstration Curiosity Awareness Strategy",
+        "brand_similarity_score": 0.717,
+        "dominant_hooks": [
+          "Curiosity",
+          "Bold Statement",
+          "Feature Reveal",
+          "Humor"
+        ],
+        "dominant_frameworks": [
+          "Feature Demonstration",
+          "Emotional Journey",
+          "Lifestyle → Product",
+          "Educational"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Trust",
+          "Relief",
+          "Curiosity",
+          "Inspiration"
+        ],
+        "dominant_emotions": [
+          "Inspiration",
+          "Confidence",
+          "Joy",
+          "Excitement",
+          "Trust"
+        ],
+        "dominant_cta": [
+          "Watch More",
+          "Learn More",
+          "Shop Now",
+          "Download"
+        ]
+      }
+    },
+    "cross_brand_analysis": {
+      "total_ads": 5,
+      "brands": [
+        "nothing"
+      ],
+      "creative_strategy_distribution": [
+        {
+          "name": "Feature Demonstration Curiosity Awareness Strategy",
+          "ads": 5,
+          "percentage": 100.0
+        }
+      ],
+      "shared_strategies": [],
+      "unique_brand_strategies": {
+        "nothing": [
+          "Feature Demonstration Curiosity Awareness Strategy"
+        ]
+      },
+      "dominant_psychology": [
+        "Convenience",
+        "Trust",
+        "Relief",
+        "Curiosity",
+        "Inspiration"
+      ],
+      "dominant_hooks": [
+        "Curiosity",
+        "Bold Statement",
+        "Feature Reveal",
+        "Humor"
+      ],
+      "dominant_frameworks": [
+        "Feature Demonstration",
+        "Emotional Journey",
+        "Lifestyle → Product",
+        "Educational"
+      ],
+      "dominant_cta": [
+        "Watch More",
+        "Learn More",
+        "Shop Now",
+        "Download"
+      ],
+      "dominant_recipe": "HOOK_BOLD_STATEMENT|FRAMEWORK_EMOTIONAL_JOURNEY|VISUAL_LIFESTYLE|CINEMATIC|PRODUCT_NO_PRODUCT|PSYCHOLOGY_INSPIRATION|EMOTION_INSPIRATION|PROOF_NO_PROOF|CTA_WATCH_MORE",
+      "cross_brand_similarity": 0.717,
+      "creative_overlap_matrix": {
+        "nothing": {
+          "nothing": 0.717
+        }
+      }
+    },
+    "representative_ads": [
+      {
+        "ad_id": "1546118047021775",
+        "brand": "nothing",
+        "strategy_name": "Feature Demonstration Curiosity Awareness Strategy",
+        "similarity_to_centroid": 0.9008,
+        "thumbnail": "",
+        "recipe_hash": "HOOK_FEATURE_REVEAL|FRAMEWORK_FEATURE_DEMONSTRATION|VISUAL_STUDIO|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_CONFIDENCE|PROOF_FEATURE_WALKTHROUGH|CTA_LEARN_MORE",
+        "cluster_id": "cluster_0"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Curiosity-Driven Engagement",
+      "executive_summary": "The analysis reveals that the most effective advertising patterns leverage curiosity-driven hooks paired with feature demonstrations and emotional resonance. These strategies build trust, inspire action, and encourage deeper exploration of the product or service.",
+      "dominant_strategy": "Feature Demonstration Curiosity",
+      "recommended_recipe": {
+        "hook": "Bold Statement",
+        "framework": "Emotional Journey",
+        "visual_style": "Lifestyle",
+        "psychology": [
+          "Curiosity",
+          "Inspiration",
+          "Trust",
+          "Convenience",
+          "Relief"
+        ],
+        "emotion": "Inspiration",
+        "cta": "Watch More"
+      },
+      "recommended_hooks": [
+        "Curiosity",
+        "Bold Statement",
+        "Feature Reveal",
+        "Humor"
+      ],
+      "recommended_frameworks": [
+        "Feature Demonstration",
+        "Emotional Journey",
+        "Lifestyle → Product",
+        "Educational"
+      ],
+      "recommended_psychology": [
+        "Curiosity",
+        "Trust",
+        "Relief",
+        "Convenience",
+        "Inspiration"
+      ],
+      "recommended_visual_style": [
+        "Studio",
+        "Product Close-up",
+        "Lifestyle"
+      ],
+      "recommended_cta": "Watch More",
+      "creative_guidelines": [
+        "Start with a bold or curiosity-driven statement to immediately capture attention.",
+        "Showcase the product or service solving a relatable problem to build trust and relevance.",
+        "Incorporate emotional storytelling to inspire and connect with the audience on a deeper level.",
+        "Use lifestyle visuals that reflect the target audience’s aspirations and daily experiences.",
+        "Keep the messaging concise and focused on the most impactful features or benefits.",
+        "End with a clear and compelling call-to-action that encourages further engagement."
+      ],
+      "copy_this_strategy": "Begin with a bold or curiosity-inducing hook to grab attention. Transition into an emotional journey that highlights a relatable problem and demonstrates how the product or service provides a solution. Use lifestyle visuals to create a connection with the audience, and evoke inspiration through storytelling. Conclude with a strong call-to-action, such as 'Watch More,' to drive further exploration.",
+      "avoid_patterns": [
+        "Overly complex or unclear messaging that dilutes the main point.",
+        "Excessive reliance on technical jargon without relatable context.",
+        "Visuals that feel overly staged or disconnected from the audience’s reality.",
+        "Weak or generic calls-to-action that fail to inspire further engagement."
+      ],
+      "marketing_recommendations": [
+        "Focus on creating curiosity-driven hooks that immediately capture attention.",
+        "Leverage emotional storytelling to make your message more memorable and impactful.",
+        "Use lifestyle visuals to align your product or service with the aspirations of your target audience.",
+        "Highlight specific features or benefits that solve a clear problem for your audience.",
+        "Ensure your call-to-action is clear, actionable, and aligned with the overall campaign objective."
+      ]
+    },
+    "executive_summary": "The analysis reveals a highly unified creative landscape, with all ads employing the Feature Demonstration Curiosity Awareness Strategy, underscoring its strategic dominance. This singular focus suggests a deliberate prioritization of showcasing product capabilities while leveraging psychological triggers such as Curiosity, Trust, and Relief to engage audiences. The prevalence of hooks like Bold Statements and Feature Reveals, paired with frameworks such as Emotional Journey and Lifestyle → Product, highlights a concerted effort to balance functional appeal with emotional resonance. Despite the cohesive execution within this cluster, the absence of shared cross-brand strategies and a moderate similarity score of 0.717 indicate limited cross-pollination of creative approaches, suggesting that this strategy is tailored to specific brand narratives rather than industry-wide adoption. This concentrated yet distinct approach positions the strategy as both effective and adaptable, offering a blueprint for brands seeking to differentiate through clarity and emotional connection."
+  },
+  "created_at": "2026-07-21T04:43:22.406907+00:00",
+  "completed_at": "2026-07-21T04:44:34.881588+00:00",
+  "error": null
+}

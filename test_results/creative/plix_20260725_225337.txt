@@ -1,0 +1,24 @@
+=== CREATIVE AGENT TEST OUTPUT ===
+Title: Creative Inspection — plix
+Brand: plix
+Saved At: 2026-07-25T17:23:37.795586+00:00
+==================================================
+
+
+================================================================================
+  INSPECTING CREATIVE RECIPES FOR BRAND: 'plix' (slug: plix)
+================================================================================
+
+[RECIPES] CREATIVE RECIPES BREAKDOWN (5 total ads):
+Ad ID              | Framework          | Visual Hook        | Copy Hook        | Status
+--------------------------------------------------------------------------------
+1014625831449218   | ERROR              | -                  | -                | [FAILED: quota_exceeded]
+1593449608624161   | Before → After     | Transformation     | Shop Now         | [OK]
+1784822755751123   | Problem → Solut..  | Question           | Shop Now         | [OK]
+2547574469005891   | Problem → Solut..  | Offer              | Shop Now         | [OK]
+2988074534731532   | Problem → Solut..  | Pain Point         | Shop Now         | [OK]
+--------------------------------------------------------------------------------
+[SUMMARY] Total Ads: 5 | Valid Recipes: 4 | Failed: 1 | Missing: 0
+[TIP] Inspect detailed recipe of a specific ad with:
+   python test_creative.py --inspect --brand "plix" --ad-id 1014625831449218
+================================================================================

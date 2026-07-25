@@ -7,6 +7,12 @@ async function request(path, options = {}) {
   })
   if (!res.ok) {
     const text = await res.text()
+    try {
+      const errJson = JSON.parse(text)
+      if (errJson.detail) throw new Error(errJson.detail)
+    } catch (e) {
+      if (e.message && !e.message.startsWith('API ')) throw e
+    }
     throw new Error(`API ${res.status}: ${text}`)
   }
   return res.json()

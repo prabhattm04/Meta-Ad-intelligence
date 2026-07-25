@@ -73,11 +73,19 @@ def run_pipeline(ad_folders: list, force: bool = False):
         ad_id = ad_folder.name
         output_path = ad_folder / OUTPUT_FILENAME
 
-        # Skip already-analyzed ads unless --force
+        # Skip already-analyzed valid ads unless --force
         if output_path.exists() and not force:
-            logger.info(f"[Pipeline] [{i}/{total}] SKIP (exists) | {ad_id}")
-            counts["skipped"] += 1
-            continue
+            try:
+                with open(output_path, "r", encoding="utf-8") as f:
+                    existing_data = json.load(f)
+                if "error" not in existing_data and (existing_data.get("taxonomy") or existing_data.get("recipe")):
+                    logger.info(f"[Pipeline] [{i}/{total}] SKIP (valid recipe exists) | {ad_id}")
+                    counts["skipped"] += 1
+                    continue
+                else:
+                    logger.info(f"[Pipeline] [{i}/{total}] RETRYING (previous run recorded error '{existing_data.get('error')}') | {ad_id}")
+            except Exception:
+                pass
 
         logger.info(f"[Pipeline] [{i}/{total}] Analyzing | {ad_id}")
         result = analyzer.analyze_ad(ad_folder)
