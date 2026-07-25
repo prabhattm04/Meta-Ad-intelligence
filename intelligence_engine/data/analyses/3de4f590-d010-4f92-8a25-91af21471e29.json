@@ -1,0 +1,92 @@
+{
+  "analysis_id": "3de4f590-d010-4f92-8a25-91af21471e29",
+  "status": "failed",
+  "brands_analyzed": [
+    "swiggy_instamart"
+  ],
+  "total_ads": 1,
+  "ads_embedded": 0,
+  "ads_skipped": 1,
+  "skipped_reasons": {
+    "missing_metadata": 1
+  },
+  "clusters": [
+    {
+      "cluster_id": "incomplete",
+      "strategy_name": "Analysis Incomplete",
+      "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+      "copy_strategy": "No strategy available.",
+      "when_to_use": "",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Awareness",
+      "marketing_report": null,
+      "quality_metrics": null,
+      "number_of_ads": 1,
+      "frequency_percentage": 100.0,
+      "cluster_confidence": 0.0,
+      "brands": [
+        "swiggy_instamart"
+      ],
+      "is_noise_cluster": true,
+      "representative_ads": [
+        {
+          "ad_id": "989391800628248",
+          "brand": "swiggy_instamart",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "989391800628248",
+          "brand": "swiggy_instamart",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "dominant_framework": "",
+      "dominant_hook": "",
+      "dominant_visual_style": [],
+      "dominant_psychology": [],
+      "dominant_emotion": "",
+      "dominant_cta": "",
+      "common_recipe_flow": [],
+      "recipe_hashes": {},
+      "dominant_features": [],
+      "creative_recipe": {},
+      "centroid": null,
+      "similarity_statistics": null
+    }
+  ],
+  "brand_insights": {},
+  "multi_brand_insights": null,
+  "brand_playbook": null,
+  "executive_summary": "",
+  "similarity_graph": {
+    "nodes": [],
+    "links": []
+  },
+  "dashboard": null,
+  "created_at": "2026-07-21T05:22:56.143321+00:00",
+  "completed_at": "2026-07-21T05:22:56.157628+00:00",
+  "error": "'swiggy_instamart'"
+}

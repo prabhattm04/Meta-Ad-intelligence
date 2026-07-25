@@ -1,0 +1,66 @@
+=== INTELLIGENCE ENGINE TEST & PIPELINE DATA FLOW REPORT ===
+Title: Intelligence Pipeline Analysis — plix
+Brand(s): plix
+Saved At: 2026-07-25T17:05:24.616344+00:00
+=================================================================
+
+
+================================================================================
+🚀 RUNNING INTELLIGENCE ENGINE ANALYSIS
+   Target Brand(s) : plix
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+🔗 PIPELINE DATA FLOW ARCHITECTURE (HOW DATA IS PASSED FORWARD)
+────────────────────────────────────────────────────────────────────────────────
+  1. INPUT LAYER:
+     • Reads `creative_recipe.json` from collector storage (`collector_agent/storage/brands/<brand>/ads/<ad_id>/`).
+     • Extracts taxonomy, recipe flows, visual/copy hooks, and embedding text.
+
+  2. VECTOR EMBEDDING & SIMILARITY MATRIX:
+     • Converts `embedding_text` strings into 384-dimensional dense vectors via `all-MiniLM-L6-v2`.
+     • Calculates pairwise cosine similarity matrix and cross-brand overlap graph (Nodes & Links).
+
+  3. HDBSCAN CLUSTERING & CONFIDENCE SCORING:
+     • Group ads into strategic creative clusters.
+     • Computes taxonomy dominance (PAS, Before/After, AIDA) and cluster quality metrics.
+
+  4. BRAND PLAYBOOK & STRATEGY GENERATION:
+     • Aggregates top messaging hooks, visual styles, psychological triggers, and CTA strategies.
+     • Formulates actionable creative rules and brand playbooks.
+
+  5. EXECUTIVE SUMMARY & DASHBOARD PAYLOAD:
+     • Formats complete analysis payload (`AnalysisResult`) into JSON.
+     • Passed directly to Frontend via FastAPI endpoint `GET /analysis/{id}`.
+────────────────────────────────────────────────────────────────────────────────
+
+[ENGINE] Initializing AnalysisService for brands: ['plix']...
+
+================================================================================
+✨ ANALYSIS COMPLETED (Analysis ID: 2246b8ed-a1e2-447c-a5db-9144a4de4675)
+   Status           : completed
+   Total Ads Input  : 5
+   Ads Embedded     : 4
+   Ads Skipped      : 1
+   Clusters Formed  : 2
+================================================================================
+
+📦 FORMED CREATIVE CLUSTERS (2 total):
+Cluster ID      | Ad Count | Dominant Framework   | Visual Style         | CTA
+--------------------------------------------------------------------------------
+cluster_0       |        4 | Problem → Solution   | Product Close-up..   | Shop Now
+incomplete      |        1 | N/A                  | N/A                  | N/A
+--------------------------------------------------------------------------------
+
+📖 GENERATED BRAND PLAYBOOK:
+   - Dominant Strategy  : Problem → Solution Transformation
+   - Winning Hooks      : Transformation, Question, Offer, Pain Point
+   - Core Frameworks    : Problem → Solution, Before → After
+   - Recommended CTA    : Shop Now
+   - Creative Rule      : Start with a hook that highlights a relatable problem or desired transformation.
+
+📋 EXECUTIVE SUMMARY NARRATIVE:
+   "The analysis reveals a singular creative strategy dominating the examined ads: the Problem → Solution Transformation Conversion Strategy, utilized consistently across all four campaigns. This approach leverages psychological triggers such as trans..."
+
+💾 PERSISTED ANALYSIS PAYLOAD: D:\BCT-Meta ads\intelligence_engine\data\analyses\2246b8ed-a1e2-447c-a5db-9144a4de4675.json
+================================================================================

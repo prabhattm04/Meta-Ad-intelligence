@@ -27,7 +27,7 @@ DEFAULT_MAX_ADS: int = 100              # 0 = unlimited
 # ── Scrolling ─────────────────────────────────────────────────────────────────
 SCROLL_PAUSE_MS: int = 3_000           # wait after each scroll
 SCROLL_STEP_PX: int = 800             # pixels to scroll per step
-MAX_EMPTY_SCROLLS: int = 5            # stop after N scrolls with no new ads
+MAX_EMPTY_SCROLLS: int = 8            # stop after N scrolls with no new ads
 
 # ── Downloads ─────────────────────────────────────────────────────────────────
 DOWNLOAD_TIMEOUT_S: int = 30

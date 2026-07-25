@@ -123,6 +123,9 @@ def analyze_brand(request: AnalyzeBrandRequest):
     logger.info(f"[API] Starting isolated subprocess scraper & analyzer for brand: '{brand_name}' (slug: '{brand_slug}'), max_ads={request.max_ads}")
 
     # 1. Run Collector Agent as an isolated Python subprocess
+    brand_ads_dir = cwd / "collector_agent" / "storage" / "brands" / brand_slug / "ads"
+    has_existing_ads = brand_ads_dir.exists() and any(d.is_dir() for d in brand_ads_dir.iterdir())
+
     scraper_script = cwd / "collector_agent" / "run.py"
     cmd_scraper = [
         sys.executable,
@@ -141,14 +144,15 @@ def analyze_brand(request: AnalyzeBrandRequest):
     )
     
     if result_scraper.returncode != 0:
-        logger.error(f"[API] Scraper failed (code {result_scraper.returncode})")
-        logger.error(f"Scraper stdout: {result_scraper.stdout}")
-        logger.error(f"Scraper stderr: {result_scraper.stderr}")
-        # Extract a clean error message
-        err_msg = (result_scraper.stderr or result_scraper.stdout or "Unknown scraper error").strip()
-        # Only show the last couple of lines if it is too long
-        clean_err = "\n".join(err_msg.splitlines()[-5:])
-        raise HTTPException(status_code=500, detail=f"Scraper error: {clean_err}")
+        # Re-check if ads exist now
+        has_existing_ads = brand_ads_dir.exists() and any(d.is_dir() for d in brand_ads_dir.iterdir())
+        if not has_existing_ads:
+            logger.warning(f"[API] Scraper collected 0 ads for '{brand_name}' and no ads exist on disk.")
+            raise HTTPException(
+                status_code=400,
+                detail=f"No active Meta advertisements were found for brand '{brand_name}'. Please check the brand name or try another brand (e.g. Swiggy, Zomato, Nike, Samsung)."
+            )
+        logger.warning(f"[API] Scraper exited non-zero for '{brand_name}', but existing ads were found on disk. Proceeding with existing ads.")
 
     # 2. Run Creative Agent extraction as an isolated subprocess
     cmd_creative = [
@@ -168,13 +172,12 @@ def analyze_brand(request: AnalyzeBrandRequest):
 
     if result_creative.returncode != 0:
         logger.error(f"[API] Creative Agent failed (code {result_creative.returncode})")
-        logger.error(f"Creative Agent stdout: {result_creative.stdout}")
         logger.error(f"Creative Agent stderr: {result_creative.stderr}")
         err_msg = (result_creative.stderr or result_creative.stdout or "Unknown creative agent error").strip()
         clean_err = "\n".join(err_msg.splitlines()[-5:])
         raise HTTPException(status_code=500, detail=f"AI Extraction error: {clean_err}")
 
-    # 3. Run Clustering / Analysis Service directly (sync, fast, no event loop issues)
+    # 3. Run Clustering / Analysis Service directly
     try:
         service = AnalysisService(brands=[brand_slug])
         result = service.run()
@@ -182,8 +185,9 @@ def analyze_brand(request: AnalyzeBrandRequest):
         logger.exception("Analysis Service failed")
         raise HTTPException(status_code=500, detail=f"Analysis pipeline error: {str(e)}")
 
-    if result.status == AnalysisStatus.FAILED:
-        raise HTTPException(status_code=500, detail=f"Analysis failed: {result.error}")
+    if result.status == AnalysisStatus.FAILED or result.total_ads == 0:
+        error_msg = result.error or f"No advertisements found for '{brand_name}'."
+        raise HTTPException(status_code=400, detail=f"{error_msg} Please verify the brand name or try another brand.")
 
     real_clusters = [c for c in result.clusters if not c.is_noise_cluster]
     return {
@@ -211,6 +215,7 @@ def analyze_brands(request: AnalyzeBrandsRequest):
 
     brand_slugs: List[str] = []
     cwd = Path(__file__).parent.parent.parent
+    failed_brands: List[str] = []
 
     for brand_name in request.brands:
         brand_name = brand_name.strip()
@@ -218,6 +223,9 @@ def analyze_brands(request: AnalyzeBrandsRequest):
             continue
         brand_slug = slugify(brand_name)
         logger.info(f"[API] /analyze/brands — processing '{brand_name}' (slug: '{brand_slug}')")
+
+        brand_ads_dir = cwd / "collector_agent" / "storage" / "brands" / brand_slug / "ads"
+        has_existing_ads = brand_ads_dir.exists() and any(d.is_dir() for d in brand_ads_dir.iterdir())
 
         # 1. Scraper subprocess
         scraper_script = cwd / "collector_agent" / "run.py"
@@ -227,21 +235,29 @@ def analyze_brands(request: AnalyzeBrandsRequest):
             "--max-ads", str(request.max_ads),
         ]
         result_scraper = subprocess.run(cmd_scraper, cwd=str(cwd), capture_output=True, text=True, check=False)
-        if result_scraper.returncode != 0:
-            err = "\n".join((result_scraper.stderr or result_scraper.stdout or "Unknown scraper error").splitlines()[-5:])
-            raise HTTPException(status_code=500, detail=f"Scraper error for '{brand_name}': {err}")
+        
+        has_existing_ads = brand_ads_dir.exists() and any(d.is_dir() for d in brand_ads_dir.iterdir())
+        if result_scraper.returncode != 0 and not has_existing_ads:
+            logger.warning(f"[API] Scraper failed for '{brand_name}' and 0 ads exist on disk.")
+            failed_brands.append(brand_name)
+            continue
 
         # 2. Creative Agent extraction subprocess
         cmd_creative = [sys.executable, "-m", "creative_agent.pipeline", "--brand", brand_slug]
         result_creative = subprocess.run(cmd_creative, cwd=str(cwd), capture_output=True, text=True, check=False)
-        if result_creative.returncode != 0:
-            err = "\n".join((result_creative.stderr or result_creative.stdout or "Unknown creative error").splitlines()[-5:])
-            raise HTTPException(status_code=500, detail=f"AI Extraction error for '{brand_name}': {err}")
+        if result_creative.returncode != 0 and not has_existing_ads:
+            logger.warning(f"[API] Creative Agent failed for '{brand_name}'.")
+            failed_brands.append(brand_name)
+            continue
 
         brand_slugs.append(brand_slug)
 
     if not brand_slugs:
-        raise HTTPException(status_code=400, detail="No valid brands to analyze.")
+        brands_str = ", ".join([f"'{b}'" for b in failed_brands]) if failed_brands else "selected brands"
+        raise HTTPException(
+            status_code=400,
+            detail=f"No active Meta advertisements were found for {brands_str}. Please verify the brand name(s) or try another brand (e.g. Swiggy, Zomato, Nike, Samsung)."
+        )
 
     # 3. Unified cross-brand clustering
     try:
@@ -251,8 +267,9 @@ def analyze_brands(request: AnalyzeBrandsRequest):
         logger.exception("Analysis Service failed")
         raise HTTPException(status_code=500, detail=f"Analysis pipeline error: {str(e)}")
 
-    if result.status == AnalysisStatus.FAILED:
-        raise HTTPException(status_code=500, detail=f"Analysis failed: {result.error}")
+    if result.status == AnalysisStatus.FAILED or result.total_ads == 0:
+        error_msg = result.error or "No valid advertisements found to analyze."
+        raise HTTPException(status_code=400, detail=f"{error_msg} Please try another brand (e.g. Swiggy, Zomato, Nike, Samsung).")
 
     real_clusters = [c for c in result.clusters if not c.is_noise_cluster]
     return {

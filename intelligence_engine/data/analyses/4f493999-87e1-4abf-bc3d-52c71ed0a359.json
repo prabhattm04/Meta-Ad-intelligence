@@ -1,0 +1,2498 @@
+{
+  "analysis_id": "4f493999-87e1-4abf-bc3d-52c71ed0a359",
+  "status": "completed",
+  "brands_analyzed": [
+    "blinkit"
+  ],
+  "total_ads": 10,
+  "ads_embedded": 7,
+  "ads_skipped": 3,
+  "skipped_reasons": {
+    "quota_exceeded": 1,
+    "api_failed": 2
+  },
+  "clusters": [
+    {
+      "cluster_id": "cluster_0",
+      "strategy_name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+      "strategy_description": "This strategy effectively combines relatable lifestyle scenarios with a problem-solution framework to highlight product benefits and drive conversions. By leveraging emotional resonance, live demonstrations, and clear CTAs, it creates a seamless path from engagement to action.",
+      "copy_strategy": "• All ads open with a relatable lifestyle situation to immediately capture attention.\n• Each ad presents a clear problem followed by a product-centered solution.\n• The ads emphasize convenience, achievement, and relief as key benefits.\n• Live demonstrations or product close-ups are used to build trust and credibility.\n• All ads conclude with a strong, direct 'Shop Now' call-to-action.",
+      "when_to_use": "Start with a relatable lifestyle scenario that mirrors your target audience's daily challenges.\nClearly define a specific problem and position your product as the ideal solution.\nIncorporate live demonstrations or close-ups to visually showcase the product's effectiveness.\nHighlight emotional and practical benefits, focusing on convenience, achievement, and relief.\nEnd with a strong, direct call-to-action like 'Shop Now' to drive immediate conversions.",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Conversion",
+      "marketing_report": {
+        "strategy_name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+        "executive_summary": "This strategy effectively combines relatable lifestyle scenarios with a problem-solution framework to highlight product benefits and drive conversions. By leveraging emotional resonance, live demonstrations, and clear CTAs, it creates a seamless path from engagement to action.",
+        "why_grouped_together": "• All ads open with a relatable lifestyle situation to immediately capture attention.\n• Each ad presents a clear problem followed by a product-centered solution.\n• The ads emphasize convenience, achievement, and relief as key benefits.\n• Live demonstrations or product close-ups are used to build trust and credibility.\n• All ads conclude with a strong, direct 'Shop Now' call-to-action.",
+        "visual_pattern": "The ads feature a mix of lifestyle visuals and product close-ups, often shot from a first-person or point-of-view (POV) perspective. Editing is clean and dynamic, with quick cuts to maintain engagement. Bright, inviting lighting and warm tones reinforce the emotional appeal of joy and convenience.",
+        "storytelling_pattern": "The narrative arc follows a consistent flow: HOOK (relatable lifestyle scenario) → PROBLEM (pain point introduced) → SOLUTION (product as the answer) → PROOF (live demo or testimonial) → BENEFIT (emotional or practical payoff) → CTA (direct action prompt).",
+        "psychology": "The ads tap into the psychological motivators of convenience (making life easier), achievement (solving a problem effectively), and relief (removing frustration). They also evoke joy by positioning the product as a source of happiness and belonging.",
+        "marketing_goal": "Conversion",
+        "how_to_replicate": [
+          "Start with a relatable lifestyle scenario that mirrors your target audience's daily challenges.",
+          "Clearly define a specific problem and position your product as the ideal solution.",
+          "Incorporate live demonstrations or close-ups to visually showcase the product's effectiveness.",
+          "Highlight emotional and practical benefits, focusing on convenience, achievement, and relief.",
+          "End with a strong, direct call-to-action like 'Shop Now' to drive immediate conversions."
+        ]
+      },
+      "quality_metrics": {
+        "internal_cohesion": 0.7089,
+        "cross_cluster_separation": 1.0,
+        "dominant_brand_percentage": 1.0,
+        "recipe_diversity": 1.0,
+        "visual_diversity": 0.8571,
+        "narrative_similarity": 1.0,
+        "psychological_consistency": 0.7143,
+        "strength_explanation": "This cluster is strong because: High semantic cohesion across ad copy & visual descriptions. Consistent storytelling pattern (100% share identical stage flow). Identical Call-To-Action strategy ('Shop Now'). Unified creative framework ('Problem → Solution')."
+      },
+      "number_of_ads": 7,
+      "frequency_percentage": 100.0,
+      "cluster_confidence": 0.5478,
+      "brands": [
+        "blinkit"
+      ],
+      "is_noise_cluster": false,
+      "representative_ads": [
+        {
+          "ad_id": "1670058424317655",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8868,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Convenience",
+              "Relief",
+              "Joy"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1515084756995531",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8761,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Curiosity",
+              "Social Proof",
+              "Belonging",
+              "Novelty"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1394221922532142",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8732,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Convenience",
+              "Urgency",
+              "Achievement"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "1670058424317655",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8868,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Convenience",
+              "Relief",
+              "Joy"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1515084756995531",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8761,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Lifestyle → Product",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Curiosity",
+              "Social Proof",
+              "Belonging",
+              "Novelty"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1394221922532142",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8732,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Convenience",
+              "Urgency",
+              "Achievement"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1723075468881212",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8716,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Storytelling",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Belonging",
+              "Joy",
+              "Relief"
+            ],
+            "dominant_emotion": "Joy",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1389096152944909",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8698,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Achievement",
+              "Aspiration",
+              "Convenience"
+            ],
+            "dominant_emotion": "Inspiration",
+            "dominant_cta": "Sign Up",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1883713245610791",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8571,
+          "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Offer",
+            "dominant_psychology": [
+              "Convenience",
+              "Achievement",
+              "Aspiration"
+            ],
+            "dominant_emotion": "Excitement",
+            "dominant_cta": "Download",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        },
+        {
+          "ad_id": "1752034805981775",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.8294,
+          "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "thumbnail": "",
+          "creative_recipe": {
+            "dominant_framework": "Problem → Solution",
+            "dominant_hook": "Lifestyle Situation",
+            "dominant_psychology": [
+              "Convenience",
+              "Achievement",
+              "Relief"
+            ],
+            "dominant_emotion": "Relief",
+            "dominant_cta": "Shop Now",
+            "recipe_flow": [
+              "HOOK",
+              "PROBLEM",
+              "SOLUTION",
+              "PROOF",
+              "BENEFIT",
+              "CTA"
+            ]
+          }
+        }
+      ],
+      "dominant_framework": "Problem → Solution",
+      "dominant_hook": "Lifestyle Situation",
+      "dominant_visual_style": [
+        "Lifestyle",
+        "Product Close-up",
+        "POV"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Achievement",
+        "Relief"
+      ],
+      "dominant_emotion": "Joy",
+      "dominant_cta": "Shop Now",
+      "common_recipe_flow": [
+        "HOOK",
+        "PROBLEM",
+        "SOLUTION",
+        "PROOF",
+        "BENEFIT",
+        "CTA"
+      ],
+      "recipe_hashes": {
+        "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP": 1,
+        "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW": 1,
+        "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+        "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD": 1
+      },
+      "dominant_features": [
+        "Offer",
+        "Problem Solution",
+        "Achievement",
+        "Feature Walkthrough"
+      ],
+      "creative_recipe": {
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Lifestyle Situation",
+        "dominant_psychology": [
+          "Convenience",
+          "Achievement",
+          "Relief"
+        ],
+        "dominant_emotion": "Joy",
+        "dominant_cta": "Shop Now",
+        "recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ]
+      },
+      "centroid": [
+        -0.036342352628707886,
+        0.045340437442064285,
+        0.00970464013516903,
+        0.021125221624970436,
+        0.09028828144073486,
+        0.018021196126937866,
+        0.1050528809428215,
+        0.0348932184278965,
+        0.007776631973683834,
+        -0.0727233737707138,
+        0.05285551771521568,
+        0.0253389123827219,
+        -0.009376990608870983,
+        -0.03263072669506073,
+        0.07846727222204208,
+        -0.028413893654942513,
+        0.05726948007941246,
+        0.0010511652799323201,
+        0.0026576046366244555,
+        0.008566212840378284,
+        -0.007031714078038931,
+        0.01131418813019991,
+        0.023399783298373222,
+        0.047366321086883545,
+        -0.06934495270252228,
+        -0.02623097039759159,
+        -0.020401252433657646,
+        0.0066268048249185085,
+        0.0012702291132882237,
+        -0.019895542412996292,
+        0.05971704050898552,
+        0.04387383908033371,
+        0.09563606977462769,
+        -0.040489282459020615,
+        0.007169636897742748,
+        0.021498974412679672,
+        -0.002756776986643672,
+        -0.03537347912788391,
+        -0.05221627280116081,
+        0.03824213519692421,
+        0.0006848237244412303,
+        -0.1022009626030922,
+        -0.04823087900876999,
+        -0.014245475642383099,
+        0.00298786791972816,
+        -0.050782497972249985,
+        0.0010164164705201983,
+        0.03251075744628906,
+        0.06942523270845413,
+        0.027289804071187973,
+        -0.0820777416229248,
+        -0.08591119199991226,
+        -0.013774230144917965,
+        -0.11967270821332932,
+        -0.010374218225479126,
+        0.03634112328290939,
+        -0.027701985090970993,
+        -0.016118252649903297,
+        0.02889595367014408,
+        0.010109946131706238,
+        0.05067918449640274,
+        -0.03461793437600136,
+        -0.019774699583649635,
+        0.06730718910694122,
+        0.035213496536016464,
+        -0.04149147495627403,
+        -0.05121944472193718,
+        0.03681817650794983,
+        -0.06930377334356308,
+        -0.017741654068231583,
+        0.03731612488627434,
+        -0.016493478789925575,
+        0.0028237539809197187,
+        0.017639178782701492,
+        0.01064878236502409,
+        0.0024362695403397083,
+        -0.013665841892361641,
+        -0.048734698444604874,
+        0.047848399728536606,
+        0.005768441129475832,
+        0.03865373879671097,
+        -0.08168347924947739,
+        -0.07713485509157181,
+        0.022201472893357277,
+        -0.010077775456011295,
+        -0.019030561670660973,
+        0.01153404451906681,
+        -0.0517854280769825,
+        0.03961851820349693,
+        0.016139863058924675,
+        -0.058985885232686996,
+        0.0080497981980443,
+        -0.0336325466632843,
+        -0.007295095827430487,
+        -0.10880140215158463,
+        -0.05742434039711952,
+        -0.05696115270256996,
+        -0.053516823798418045,
+        -0.04010562226176262,
+        0.07964766770601273,
+        -0.009373947978019714,
+        0.06595558673143387,
+        0.0625327080488205,
+        -0.028202565386891365,
+        -0.008891858160495758,
+        -0.10389471054077148,
+        -0.05447113886475563,
+        0.08073640614748001,
+        0.07607168704271317,
+        0.0839252695441246,
+        -0.049173176288604736,
+        -0.006329660303890705,
+        0.024947574362158775,
+        -0.018691467121243477,
+        0.041638221591711044,
+        0.026079710572957993,
+        -0.06850730627775192,
+        -0.025528211146593094,
+        0.052220668643713,
+        -0.02334141544997692,
+        0.06838182359933853,
+        0.04115188494324684,
+        0.02276177518069744,
+        -0.010526524856686592,
+        0.015615795738995075,
+        -0.022475793957710266,
+        0.02929776906967163,
+        -1.2640926457407095e-33,
+        -0.02632668986916542,
+        0.04153652861714363,
+        0.07284998148679733,
+        0.06811413168907166,
+        0.038073647767305374,
+        -0.024511361494660378,
+        -0.050156619399785995,
+        -0.04510204866528511,
+        -0.04278893023729324,
+        0.05136827751994133,
+        0.041300177574157715,
+        0.05462842062115669,
+        -0.015206989832222462,
+        0.1591687947511673,
+        0.00203728093765676,
+        -0.014869356527924538,
+        -0.08262445777654648,
+        0.0009024097817018628,
+        0.047500841319561005,
+        0.04368622228503227,
+        -0.0393073633313179,
+        0.0034715011715888977,
+        -0.04747261479496956,
+        -0.002024811925366521,
+        -0.056249864399433136,
+        -0.008990827016532421,
+        0.03584327548742294,
+        -0.0008013941114768386,
+        0.014529155567288399,
+        0.014683053828775883,
+        -0.03683965653181076,
+        0.01577906310558319,
+        -0.058788929134607315,
+        -0.10226030647754669,
+        -0.008627110160887241,
+        -0.006923812907189131,
+        -0.012616449035704136,
+        -0.10523169487714767,
+        0.022014647722244263,
+        0.01985231600701809,
+        -0.04567357525229454,
+        -0.01964258961379528,
+        -0.002278367057442665,
+        0.04555545374751091,
+        0.005300059914588928,
+        0.1344599425792694,
+        0.034160345792770386,
+        0.02677922137081623,
+        -0.03165009245276451,
+        0.06716477870941162,
+        -0.02691676840186119,
+        -0.01723707653582096,
+        0.011965553276240826,
+        0.011814159341156483,
+        -0.102719746530056,
+        -0.04546263813972473,
+        -0.04365312308073044,
+        -0.04547961801290512,
+        0.017552508041262627,
+        -0.08546019345521927,
+        0.042302437126636505,
+        -0.022771434858441353,
+        -0.025879723951220512,
+        -0.012391460128128529,
+        -0.0866473838686943,
+        0.01504818256944418,
+        0.03590129688382149,
+        -0.09355128556489944,
+        0.018617911264300346,
+        0.07374735921621323,
+        -0.0016814398113638163,
+        0.01929415389895439,
+        0.008989786729216576,
+        -0.0549728162586689,
+        -0.02778252772986889,
+        0.0014530569314956665,
+        -0.032573599368333817,
+        -0.01349016185849905,
+        0.0661708265542984,
+        0.016641447320580482,
+        0.0587056465446949,
+        -0.03952328488230705,
+        0.018527457490563393,
+        0.006158443633466959,
+        0.08432943373918533,
+        0.015840670093894005,
+        -0.03713967651128769,
+        -0.09723693877458572,
+        -0.03082175739109516,
+        0.05521543696522713,
+        -0.008573747240006924,
+        0.01978016085922718,
+        -0.006613656412810087,
+        0.09822007268667221,
+        -0.00939655490219593,
+        -3.4367397985000907e-34,
+        -0.004023207817226648,
+        -0.008497108705341816,
+        0.0042741079814732075,
+        0.05198751017451286,
+        0.04769936203956604,
+        -0.02048676647245884,
+        -0.027323495596647263,
+        0.01902509108185768,
+        0.054046690464019775,
+        0.06509287655353546,
+        -0.040263306349515915,
+        -0.012946926057338715,
+        0.02584703452885151,
+        0.006640628445893526,
+        0.03066037967801094,
+        0.014215814881026745,
+        0.05812782794237137,
+        0.023010099306702614,
+        -0.03563308343291283,
+        -0.012049264274537563,
+        0.016733577474951744,
+        0.06814513355493546,
+        -0.013841720297932625,
+        -0.0019005283247679472,
+        -0.05078858137130737,
+        0.015143011696636677,
+        0.0360744409263134,
+        0.06366298347711563,
+        0.005637014750391245,
+        -0.03453812748193741,
+        0.01567205972969532,
+        -0.06432944536209106,
+        -0.0011535478988662362,
+        -0.004117028322070837,
+        0.021003112196922302,
+        0.07635975629091263,
+        0.03719417378306389,
+        -0.05932443588972092,
+        -0.013755756430327892,
+        0.03209829330444336,
+        -0.003722954308614135,
+        -0.05557103827595711,
+        -0.03458552062511444,
+        0.013494372367858887,
+        -0.012435291893780231,
+        0.009172708727419376,
+        0.056169748306274414,
+        -0.0708705335855484,
+        -0.010026195086538792,
+        0.04413824900984764,
+        0.032127976417541504,
+        0.020238304510712624,
+        0.022266322746872902,
+        -0.022798407822847366,
+        -0.07353020459413528,
+        -0.02217799425125122,
+        -0.05918080732226372,
+        -0.00950043648481369,
+        -0.013503862544894218,
+        0.016835568472743034,
+        0.00827884767204523,
+        0.07641918212175369,
+        -0.0414259135723114,
+        -0.02400357834994793,
+        -0.02153646945953369,
+        -0.027974311262369156,
+        0.03551555052399635,
+        -0.00743085378780961,
+        -0.07413630932569504,
+        0.002955199684947729,
+        0.017185956239700317,
+        -0.007476482540369034,
+        -0.04004945233464241,
+        -0.04208905249834061,
+        -0.0827741026878357,
+        -0.03826316073536873,
+        0.0005508847534656525,
+        0.005247193388640881,
+        -0.016138413920998573,
+        -0.0255171749740839,
+        -0.05953851714730263,
+        -0.02686666138470173,
+        0.04211253300309181,
+        0.025625338777899742,
+        0.0005063862190581858,
+        0.03667867183685303,
+        -0.07569137960672379,
+        0.0453796349465847,
+        -0.049290213733911514,
+        0.08431526273488998,
+        0.018618077039718628,
+        0.05682605877518654,
+        -0.0674860030412674,
+        0.09203428030014038,
+        -0.004997596610337496,
+        -4.4944915345013214e-08,
+        0.03284617140889168,
+        -0.0477001778781414,
+        0.005142903421074152,
+        0.0029771162662655115,
+        0.04760948568582535,
+        0.00334259239025414,
+        0.014303929172456264,
+        -0.07122235000133514,
+        0.006215336732566357,
+        0.02602684125304222,
+        0.013799498789012432,
+        0.061741121113300323,
+        -0.04734284430742264,
+        0.05181713029742241,
+        -0.008332780562341213,
+        -0.001674562692642212,
+        -0.02036884054541588,
+        -0.010249235667288303,
+        -0.03762221708893776,
+        0.017818687483668327,
+        0.04924460127949715,
+        0.023983167484402657,
+        0.0721675232052803,
+        -0.03362860530614853,
+        -0.07003147155046463,
+        -0.0022064363583922386,
+        0.01714896596968174,
+        0.018052464351058006,
+        0.036375824362039566,
+        -0.026474742218852043,
+        -0.02495291829109192,
+        0.05145921930670738,
+        -0.03858524560928345,
+        0.017949054017663002,
+        -0.0054146586917340755,
+        -0.04233914986252785,
+        -0.01431128941476345,
+        -0.011906551197171211,
+        0.012566206976771355,
+        -0.0104812728241086,
+        -0.05677188187837601,
+        -0.029930800199508667,
+        0.017449481412768364,
+        0.023915046826004982,
+        -0.04627621918916702,
+        0.037257708609104156,
+        -0.025921756401658058,
+        -0.04766450449824333,
+        -0.0013990428997203708,
+        0.08581941574811935,
+        -0.07550890743732452,
+        -0.04501580819487572,
+        0.01699293963611126,
+        0.017467085272073746,
+        0.006554750259965658,
+        -0.020523319020867348,
+        -0.05250326916575432,
+        0.01081728283315897,
+        0.012972763739526272,
+        0.05552220717072487,
+        0.08680117130279541,
+        0.006086251698434353,
+        -0.006410304456949234,
+        -0.002864451613277197
+      ],
+      "similarity_statistics": {
+        "mean_cosine_similarity": 0.7089,
+        "min_cosine_similarity": 0.6009,
+        "max_cosine_similarity": 0.8471,
+        "recipe_hash_consistency": 0.1429,
+        "taxonomy_consistency": 0.6071,
+        "embedding_cohesion": 0.7089,
+        "hdbscan_mean_probability": 1.0
+      }
+    },
+    {
+      "cluster_id": "incomplete",
+      "strategy_name": "Analysis Incomplete",
+      "strategy_description": "These advertisements did not complete creative extraction successfully (typically due to API rate-limit quotas).",
+      "copy_strategy": "No strategy available.",
+      "when_to_use": "",
+      "when_not_to_use": "",
+      "ideal_business_types": [],
+      "marketing_goal": "Awareness",
+      "marketing_report": null,
+      "quality_metrics": null,
+      "number_of_ads": 3,
+      "frequency_percentage": 30.0,
+      "cluster_confidence": 0.0,
+      "brands": [
+        "blinkit"
+      ],
+      "is_noise_cluster": true,
+      "representative_ads": [
+        {
+          "ad_id": "2015703425711691",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\2015703425711691\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "3145109385696727",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\3145109385696727\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "4445974905725553",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\4445974905725553\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "all_ads": [
+        {
+          "ad_id": "2015703425711691",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\2015703425711691\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "3145109385696727",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\3145109385696727\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        },
+        {
+          "ad_id": "4445974905725553",
+          "brand": "blinkit",
+          "similarity_to_centroid": 0.0,
+          "recipe_hash": "",
+          "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\4445974905725553\\thumbnail.jpg",
+          "creative_recipe": {
+            "dominant_framework": "Incomplete",
+            "dominant_hook": "Incomplete",
+            "dominant_psychology": [],
+            "dominant_emotion": "Incomplete",
+            "dominant_cta": "Incomplete",
+            "recipe_flow": []
+          }
+        }
+      ],
+      "dominant_framework": "",
+      "dominant_hook": "",
+      "dominant_visual_style": [],
+      "dominant_psychology": [],
+      "dominant_emotion": "",
+      "dominant_cta": "",
+      "common_recipe_flow": [],
+      "recipe_hashes": {},
+      "dominant_features": [],
+      "creative_recipe": {},
+      "centroid": null,
+      "similarity_statistics": null
+    }
+  ],
+  "brand_insights": {
+    "blinkit": {
+      "brand": "blinkit",
+      "total_ads": 7,
+      "creative_strategies": [
+        {
+          "name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+          "ads": 3,
+          "percentage": 42.9
+        },
+        {
+          "name": "Analysis Incomplete",
+          "ads": 3,
+          "percentage": 42.9
+        }
+      ],
+      "top_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Storytelling"
+      ],
+      "top_hooks": [
+        "Lifestyle Situation",
+        "Offer"
+      ],
+      "top_psychology": [
+        "Convenience",
+        "Achievement",
+        "Relief",
+        "Aspiration",
+        "Belonging"
+      ],
+      "top_emotions": [
+        "Joy",
+        "Excitement",
+        "Inspiration",
+        "Relief"
+      ],
+      "top_visual_styles": [
+        "Lifestyle",
+        "Product Close-up",
+        "POV",
+        "UGC",
+        "Studio"
+      ],
+      "top_cta": [
+        "Shop Now",
+        "Sign Up",
+        "Download"
+      ],
+      "top_recipe_hashes": [
+        "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+        "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW"
+      ],
+      "recommended_strategy": "Problem → Solution Lifestyle Situation Conversion Strategy",
+      "brand_similarity_score": 0.7089,
+      "dominant_hooks": [
+        "Lifestyle Situation",
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Storytelling"
+      ],
+      "dominant_psychology": [
+        "Convenience",
+        "Achievement",
+        "Relief",
+        "Aspiration",
+        "Belonging"
+      ],
+      "dominant_emotions": [
+        "Joy",
+        "Excitement",
+        "Inspiration",
+        "Relief"
+      ],
+      "dominant_cta": [
+        "Shop Now",
+        "Sign Up",
+        "Download"
+      ]
+    }
+  },
+  "multi_brand_insights": {
+    "total_ads": 7,
+    "brands": [
+      "blinkit"
+    ],
+    "creative_strategy_distribution": [
+      {
+        "name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+        "ads": 7,
+        "percentage": 100.0
+      },
+      {
+        "name": "Analysis Incomplete",
+        "ads": 3,
+        "percentage": 42.9
+      }
+    ],
+    "shared_strategies": [],
+    "unique_brand_strategies": {
+      "blinkit": [
+        "Problem → Solution Lifestyle Situation Conversion Strategy",
+        "Analysis Incomplete"
+      ]
+    },
+    "dominant_psychology": [
+      "Convenience",
+      "Achievement",
+      "Relief",
+      "Aspiration",
+      "Belonging"
+    ],
+    "dominant_hooks": [
+      "Lifestyle Situation",
+      "Offer"
+    ],
+    "dominant_frameworks": [
+      "Problem → Solution",
+      "Lifestyle → Product",
+      "Storytelling"
+    ],
+    "dominant_cta": [
+      "Shop Now",
+      "Sign Up",
+      "Download"
+    ],
+    "dominant_recipe": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+    "cross_brand_similarity": 0.7089,
+    "creative_overlap_matrix": {
+      "blinkit": {
+        "blinkit": 0.7089
+      }
+    }
+  },
+  "brand_playbook": {
+    "title": "Creative Strategy Playbook: Problem-Solution Lifestyle",
+    "executive_summary": "This playbook highlights the most effective creative patterns, emphasizing relatable lifestyle scenarios paired with a problem-solution framework. By leveraging emotional resonance, clear product demonstrations, and strong CTAs, marketers can drive engagement and conversions seamlessly.",
+    "dominant_strategy": "Problem-Solution Lifestyle",
+    "recommended_recipe": {
+      "hook": "Lifestyle Situation",
+      "framework": "Problem → Solution",
+      "visual_style": "Lifestyle",
+      "psychology": [
+        "Convenience",
+        "Achievement",
+        "Relief",
+        "Aspiration",
+        "Belonging"
+      ],
+      "emotion": "Inspiration",
+      "cta": "Sign Up"
+    },
+    "recommended_hooks": [
+      "Lifestyle Situation",
+      "Offer",
+      "Relatable Problem",
+      "Aspirational Outcome",
+      "Urgency"
+    ],
+    "recommended_frameworks": [
+      "Problem → Solution",
+      "Lifestyle → Product",
+      "Storytelling",
+      "Before → After",
+      "Step-by-Step Demonstration"
+    ],
+    "recommended_psychology": [
+      "Convenience",
+      "Achievement",
+      "Relief",
+      "Aspiration",
+      "Belonging"
+    ],
+    "recommended_visual_style": [
+      "Lifestyle",
+      "Product Close-up",
+      "POV",
+      "Before-and-After",
+      "Live Demonstration"
+    ],
+    "recommended_cta": "Sign Up",
+    "creative_guidelines": [
+      "Start with a relatable lifestyle scenario that highlights a common problem.",
+      "Quickly transition to a clear, visually engaging solution using the product or service.",
+      "Incorporate emotional triggers such as aspiration or relief to create resonance.",
+      "Use live demonstrations or feature walkthroughs to build trust and credibility.",
+      "Keep the messaging concise and focused on the product's core benefit.",
+      "End with a strong, action-oriented CTA that aligns with the desired conversion goal."
+    ],
+    "copy_this_strategy": "Begin by identifying a common lifestyle situation that your target audience can relate to. Introduce a problem within this scenario and immediately present your product or service as the solution. Use visuals that showcase the product in action, emphasizing its benefits and ease of use. Leverage emotional triggers like achievement or relief to connect with the audience. Conclude with a clear and compelling CTA, such as 'Sign Up,' to guide the audience toward taking action.",
+    "avoid_patterns": [
+      "Overly abstract or conceptual visuals that lack relatability.",
+      "CTAs that are vague or lack urgency.",
+      "Overloading the ad with too much information or features.",
+      "Ignoring emotional triggers and focusing solely on functional benefits."
+    ],
+    "marketing_recommendations": [
+      "Focus on crafting ads that mirror real-life scenarios your audience experiences daily.",
+      "Use the problem-solution framework to clearly articulate how your product addresses a specific pain point.",
+      "Incorporate emotional storytelling to deepen audience connection and drive engagement.",
+      "Invest in high-quality visuals that highlight both the lifestyle context and the product in action.",
+      "Ensure your CTA is direct, action-oriented, and aligned with the desired conversion goal."
+    ]
+  },
+  "executive_summary": "The analysis of seven advertisements reveals a singular, highly cohesive creative strategy: the Problem → Solution Lifestyle Situation Conversion Strategy, utilized uniformly across all ads. This consistency underscores its strategic importance, as it effectively integrates dominant psychological triggers such as convenience, achievement, and aspiration to resonate with consumer motivations. The prevalence of hooks rooted in relatable lifestyle scenarios and compelling offers further amplifies engagement potential, while the reliance on frameworks like Problem → Solution and Storytelling highlights a deliberate focus on narrative-driven persuasion. Despite the absence of shared cross-brand strategies, the moderate cross-brand similarity score of 0.709 suggests a converging alignment in creative execution within the competitive landscape. These findings indicate a well-defined, consumer-centric approach that prioritizes emotional connection and practical relevance to drive conversions.",
+  "similarity_graph": {
+    "1389096152944909": [
+      {
+        "ad_id": "1883713245610791",
+        "brand": "blinkit",
+        "similarity_score": 0.7928,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1723075468881212",
+        "brand": "blinkit",
+        "similarity_score": 0.7588,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1515084756995531",
+        "brand": "blinkit",
+        "similarity_score": 0.7173,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1670058424317655",
+        "brand": "blinkit",
+        "similarity_score": 0.6952,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1394221922532142",
+        "brand": "blinkit",
+        "similarity_score": 0.6903,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1752034805981775",
+        "brand": "blinkit",
+        "similarity_score": 0.6201,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1394221922532142": [
+      {
+        "ad_id": "1752034805981775",
+        "brand": "blinkit",
+        "similarity_score": 0.8471,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1670058424317655",
+        "brand": "blinkit",
+        "similarity_score": 0.7285,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1883713245610791",
+        "brand": "blinkit",
+        "similarity_score": 0.7002,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1389096152944909",
+        "brand": "blinkit",
+        "similarity_score": 0.6903,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1515084756995531",
+        "brand": "blinkit",
+        "similarity_score": 0.6767,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1723075468881212",
+        "brand": "blinkit",
+        "similarity_score": 0.6522,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1515084756995531": [
+      {
+        "ad_id": "1723075468881212",
+        "brand": "blinkit",
+        "similarity_score": 0.7959,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1670058424317655",
+        "brand": "blinkit",
+        "similarity_score": 0.7723,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1389096152944909",
+        "brand": "blinkit",
+        "similarity_score": 0.7173,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1883713245610791",
+        "brand": "blinkit",
+        "similarity_score": 0.7047,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1394221922532142",
+        "brand": "blinkit",
+        "similarity_score": 0.6767,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1752034805981775",
+        "brand": "blinkit",
+        "similarity_score": 0.6457,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1670058424317655": [
+      {
+        "ad_id": "1723075468881212",
+        "brand": "blinkit",
+        "similarity_score": 0.8049,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1515084756995531",
+        "brand": "blinkit",
+        "similarity_score": 0.7723,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1394221922532142",
+        "brand": "blinkit",
+        "similarity_score": 0.7285,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1389096152944909",
+        "brand": "blinkit",
+        "similarity_score": 0.6952,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1883713245610791",
+        "brand": "blinkit",
+        "similarity_score": 0.694,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1752034805981775",
+        "brand": "blinkit",
+        "similarity_score": 0.6829,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1723075468881212": [
+      {
+        "ad_id": "1670058424317655",
+        "brand": "blinkit",
+        "similarity_score": 0.8049,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1515084756995531",
+        "brand": "blinkit",
+        "similarity_score": 0.7959,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1389096152944909",
+        "brand": "blinkit",
+        "similarity_score": 0.7588,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1883713245610791",
+        "brand": "blinkit",
+        "similarity_score": 0.673,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1394221922532142",
+        "brand": "blinkit",
+        "similarity_score": 0.6522,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1752034805981775",
+        "brand": "blinkit",
+        "similarity_score": 0.6009,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1752034805981775": [
+      {
+        "ad_id": "1394221922532142",
+        "brand": "blinkit",
+        "similarity_score": 0.8471,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1670058424317655",
+        "brand": "blinkit",
+        "similarity_score": 0.6829,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1515084756995531",
+        "brand": "blinkit",
+        "similarity_score": 0.6457,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1883713245610791",
+        "brand": "blinkit",
+        "similarity_score": 0.6328,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1389096152944909",
+        "brand": "blinkit",
+        "similarity_score": 0.6201,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1723075468881212",
+        "brand": "blinkit",
+        "similarity_score": 0.6009,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ],
+    "1883713245610791": [
+      {
+        "ad_id": "1389096152944909",
+        "brand": "blinkit",
+        "similarity_score": 0.7928,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+        "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1515084756995531",
+        "brand": "blinkit",
+        "similarity_score": 0.7047,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1394221922532142",
+        "brand": "blinkit",
+        "similarity_score": 0.7002,
+        "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1670058424317655",
+        "brand": "blinkit",
+        "similarity_score": 0.694,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1723075468881212",
+        "brand": "blinkit",
+        "similarity_score": 0.673,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      },
+      {
+        "ad_id": "1752034805981775",
+        "brand": "blinkit",
+        "similarity_score": 0.6328,
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+        "thumbnail": "",
+        "strategy_name": ""
+      }
+    ]
+  },
+  "dashboard": {
+    "analysis_id": "4f493999-87e1-4abf-bc3d-52c71ed0a359",
+    "generated_at": "2026-07-21T05:06:51.672943+00:00",
+    "overview": {
+      "total_ads": 10,
+      "brands_analyzed": [
+        "blinkit"
+      ],
+      "total_strategies_discovered": 1,
+      "top_strategy": "Problem → Solution Lifestyle Situation Conversion Strategy",
+      "top_strategy_percentage": 100.0,
+      "cross_brand_similarity": 0.7089,
+      "noise_ads": 3,
+      "ads_with_embeddings": 7
+    },
+    "strategy_distribution": [
+      {
+        "name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+        "ads": 7,
+        "percentage": 100.0
+      }
+    ],
+    "creative_clusters": [
+      {
+        "cluster_id": "cluster_0",
+        "strategy_name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+        "strategy_description": "This strategy effectively combines relatable lifestyle scenarios with a problem-solution framework to highlight product benefits and drive conversions. By leveraging emotional resonance, live demonstrations, and clear CTAs, it creates a seamless path from engagement to action.",
+        "copy_strategy": "• All ads open with a relatable lifestyle situation to immediately capture attention.\n• Each ad presents a clear problem followed by a product-centered solution.\n• The ads emphasize convenience, achievement, and relief as key benefits.\n• Live demonstrations or product close-ups are used to build trust and credibility.\n• All ads conclude with a strong, direct 'Shop Now' call-to-action.",
+        "when_to_use": "Start with a relatable lifestyle scenario that mirrors your target audience's daily challenges.\nClearly define a specific problem and position your product as the ideal solution.\nIncorporate live demonstrations or close-ups to visually showcase the product's effectiveness.\nHighlight emotional and practical benefits, focusing on convenience, achievement, and relief.\nEnd with a strong, direct call-to-action like 'Shop Now' to drive immediate conversions.",
+        "when_not_to_use": "",
+        "ideal_business_types": [],
+        "marketing_goal": "Conversion",
+        "marketing_report": {
+          "strategy_name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+          "executive_summary": "This strategy effectively combines relatable lifestyle scenarios with a problem-solution framework to highlight product benefits and drive conversions. By leveraging emotional resonance, live demonstrations, and clear CTAs, it creates a seamless path from engagement to action.",
+          "why_grouped_together": "• All ads open with a relatable lifestyle situation to immediately capture attention.\n• Each ad presents a clear problem followed by a product-centered solution.\n• The ads emphasize convenience, achievement, and relief as key benefits.\n• Live demonstrations or product close-ups are used to build trust and credibility.\n• All ads conclude with a strong, direct 'Shop Now' call-to-action.",
+          "visual_pattern": "The ads feature a mix of lifestyle visuals and product close-ups, often shot from a first-person or point-of-view (POV) perspective. Editing is clean and dynamic, with quick cuts to maintain engagement. Bright, inviting lighting and warm tones reinforce the emotional appeal of joy and convenience.",
+          "storytelling_pattern": "The narrative arc follows a consistent flow: HOOK (relatable lifestyle scenario) → PROBLEM (pain point introduced) → SOLUTION (product as the answer) → PROOF (live demo or testimonial) → BENEFIT (emotional or practical payoff) → CTA (direct action prompt).",
+          "psychology": "The ads tap into the psychological motivators of convenience (making life easier), achievement (solving a problem effectively), and relief (removing frustration). They also evoke joy by positioning the product as a source of happiness and belonging.",
+          "marketing_goal": "Conversion",
+          "how_to_replicate": [
+            "Start with a relatable lifestyle scenario that mirrors your target audience's daily challenges.",
+            "Clearly define a specific problem and position your product as the ideal solution.",
+            "Incorporate live demonstrations or close-ups to visually showcase the product's effectiveness.",
+            "Highlight emotional and practical benefits, focusing on convenience, achievement, and relief.",
+            "End with a strong, direct call-to-action like 'Shop Now' to drive immediate conversions."
+          ]
+        },
+        "quality_metrics": {
+          "internal_cohesion": 0.7089,
+          "cross_cluster_separation": 1.0,
+          "dominant_brand_percentage": 1.0,
+          "recipe_diversity": 1.0,
+          "visual_diversity": 0.8571,
+          "narrative_similarity": 1.0,
+          "psychological_consistency": 0.7143,
+          "strength_explanation": "This cluster is strong because: High semantic cohesion across ad copy & visual descriptions. Consistent storytelling pattern (100% share identical stage flow). Identical Call-To-Action strategy ('Shop Now'). Unified creative framework ('Problem → Solution')."
+        },
+        "number_of_ads": 7,
+        "frequency_percentage": 100.0,
+        "cluster_confidence": 0.5478,
+        "brands": [
+          "blinkit"
+        ],
+        "is_noise_cluster": false,
+        "representative_ads": [
+          {
+            "ad_id": "1670058424317655",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8868,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Convenience",
+                "Relief",
+                "Joy"
+              ],
+              "dominant_emotion": "Joy",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1515084756995531",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8761,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Lifestyle → Product",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Curiosity",
+                "Social Proof",
+                "Belonging",
+                "Novelty"
+              ],
+              "dominant_emotion": "Joy",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1394221922532142",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8732,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Convenience",
+                "Urgency",
+                "Achievement"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "all_ads": [
+          {
+            "ad_id": "1670058424317655",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8868,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Convenience",
+                "Relief",
+                "Joy"
+              ],
+              "dominant_emotion": "Joy",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1515084756995531",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8761,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Lifestyle → Product",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Curiosity",
+                "Social Proof",
+                "Belonging",
+                "Novelty"
+              ],
+              "dominant_emotion": "Joy",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1394221922532142",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8732,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Convenience",
+                "Urgency",
+                "Achievement"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1723075468881212",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8716,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Storytelling",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Belonging",
+                "Joy",
+                "Relief"
+              ],
+              "dominant_emotion": "Joy",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1389096152944909",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8698,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1389096152944909\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Achievement",
+                "Aspiration",
+                "Convenience"
+              ],
+              "dominant_emotion": "Inspiration",
+              "dominant_cta": "Sign Up",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1883713245610791",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8571,
+            "recipe_hash": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD",
+            "thumbnail": "D:\\BCT-Meta ads\\collector_agent\\storage\\brands\\blinkit\\ads\\1883713245610791\\thumbnail.jpg",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Offer",
+              "dominant_psychology": [
+                "Convenience",
+                "Achievement",
+                "Aspiration"
+              ],
+              "dominant_emotion": "Excitement",
+              "dominant_cta": "Download",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          },
+          {
+            "ad_id": "1752034805981775",
+            "brand": "blinkit",
+            "similarity_to_centroid": 0.8294,
+            "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+            "thumbnail": "",
+            "creative_recipe": {
+              "dominant_framework": "Problem → Solution",
+              "dominant_hook": "Lifestyle Situation",
+              "dominant_psychology": [
+                "Convenience",
+                "Achievement",
+                "Relief"
+              ],
+              "dominant_emotion": "Relief",
+              "dominant_cta": "Shop Now",
+              "recipe_flow": [
+                "HOOK",
+                "PROBLEM",
+                "SOLUTION",
+                "PROOF",
+                "BENEFIT",
+                "CTA"
+              ]
+            }
+          }
+        ],
+        "dominant_framework": "Problem → Solution",
+        "dominant_hook": "Lifestyle Situation",
+        "dominant_visual_style": [
+          "Lifestyle",
+          "Product Close-up",
+          "POV"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Achievement",
+          "Relief"
+        ],
+        "dominant_emotion": "Joy",
+        "dominant_cta": "Shop Now",
+        "common_recipe_flow": [
+          "HOOK",
+          "PROBLEM",
+          "SOLUTION",
+          "PROOF",
+          "BENEFIT",
+          "CTA"
+        ],
+        "recipe_hashes": {
+          "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP": 1,
+          "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+          "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW": 1,
+          "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW": 1,
+          "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW": 1,
+          "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_RELIEF|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW": 1,
+          "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_DOWNLOAD": 1
+        },
+        "dominant_features": [
+          "Offer",
+          "Problem Solution",
+          "Achievement",
+          "Feature Walkthrough"
+        ],
+        "creative_recipe": {
+          "dominant_framework": "Problem → Solution",
+          "dominant_hook": "Lifestyle Situation",
+          "dominant_psychology": [
+            "Convenience",
+            "Achievement",
+            "Relief"
+          ],
+          "dominant_emotion": "Joy",
+          "dominant_cta": "Shop Now",
+          "recipe_flow": [
+            "HOOK",
+            "PROBLEM",
+            "SOLUTION",
+            "PROOF",
+            "BENEFIT",
+            "CTA"
+          ]
+        },
+        "centroid": [
+          -0.036342352628707886,
+          0.045340437442064285,
+          0.00970464013516903,
+          0.021125221624970436,
+          0.09028828144073486,
+          0.018021196126937866,
+          0.1050528809428215,
+          0.0348932184278965,
+          0.007776631973683834,
+          -0.0727233737707138,
+          0.05285551771521568,
+          0.0253389123827219,
+          -0.009376990608870983,
+          -0.03263072669506073,
+          0.07846727222204208,
+          -0.028413893654942513,
+          0.05726948007941246,
+          0.0010511652799323201,
+          0.0026576046366244555,
+          0.008566212840378284,
+          -0.007031714078038931,
+          0.01131418813019991,
+          0.023399783298373222,
+          0.047366321086883545,
+          -0.06934495270252228,
+          -0.02623097039759159,
+          -0.020401252433657646,
+          0.0066268048249185085,
+          0.0012702291132882237,
+          -0.019895542412996292,
+          0.05971704050898552,
+          0.04387383908033371,
+          0.09563606977462769,
+          -0.040489282459020615,
+          0.007169636897742748,
+          0.021498974412679672,
+          -0.002756776986643672,
+          -0.03537347912788391,
+          -0.05221627280116081,
+          0.03824213519692421,
+          0.0006848237244412303,
+          -0.1022009626030922,
+          -0.04823087900876999,
+          -0.014245475642383099,
+          0.00298786791972816,
+          -0.050782497972249985,
+          0.0010164164705201983,
+          0.03251075744628906,
+          0.06942523270845413,
+          0.027289804071187973,
+          -0.0820777416229248,
+          -0.08591119199991226,
+          -0.013774230144917965,
+          -0.11967270821332932,
+          -0.010374218225479126,
+          0.03634112328290939,
+          -0.027701985090970993,
+          -0.016118252649903297,
+          0.02889595367014408,
+          0.010109946131706238,
+          0.05067918449640274,
+          -0.03461793437600136,
+          -0.019774699583649635,
+          0.06730718910694122,
+          0.035213496536016464,
+          -0.04149147495627403,
+          -0.05121944472193718,
+          0.03681817650794983,
+          -0.06930377334356308,
+          -0.017741654068231583,
+          0.03731612488627434,
+          -0.016493478789925575,
+          0.0028237539809197187,
+          0.017639178782701492,
+          0.01064878236502409,
+          0.0024362695403397083,
+          -0.013665841892361641,
+          -0.048734698444604874,
+          0.047848399728536606,
+          0.005768441129475832,
+          0.03865373879671097,
+          -0.08168347924947739,
+          -0.07713485509157181,
+          0.022201472893357277,
+          -0.010077775456011295,
+          -0.019030561670660973,
+          0.01153404451906681,
+          -0.0517854280769825,
+          0.03961851820349693,
+          0.016139863058924675,
+          -0.058985885232686996,
+          0.0080497981980443,
+          -0.0336325466632843,
+          -0.007295095827430487,
+          -0.10880140215158463,
+          -0.05742434039711952,
+          -0.05696115270256996,
+          -0.053516823798418045,
+          -0.04010562226176262,
+          0.07964766770601273,
+          -0.009373947978019714,
+          0.06595558673143387,
+          0.0625327080488205,
+          -0.028202565386891365,
+          -0.008891858160495758,
+          -0.10389471054077148,
+          -0.05447113886475563,
+          0.08073640614748001,
+          0.07607168704271317,
+          0.0839252695441246,
+          -0.049173176288604736,
+          -0.006329660303890705,
+          0.024947574362158775,
+          -0.018691467121243477,
+          0.041638221591711044,
+          0.026079710572957993,
+          -0.06850730627775192,
+          -0.025528211146593094,
+          0.052220668643713,
+          -0.02334141544997692,
+          0.06838182359933853,
+          0.04115188494324684,
+          0.02276177518069744,
+          -0.010526524856686592,
+          0.015615795738995075,
+          -0.022475793957710266,
+          0.02929776906967163,
+          -1.2640926457407095e-33,
+          -0.02632668986916542,
+          0.04153652861714363,
+          0.07284998148679733,
+          0.06811413168907166,
+          0.038073647767305374,
+          -0.024511361494660378,
+          -0.050156619399785995,
+          -0.04510204866528511,
+          -0.04278893023729324,
+          0.05136827751994133,
+          0.041300177574157715,
+          0.05462842062115669,
+          -0.015206989832222462,
+          0.1591687947511673,
+          0.00203728093765676,
+          -0.014869356527924538,
+          -0.08262445777654648,
+          0.0009024097817018628,
+          0.047500841319561005,
+          0.04368622228503227,
+          -0.0393073633313179,
+          0.0034715011715888977,
+          -0.04747261479496956,
+          -0.002024811925366521,
+          -0.056249864399433136,
+          -0.008990827016532421,
+          0.03584327548742294,
+          -0.0008013941114768386,
+          0.014529155567288399,
+          0.014683053828775883,
+          -0.03683965653181076,
+          0.01577906310558319,
+          -0.058788929134607315,
+          -0.10226030647754669,
+          -0.008627110160887241,
+          -0.006923812907189131,
+          -0.012616449035704136,
+          -0.10523169487714767,
+          0.022014647722244263,
+          0.01985231600701809,
+          -0.04567357525229454,
+          -0.01964258961379528,
+          -0.002278367057442665,
+          0.04555545374751091,
+          0.005300059914588928,
+          0.1344599425792694,
+          0.034160345792770386,
+          0.02677922137081623,
+          -0.03165009245276451,
+          0.06716477870941162,
+          -0.02691676840186119,
+          -0.01723707653582096,
+          0.011965553276240826,
+          0.011814159341156483,
+          -0.102719746530056,
+          -0.04546263813972473,
+          -0.04365312308073044,
+          -0.04547961801290512,
+          0.017552508041262627,
+          -0.08546019345521927,
+          0.042302437126636505,
+          -0.022771434858441353,
+          -0.025879723951220512,
+          -0.012391460128128529,
+          -0.0866473838686943,
+          0.01504818256944418,
+          0.03590129688382149,
+          -0.09355128556489944,
+          0.018617911264300346,
+          0.07374735921621323,
+          -0.0016814398113638163,
+          0.01929415389895439,
+          0.008989786729216576,
+          -0.0549728162586689,
+          -0.02778252772986889,
+          0.0014530569314956665,
+          -0.032573599368333817,
+          -0.01349016185849905,
+          0.0661708265542984,
+          0.016641447320580482,
+          0.0587056465446949,
+          -0.03952328488230705,
+          0.018527457490563393,
+          0.006158443633466959,
+          0.08432943373918533,
+          0.015840670093894005,
+          -0.03713967651128769,
+          -0.09723693877458572,
+          -0.03082175739109516,
+          0.05521543696522713,
+          -0.008573747240006924,
+          0.01978016085922718,
+          -0.006613656412810087,
+          0.09822007268667221,
+          -0.00939655490219593,
+          -3.4367397985000907e-34,
+          -0.004023207817226648,
+          -0.008497108705341816,
+          0.0042741079814732075,
+          0.05198751017451286,
+          0.04769936203956604,
+          -0.02048676647245884,
+          -0.027323495596647263,
+          0.01902509108185768,
+          0.054046690464019775,
+          0.06509287655353546,
+          -0.040263306349515915,
+          -0.012946926057338715,
+          0.02584703452885151,
+          0.006640628445893526,
+          0.03066037967801094,
+          0.014215814881026745,
+          0.05812782794237137,
+          0.023010099306702614,
+          -0.03563308343291283,
+          -0.012049264274537563,
+          0.016733577474951744,
+          0.06814513355493546,
+          -0.013841720297932625,
+          -0.0019005283247679472,
+          -0.05078858137130737,
+          0.015143011696636677,
+          0.0360744409263134,
+          0.06366298347711563,
+          0.005637014750391245,
+          -0.03453812748193741,
+          0.01567205972969532,
+          -0.06432944536209106,
+          -0.0011535478988662362,
+          -0.004117028322070837,
+          0.021003112196922302,
+          0.07635975629091263,
+          0.03719417378306389,
+          -0.05932443588972092,
+          -0.013755756430327892,
+          0.03209829330444336,
+          -0.003722954308614135,
+          -0.05557103827595711,
+          -0.03458552062511444,
+          0.013494372367858887,
+          -0.012435291893780231,
+          0.009172708727419376,
+          0.056169748306274414,
+          -0.0708705335855484,
+          -0.010026195086538792,
+          0.04413824900984764,
+          0.032127976417541504,
+          0.020238304510712624,
+          0.022266322746872902,
+          -0.022798407822847366,
+          -0.07353020459413528,
+          -0.02217799425125122,
+          -0.05918080732226372,
+          -0.00950043648481369,
+          -0.013503862544894218,
+          0.016835568472743034,
+          0.00827884767204523,
+          0.07641918212175369,
+          -0.0414259135723114,
+          -0.02400357834994793,
+          -0.02153646945953369,
+          -0.027974311262369156,
+          0.03551555052399635,
+          -0.00743085378780961,
+          -0.07413630932569504,
+          0.002955199684947729,
+          0.017185956239700317,
+          -0.007476482540369034,
+          -0.04004945233464241,
+          -0.04208905249834061,
+          -0.0827741026878357,
+          -0.03826316073536873,
+          0.0005508847534656525,
+          0.005247193388640881,
+          -0.016138413920998573,
+          -0.0255171749740839,
+          -0.05953851714730263,
+          -0.02686666138470173,
+          0.04211253300309181,
+          0.025625338777899742,
+          0.0005063862190581858,
+          0.03667867183685303,
+          -0.07569137960672379,
+          0.0453796349465847,
+          -0.049290213733911514,
+          0.08431526273488998,
+          0.018618077039718628,
+          0.05682605877518654,
+          -0.0674860030412674,
+          0.09203428030014038,
+          -0.004997596610337496,
+          -4.4944915345013214e-08,
+          0.03284617140889168,
+          -0.0477001778781414,
+          0.005142903421074152,
+          0.0029771162662655115,
+          0.04760948568582535,
+          0.00334259239025414,
+          0.014303929172456264,
+          -0.07122235000133514,
+          0.006215336732566357,
+          0.02602684125304222,
+          0.013799498789012432,
+          0.061741121113300323,
+          -0.04734284430742264,
+          0.05181713029742241,
+          -0.008332780562341213,
+          -0.001674562692642212,
+          -0.02036884054541588,
+          -0.010249235667288303,
+          -0.03762221708893776,
+          0.017818687483668327,
+          0.04924460127949715,
+          0.023983167484402657,
+          0.0721675232052803,
+          -0.03362860530614853,
+          -0.07003147155046463,
+          -0.0022064363583922386,
+          0.01714896596968174,
+          0.018052464351058006,
+          0.036375824362039566,
+          -0.026474742218852043,
+          -0.02495291829109192,
+          0.05145921930670738,
+          -0.03858524560928345,
+          0.017949054017663002,
+          -0.0054146586917340755,
+          -0.04233914986252785,
+          -0.01431128941476345,
+          -0.011906551197171211,
+          0.012566206976771355,
+          -0.0104812728241086,
+          -0.05677188187837601,
+          -0.029930800199508667,
+          0.017449481412768364,
+          0.023915046826004982,
+          -0.04627621918916702,
+          0.037257708609104156,
+          -0.025921756401658058,
+          -0.04766450449824333,
+          -0.0013990428997203708,
+          0.08581941574811935,
+          -0.07550890743732452,
+          -0.04501580819487572,
+          0.01699293963611126,
+          0.017467085272073746,
+          0.006554750259965658,
+          -0.020523319020867348,
+          -0.05250326916575432,
+          0.01081728283315897,
+          0.012972763739526272,
+          0.05552220717072487,
+          0.08680117130279541,
+          0.006086251698434353,
+          -0.006410304456949234,
+          -0.002864451613277197
+        ],
+        "similarity_statistics": {
+          "mean_cosine_similarity": 0.7089,
+          "min_cosine_similarity": 0.6009,
+          "max_cosine_similarity": 0.8471,
+          "recipe_hash_consistency": 0.1429,
+          "taxonomy_consistency": 0.6071,
+          "embedding_cohesion": 0.7089,
+          "hdbscan_mean_probability": 1.0
+        }
+      }
+    ],
+    "top_hooks": [
+      "Lifestyle Situation"
+    ],
+    "top_frameworks": [
+      "Problem → Solution"
+    ],
+    "top_psychology": [
+      "Convenience",
+      "Achievement",
+      "Relief"
+    ],
+    "top_cta": [
+      "Shop Now"
+    ],
+    "top_emotions": [
+      "Joy"
+    ],
+    "top_visual_styles": [
+      "Lifestyle",
+      "Product Close-up",
+      "POV"
+    ],
+    "brand_comparison": {
+      "blinkit": {
+        "brand": "blinkit",
+        "total_ads": 7,
+        "creative_strategies": [
+          {
+            "name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+            "ads": 3,
+            "percentage": 42.9
+          },
+          {
+            "name": "Analysis Incomplete",
+            "ads": 3,
+            "percentage": 42.9
+          }
+        ],
+        "top_frameworks": [
+          "Problem → Solution",
+          "Lifestyle → Product",
+          "Storytelling"
+        ],
+        "top_hooks": [
+          "Lifestyle Situation",
+          "Offer"
+        ],
+        "top_psychology": [
+          "Convenience",
+          "Achievement",
+          "Relief",
+          "Aspiration",
+          "Belonging"
+        ],
+        "top_emotions": [
+          "Joy",
+          "Excitement",
+          "Inspiration",
+          "Relief"
+        ],
+        "top_visual_styles": [
+          "Lifestyle",
+          "Product Close-up",
+          "POV",
+          "UGC",
+          "Studio"
+        ],
+        "top_cta": [
+          "Shop Now",
+          "Sign Up",
+          "Download"
+        ],
+        "top_recipe_hashes": [
+          "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+          "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_EXCITEMENT|PROOF_FEATURE_WALKTHROUGH|CTA_SHOP_NOW",
+          "HOOK_LIFESTYLE|FRAMEWORK_LIFESTYLE_PRODUCT|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+          "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+          "HOOK_LIFESTYLE|FRAMEWORK_STORYTELLING|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_BELONGING|EMOTION_JOY|PROOF_NONE|CTA_SHOP_NOW"
+        ],
+        "recommended_strategy": "Problem → Solution Lifestyle Situation Conversion Strategy",
+        "brand_similarity_score": 0.7089,
+        "dominant_hooks": [
+          "Lifestyle Situation",
+          "Offer"
+        ],
+        "dominant_frameworks": [
+          "Problem → Solution",
+          "Lifestyle → Product",
+          "Storytelling"
+        ],
+        "dominant_psychology": [
+          "Convenience",
+          "Achievement",
+          "Relief",
+          "Aspiration",
+          "Belonging"
+        ],
+        "dominant_emotions": [
+          "Joy",
+          "Excitement",
+          "Inspiration",
+          "Relief"
+        ],
+        "dominant_cta": [
+          "Shop Now",
+          "Sign Up",
+          "Download"
+        ]
+      }
+    },
+    "cross_brand_analysis": {
+      "total_ads": 7,
+      "brands": [
+        "blinkit"
+      ],
+      "creative_strategy_distribution": [
+        {
+          "name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+          "ads": 7,
+          "percentage": 100.0
+        },
+        {
+          "name": "Analysis Incomplete",
+          "ads": 3,
+          "percentage": 42.9
+        }
+      ],
+      "shared_strategies": [],
+      "unique_brand_strategies": {
+        "blinkit": [
+          "Problem → Solution Lifestyle Situation Conversion Strategy",
+          "Analysis Incomplete"
+        ]
+      },
+      "dominant_psychology": [
+        "Convenience",
+        "Achievement",
+        "Relief",
+        "Aspiration",
+        "Belonging"
+      ],
+      "dominant_hooks": [
+        "Lifestyle Situation",
+        "Offer"
+      ],
+      "dominant_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Storytelling"
+      ],
+      "dominant_cta": [
+        "Shop Now",
+        "Sign Up",
+        "Download"
+      ],
+      "dominant_recipe": "HOOK_OFFER|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_ACHIEVEMENT|EMOTION_INSPIRATION|PROOF_FEATURE_WALKTHROUGH|CTA_SIGN_UP",
+      "cross_brand_similarity": 0.7089,
+      "creative_overlap_matrix": {
+        "blinkit": {
+          "blinkit": 0.7089
+        }
+      }
+    },
+    "representative_ads": [
+      {
+        "ad_id": "1670058424317655",
+        "brand": "blinkit",
+        "strategy_name": "Problem → Solution Lifestyle Situation Conversion Strategy",
+        "similarity_to_centroid": 0.8868,
+        "thumbnail": "",
+        "recipe_hash": "HOOK_LIFESTYLE|FRAMEWORK_PROBLEM_SOLUTION|VISUAL_LIFESTYLE|PRODUCT_HERO|PSYCHOLOGY_CONVENIENCE|EMOTION_JOY|PROOF_DEMONSTRATION|CTA_SHOP_NOW",
+        "cluster_id": "cluster_0"
+      }
+    ],
+    "brand_playbook": {
+      "title": "Creative Strategy Playbook: Problem-Solution Lifestyle",
+      "executive_summary": "This playbook highlights the most effective creative patterns, emphasizing relatable lifestyle scenarios paired with a problem-solution framework. By leveraging emotional resonance, clear product demonstrations, and strong CTAs, marketers can drive engagement and conversions seamlessly.",
+      "dominant_strategy": "Problem-Solution Lifestyle",
+      "recommended_recipe": {
+        "hook": "Lifestyle Situation",
+        "framework": "Problem → Solution",
+        "visual_style": "Lifestyle",
+        "psychology": [
+          "Convenience",
+          "Achievement",
+          "Relief",
+          "Aspiration",
+          "Belonging"
+        ],
+        "emotion": "Inspiration",
+        "cta": "Sign Up"
+      },
+      "recommended_hooks": [
+        "Lifestyle Situation",
+        "Offer",
+        "Relatable Problem",
+        "Aspirational Outcome",
+        "Urgency"
+      ],
+      "recommended_frameworks": [
+        "Problem → Solution",
+        "Lifestyle → Product",
+        "Storytelling",
+        "Before → After",
+        "Step-by-Step Demonstration"
+      ],
+      "recommended_psychology": [
+        "Convenience",
+        "Achievement",
+        "Relief",
+        "Aspiration",
+        "Belonging"
+      ],
+      "recommended_visual_style": [
+        "Lifestyle",
+        "Product Close-up",
+        "POV",
+        "Before-and-After",
+        "Live Demonstration"
+      ],
+      "recommended_cta": "Sign Up",
+      "creative_guidelines": [
+        "Start with a relatable lifestyle scenario that highlights a common problem.",
+        "Quickly transition to a clear, visually engaging solution using the product or service.",
+        "Incorporate emotional triggers such as aspiration or relief to create resonance.",
+        "Use live demonstrations or feature walkthroughs to build trust and credibility.",
+        "Keep the messaging concise and focused on the product's core benefit.",
+        "End with a strong, action-oriented CTA that aligns with the desired conversion goal."
+      ],
+      "copy_this_strategy": "Begin by identifying a common lifestyle situation that your target audience can relate to. Introduce a problem within this scenario and immediately present your product or service as the solution. Use visuals that showcase the product in action, emphasizing its benefits and ease of use. Leverage emotional triggers like achievement or relief to connect with the audience. Conclude with a clear and compelling CTA, such as 'Sign Up,' to guide the audience toward taking action.",
+      "avoid_patterns": [
+        "Overly abstract or conceptual visuals that lack relatability.",
+        "CTAs that are vague or lack urgency.",
+        "Overloading the ad with too much information or features.",
+        "Ignoring emotional triggers and focusing solely on functional benefits."
+      ],
+      "marketing_recommendations": [
+        "Focus on crafting ads that mirror real-life scenarios your audience experiences daily.",
+        "Use the problem-solution framework to clearly articulate how your product addresses a specific pain point.",
+        "Incorporate emotional storytelling to deepen audience connection and drive engagement.",
+        "Invest in high-quality visuals that highlight both the lifestyle context and the product in action.",
+        "Ensure your CTA is direct, action-oriented, and aligned with the desired conversion goal."
+      ]
+    },
+    "executive_summary": "The analysis of seven advertisements reveals a singular, highly cohesive creative strategy: the Problem → Solution Lifestyle Situation Conversion Strategy, utilized uniformly across all ads. This consistency underscores its strategic importance, as it effectively integrates dominant psychological triggers such as convenience, achievement, and aspiration to resonate with consumer motivations. The prevalence of hooks rooted in relatable lifestyle scenarios and compelling offers further amplifies engagement potential, while the reliance on frameworks like Problem → Solution and Storytelling highlights a deliberate focus on narrative-driven persuasion. Despite the absence of shared cross-brand strategies, the moderate cross-brand similarity score of 0.709 suggests a converging alignment in creative execution within the competitive landscape. These findings indicate a well-defined, consumer-centric approach that prioritizes emotional connection and practical relevance to drive conversions."
+  },
+  "created_at": "2026-07-21T05:06:16.921904+00:00",
+  "completed_at": "2026-07-21T05:06:51.672943+00:00",
+  "error": null
+}

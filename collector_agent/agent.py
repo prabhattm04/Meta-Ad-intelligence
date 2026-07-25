@@ -123,7 +123,7 @@ class CollectorAgent:
             page.goto(url, wait_until="domcontentloaded", timeout=config.BROWSER_TIMEOUT_MS)
 
             logger.info("Waiting for initial ads to load...")
-            time.sleep(3)
+            time.sleep(6)
 
             self._dismiss_dialogs(page)
             self._scroll_and_collect(page)
